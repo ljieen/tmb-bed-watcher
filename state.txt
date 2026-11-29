@@ -10240,7 +10240,7 @@ Gîte Alpage de La Peule	19/05/2027	Fully booked
 Gîte Alpage de La Peule	19/05/2028	Close
 Gîte Alpage de La Peule	19/06/2027	22 available
 Gîte Alpage de La Peule	19/06/2028	Close
-Gîte Alpage de La Peule	19/07/2027	6 available
+Gîte Alpage de La Peule	19/07/2027	4 available
 Gîte Alpage de La Peule	19/07/2028	Close
 Gîte Alpage de La Peule	19/08/2027	31 available
 Gîte Alpage de La Peule	19/08/2028	Close
@@ -28496,7 +28496,7 @@ Rifugio Chapy Mont Blanc	20/05/2027	Close
 Rifugio Chapy Mont Blanc	20/05/2028	Close
 Rifugio Chapy Mont Blanc	20/06/2027	23 available
 Rifugio Chapy Mont Blanc	20/06/2028	Close
-Rifugio Chapy Mont Blanc	20/07/2027	20 available
+Rifugio Chapy Mont Blanc	20/07/2027	18 available
 Rifugio Chapy Mont Blanc	20/07/2028	Close
 Rifugio Chapy Mont Blanc	20/08/2027	14 available
 Rifugio Chapy Mont Blanc	20/08/2028	Close
