@@ -25403,7 +25403,7 @@ Refuge de Nant Borrant	26/06/2027	Fully booked
 Refuge de Nant Borrant	26/06/2028	Close
 Refuge de Nant Borrant	26/07/2027	Fully booked
 Refuge de Nant Borrant	26/07/2028	Close
-Refuge de Nant Borrant	26/08/2027	2 available
+Refuge de Nant Borrant	26/08/2027	4 available
 Refuge de Nant Borrant	26/08/2028	Close
 Refuge de Nant Borrant	26/09/2027	Fully booked
 Refuge de Nant Borrant	26/09/2028	Close
@@ -26178,7 +26178,7 @@ Refuge de la Balme	28/05/2027	Close
 Refuge de la Balme	28/05/2028	Close
 Refuge de la Balme	28/06/2027	1 available
 Refuge de la Balme	28/06/2028	Close
-Refuge de la Balme	28/07/2027	5 available
+Refuge de la Balme	28/07/2027	4 available
 Refuge de la Balme	28/07/2028	Close
 Refuge de la Balme	28/08/2027	10 available
 Refuge de la Balme	28/08/2028	Close
@@ -28548,7 +28548,7 @@ Relais d'Arpette	05/07/2027	39 available
 Relais d'Arpette	05/07/2028	Close
 Relais d'Arpette	05/08/2027	40 available
 Relais d'Arpette	05/08/2028	Close
-Relais d'Arpette	05/09/2027	35 available
+Relais d'Arpette	05/09/2027	33 available
 Relais d'Arpette	05/09/2028	Close
 Relais d'Arpette	05/10/2027	Close
 Relais d'Arpette	05/10/2028	Close
@@ -29958,7 +29958,7 @@ Rifugio G. Bertone	03/07/2027	Fully booked
 Rifugio G. Bertone	03/07/2028	Close
 Rifugio G. Bertone	03/08/2027	Fully booked
 Rifugio G. Bertone	03/08/2028	Close
-Rifugio G. Bertone	03/09/2027	1 available
+Rifugio G. Bertone	03/09/2027	Fully booked
 Rifugio G. Bertone	03/09/2028	Close
 Rifugio G. Bertone	03/10/2027	Close
 Rifugio G. Bertone	03/10/2028	Close
@@ -30664,7 +30664,7 @@ Rifugio Maison Vieille	02/07/2027	10 available
 Rifugio Maison Vieille	02/07/2028	Close
 Rifugio Maison Vieille	02/08/2027	8 available
 Rifugio Maison Vieille	02/08/2028	Close
-Rifugio Maison Vieille	02/09/2027	1 available
+Rifugio Maison Vieille	02/09/2027	Fully booked
 Rifugio Maison Vieille	02/09/2028	Close
 Rifugio Maison Vieille	02/10/2027	Fully booked
 Rifugio Maison Vieille	02/10/2028	Close
