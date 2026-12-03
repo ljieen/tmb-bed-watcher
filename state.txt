@@ -29457,7 +29457,7 @@ Rifugio Chapy Mont Blanc	16/06/2027	25 available
 Rifugio Chapy Mont Blanc	16/06/2028	Close
 Rifugio Chapy Mont Blanc	16/07/2027	4 available
 Rifugio Chapy Mont Blanc	16/07/2028	Close
-Rifugio Chapy Mont Blanc	16/08/2027	14 available
+Rifugio Chapy Mont Blanc	16/08/2027	13 available
 Rifugio Chapy Mont Blanc	16/08/2028	Close
 Rifugio Chapy Mont Blanc	16/09/2027	11 available
 Rifugio Chapy Mont Blanc	16/09/2028	Close
@@ -29481,7 +29481,7 @@ Rifugio Chapy Mont Blanc	17/06/2027	23 available
 Rifugio Chapy Mont Blanc	17/06/2028	Close
 Rifugio Chapy Mont Blanc	17/07/2027	14 available
 Rifugio Chapy Mont Blanc	17/07/2028	Close
-Rifugio Chapy Mont Blanc	17/08/2027	23 available
+Rifugio Chapy Mont Blanc	17/08/2027	21 available
 Rifugio Chapy Mont Blanc	17/08/2028	Close
 Rifugio Chapy Mont Blanc	17/09/2027	18 available
 Rifugio Chapy Mont Blanc	17/09/2028	Close
@@ -29505,7 +29505,7 @@ Rifugio Chapy Mont Blanc	18/06/2027	11 available
 Rifugio Chapy Mont Blanc	18/06/2028	Close
 Rifugio Chapy Mont Blanc	18/07/2027	13 available
 Rifugio Chapy Mont Blanc	18/07/2028	Close
-Rifugio Chapy Mont Blanc	18/08/2027	11 available
+Rifugio Chapy Mont Blanc	18/08/2027	9 available
 Rifugio Chapy Mont Blanc	18/08/2028	Close
 Rifugio Chapy Mont Blanc	18/09/2027	18 available
 Rifugio Chapy Mont Blanc	18/09/2028	Close
@@ -29529,7 +29529,7 @@ Rifugio Chapy Mont Blanc	19/06/2027	25 available
 Rifugio Chapy Mont Blanc	19/06/2028	Close
 Rifugio Chapy Mont Blanc	19/07/2027	20 available
 Rifugio Chapy Mont Blanc	19/07/2028	Close
-Rifugio Chapy Mont Blanc	19/08/2027	17 available
+Rifugio Chapy Mont Blanc	19/08/2027	15 available
 Rifugio Chapy Mont Blanc	19/08/2028	Close
 Rifugio Chapy Mont Blanc	19/09/2027	Fully booked
 Rifugio Chapy Mont Blanc	19/09/2028	Close
@@ -30228,7 +30228,7 @@ Rifugio G. Bertone	18/04/2027	Close
 Rifugio G. Bertone	18/04/2028	Close
 Rifugio G. Bertone	18/05/2027	Close
 Rifugio G. Bertone	18/05/2028	Close
-Rifugio G. Bertone	18/06/2027	10 available
+Rifugio G. Bertone	18/06/2027	8 available
 Rifugio G. Bertone	18/06/2028	Close
 Rifugio G. Bertone	18/07/2027	1 available
 Rifugio G. Bertone	18/07/2028	Close
@@ -31449,7 +31449,7 @@ Rifugio Monte Bianco - Cai Uget	08/07/2027	2 available
 Rifugio Monte Bianco - Cai Uget	08/07/2028	Close
 Rifugio Monte Bianco - Cai Uget	08/08/2027	25 available
 Rifugio Monte Bianco - Cai Uget	08/08/2028	Close
-Rifugio Monte Bianco - Cai Uget	08/09/2027	Fully booked
+Rifugio Monte Bianco - Cai Uget	08/09/2027	1 available
 Rifugio Monte Bianco - Cai Uget	08/09/2028	Close
 Rifugio Monte Bianco - Cai Uget	08/10/2027	Fully booked
 Rifugio Monte Bianco - Cai Uget	08/10/2028	Close
