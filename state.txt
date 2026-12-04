@@ -3151,7 +3151,7 @@ Auberge du Truc	11/06/2027	Fully booked
 Auberge du Truc	11/06/2028	Close
 Auberge du Truc	11/07/2027	16 available
 Auberge du Truc	11/07/2028	Close
-Auberge du Truc	11/08/2027	3 available
+Auberge du Truc	11/08/2027	1 available
 Auberge du Truc	11/08/2028	Close
 Auberge du Truc	11/09/2027	6 available
 Auberge du Truc	11/09/2028	Close
@@ -3221,7 +3221,7 @@ Auberge du Truc	14/05/2027	Fully booked
 Auberge du Truc	14/05/2028	Close
 Auberge du Truc	14/06/2027	Close
 Auberge du Truc	14/06/2028	Close
-Auberge du Truc	14/07/2027	7 available
+Auberge du Truc	14/07/2027	5 available
 Auberge du Truc	14/07/2028	Close
 Auberge du Truc	14/08/2027	9 available
 Auberge du Truc	14/08/2028	Close
@@ -10226,7 +10226,7 @@ Gîte Alpage de La Peule	03/07/2027	8 available
 Gîte Alpage de La Peule	03/07/2028	Close
 Gîte Alpage de La Peule	03/08/2027	16 available
 Gîte Alpage de La Peule	03/08/2028	Close
-Gîte Alpage de La Peule	03/09/2027	18 available
+Gîte Alpage de La Peule	03/09/2027	16 available
 Gîte Alpage de La Peule	03/09/2028	Close
 Gîte Alpage de La Peule	03/10/2027	Fully booked
 Gîte Alpage de La Peule	03/10/2028	Close
@@ -18149,7 +18149,7 @@ Hôtel Edelweiss	31/05/2027	Close
 Hôtel Edelweiss	31/05/2028	Close
 Hôtel Edelweiss	31/07/2027	4 available
 Hôtel Edelweiss	31/07/2028	Close
-Hôtel Edelweiss	31/08/2027	7 available
+Hôtel Edelweiss	31/08/2027	5 available
 Hôtel Edelweiss	31/08/2028	Close
 Hôtel Edelweiss	31/10/2027	Close
 Hôtel Edelweiss	31/10/2028	Close
@@ -20000,7 +20000,7 @@ Hôtel du Col de la Forclaz	17/06/2027	18 available
 Hôtel du Col de la Forclaz	17/06/2028	Close
 Hôtel du Col de la Forclaz	17/07/2027	Fully booked
 Hôtel du Col de la Forclaz	17/07/2028	Close
-Hôtel du Col de la Forclaz	17/08/2027	Fully booked
+Hôtel du Col de la Forclaz	17/08/2027	6 available
 Hôtel du Col de la Forclaz	17/08/2028	Close
 Hôtel du Col de la Forclaz	17/09/2027	Fully booked
 Hôtel du Col de la Forclaz	17/09/2028	Close
@@ -20164,7 +20164,7 @@ Hôtel du Col de la Forclaz	24/04/2027	Fully booked
 Hôtel du Col de la Forclaz	24/04/2028	Close
 Hôtel du Col de la Forclaz	24/05/2027	Fully booked
 Hôtel du Col de la Forclaz	24/05/2028	Close
-Hôtel du Col de la Forclaz	24/06/2027	Fully booked
+Hôtel du Col de la Forclaz	24/06/2027	8 available
 Hôtel du Col de la Forclaz	24/06/2028	Close
 Hôtel du Col de la Forclaz	24/07/2027	1 available
 Hôtel du Col de la Forclaz	24/07/2028	Close
@@ -23961,7 +23961,7 @@ Refuge Le Peuty	31/10/2027	Close
 Refuge Le Peuty	31/10/2028	Close
 Refuge Le Peuty	31/12/2026	Close
 Refuge Le Peuty	31/12/2027	Close
-Refuge Les Ecuries de Charamillon	01/01/2027	Close
+Refuge Les Ecuries de Charamillon	01/01/2027	Fully booked
 Refuge Les Ecuries de Charamillon	01/01/2028	Close
 Refuge Les Ecuries de Charamillon	01/02/2027	Close
 Refuge Les Ecuries de Charamillon	01/02/2028	Close
@@ -23984,7 +23984,7 @@ Refuge Les Ecuries de Charamillon	01/10/2028	Close
 Refuge Les Ecuries de Charamillon	01/11/2027	Close
 Refuge Les Ecuries de Charamillon	01/11/2028	Close
 Refuge Les Ecuries de Charamillon	01/12/2027	Close
-Refuge Les Ecuries de Charamillon	02/01/2027	Close
+Refuge Les Ecuries de Charamillon	02/01/2027	Fully booked
 Refuge Les Ecuries de Charamillon	02/01/2028	Close
 Refuge Les Ecuries de Charamillon	02/02/2027	Close
 Refuge Les Ecuries de Charamillon	02/02/2028	Close
@@ -24007,7 +24007,7 @@ Refuge Les Ecuries de Charamillon	02/10/2028	Close
 Refuge Les Ecuries de Charamillon	02/11/2027	Close
 Refuge Les Ecuries de Charamillon	02/11/2028	Close
 Refuge Les Ecuries de Charamillon	02/12/2027	Close
-Refuge Les Ecuries de Charamillon	03/01/2027	Close
+Refuge Les Ecuries de Charamillon	03/01/2027	Fully booked
 Refuge Les Ecuries de Charamillon	03/01/2028	Close
 Refuge Les Ecuries de Charamillon	03/02/2027	Close
 Refuge Les Ecuries de Charamillon	03/02/2028	Close
@@ -24672,7 +24672,7 @@ Refuge Les Ecuries de Charamillon	30/10/2027	Close
 Refuge Les Ecuries de Charamillon	30/10/2028	Close
 Refuge Les Ecuries de Charamillon	30/11/2027	Close
 Refuge Les Ecuries de Charamillon	30/11/2028	Close
-Refuge Les Ecuries de Charamillon	30/12/2026	Close
+Refuge Les Ecuries de Charamillon	30/12/2026	Fully booked
 Refuge Les Ecuries de Charamillon	30/12/2027	Close
 Refuge Les Ecuries de Charamillon	31/01/2027	Close
 Refuge Les Ecuries de Charamillon	31/01/2028	Close
@@ -24686,7 +24686,7 @@ Refuge Les Ecuries de Charamillon	31/08/2027	45 available
 Refuge Les Ecuries de Charamillon	31/08/2028	Close
 Refuge Les Ecuries de Charamillon	31/10/2027	Close
 Refuge Les Ecuries de Charamillon	31/10/2028	Close
-Refuge Les Ecuries de Charamillon	31/12/2026	Close
+Refuge Les Ecuries de Charamillon	31/12/2026	Fully booked
 Refuge Les Ecuries de Charamillon	31/12/2027	Close
 Refuge de Nant Borrant	01/01/2027	Close
 Refuge de Nant Borrant	01/01/2028	Close
@@ -28337,7 +28337,7 @@ Relais d'Arpette	01/07/2027	65 available
 Relais d'Arpette	01/07/2028	Close
 Relais d'Arpette	01/08/2027	60 available
 Relais d'Arpette	01/08/2028	Close
-Relais d'Arpette	01/09/2027	80 available
+Relais d'Arpette	01/09/2027	78 available
 Relais d'Arpette	01/09/2028	Close
 Relais d'Arpette	01/10/2027	Close
 Relais d'Arpette	01/10/2028	Close
