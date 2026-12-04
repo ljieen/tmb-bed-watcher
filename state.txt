@@ -461,7 +461,7 @@ Auberge Gîte Bon Abri	20/05/2027	Fully booked
 Auberge Gîte Bon Abri	20/05/2028	Close
 Auberge Gîte Bon Abri	20/06/2027	25 available
 Auberge Gîte Bon Abri	20/06/2028	Close
-Auberge Gîte Bon Abri	20/07/2027	6 available
+Auberge Gîte Bon Abri	20/07/2027	5 available
 Auberge Gîte Bon Abri	20/07/2028	Close
 Auberge Gîte Bon Abri	20/08/2027	32 available
 Auberge Gîte Bon Abri	20/08/2028	Close
@@ -11260,7 +11260,7 @@ Gîte La Léchère	16/06/2027	Fully booked
 Gîte La Léchère	16/06/2028	Close
 Gîte La Léchère	16/07/2027	5 available
 Gîte La Léchère	16/07/2028	Close
-Gîte La Léchère	16/08/2027	6 available
+Gîte La Léchère	16/08/2027	4 available
 Gîte La Léchère	16/08/2028	Close
 Gîte La Léchère	16/09/2027	13 available
 Gîte La Léchère	16/09/2028	Close
@@ -16414,7 +16414,7 @@ Hotel du Col de Fenêtre	19/05/2027	Fully booked
 Hotel du Col de Fenêtre	19/05/2028	Close
 Hotel du Col de Fenêtre	19/06/2027	15 available
 Hotel du Col de Fenêtre	19/06/2028	Close
-Hotel du Col de Fenêtre	19/07/2027	2 available
+Hotel du Col de Fenêtre	19/07/2027	1 available
 Hotel du Col de Fenêtre	19/07/2028	Close
 Hotel du Col de Fenêtre	19/08/2027	1 available
 Hotel du Col de Fenêtre	19/08/2028	Close
@@ -24021,7 +24021,7 @@ Refuge Les Ecuries de Charamillon	03/06/2027	Fully booked
 Refuge Les Ecuries de Charamillon	03/06/2028	Close
 Refuge Les Ecuries de Charamillon	03/07/2027	30 available
 Refuge Les Ecuries de Charamillon	03/07/2028	Close
-Refuge Les Ecuries de Charamillon	03/08/2027	32 available
+Refuge Les Ecuries de Charamillon	03/08/2027	29 available
 Refuge Les Ecuries de Charamillon	03/08/2028	Close
 Refuge Les Ecuries de Charamillon	03/09/2027	42 available
 Refuge Les Ecuries de Charamillon	03/09/2028	Close
@@ -27141,7 +27141,7 @@ Refuge des Prés	12/06/2027	2 available
 Refuge des Prés	12/06/2028	Close
 Refuge des Prés	12/07/2027	Fully booked
 Refuge des Prés	12/07/2028	Close
-Refuge des Prés	12/08/2027	6 available
+Refuge des Prés	12/08/2027	4 available
 Refuge des Prés	12/08/2028	Close
 Refuge des Prés	12/09/2027	1 available
 Refuge des Prés	12/09/2028	Close
@@ -30188,7 +30188,7 @@ Rifugio G. Bertone	18/05/2027	Close
 Rifugio G. Bertone	18/05/2028	Close
 Rifugio G. Bertone	18/06/2027	8 available
 Rifugio G. Bertone	18/06/2028	Close
-Rifugio G. Bertone	18/07/2027	1 available
+Rifugio G. Bertone	18/07/2027	Fully booked
 Rifugio G. Bertone	18/07/2028	Close
 Rifugio G. Bertone	18/08/2027	Fully booked
 Rifugio G. Bertone	18/08/2028	Close
@@ -30820,7 +30820,7 @@ Rifugio Maison Vieille	14/06/2027	11 available
 Rifugio Maison Vieille	14/06/2028	Close
 Rifugio Maison Vieille	14/07/2027	2 available
 Rifugio Maison Vieille	14/07/2028	Close
-Rifugio Maison Vieille	14/08/2027	22 available
+Rifugio Maison Vieille	14/08/2027	20 available
 Rifugio Maison Vieille	14/08/2028	Close
 Rifugio Maison Vieille	14/09/2027	Fully booked
 Rifugio Maison Vieille	14/09/2028	Close
@@ -30890,7 +30890,7 @@ Rifugio Maison Vieille	17/05/2027	Fully booked
 Rifugio Maison Vieille	17/05/2028	Close
 Rifugio Maison Vieille	17/06/2027	9 available
 Rifugio Maison Vieille	17/06/2028	Close
-Rifugio Maison Vieille	17/07/2027	20 available
+Rifugio Maison Vieille	17/07/2027	18 available
 Rifugio Maison Vieille	17/07/2028	Close
 Rifugio Maison Vieille	17/08/2027	Fully booked
 Rifugio Maison Vieille	17/08/2028	Close
