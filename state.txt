@@ -3192,7 +3192,7 @@ Auberge du Truc	13/05/2027	Fully booked
 Auberge du Truc	13/05/2028	Close
 Auberge du Truc	13/06/2027	11 available
 Auberge du Truc	13/06/2028	Close
-Auberge du Truc	13/07/2027	12 available
+Auberge du Truc	13/07/2027	11 available
 Auberge du Truc	13/07/2028	Close
 Auberge du Truc	13/08/2027	3 available
 Auberge du Truc	13/08/2028	Close
@@ -3384,7 +3384,7 @@ Auberge du Truc	21/05/2027	Fully booked
 Auberge du Truc	21/05/2028	Close
 Auberge du Truc	21/06/2027	Close
 Auberge du Truc	21/06/2028	Close
-Auberge du Truc	21/07/2027	11 available
+Auberge du Truc	21/07/2027	13 available
 Auberge du Truc	21/07/2028	Close
 Auberge du Truc	21/08/2027	2 available
 Auberge du Truc	21/08/2028	Close
