@@ -3192,7 +3192,7 @@ Auberge du Truc	13/05/2027	Fully booked
 Auberge du Truc	13/05/2028	Close
 Auberge du Truc	13/06/2027	11 available
 Auberge du Truc	13/06/2028	Close
-Auberge du Truc	13/07/2027	11 available
+Auberge du Truc	13/07/2027	12 available
 Auberge du Truc	13/07/2028	Close
 Auberge du Truc	13/08/2027	3 available
 Auberge du Truc	13/08/2028	Close
@@ -15546,7 +15546,7 @@ Gîte le Pontet	14/05/2027	2 available
 Gîte le Pontet	14/05/2028	Close
 Gîte le Pontet	14/06/2027	11 available
 Gîte le Pontet	14/06/2028	Close
-Gîte le Pontet	14/07/2027	53 available
+Gîte le Pontet	14/07/2027	50 available
 Gîte le Pontet	14/07/2028	Close
 Gîte le Pontet	14/08/2027	22 available
 Gîte le Pontet	14/08/2028	Close
