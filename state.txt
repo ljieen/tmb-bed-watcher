@@ -781,7 +781,7 @@ Auberge Maya-Joie	03/05/2027	Fully booked
 Auberge Maya-Joie	03/05/2028	Close
 Auberge Maya-Joie	03/06/2027	Fully booked
 Auberge Maya-Joie	03/06/2028	Close
-Auberge Maya-Joie	03/07/2027	26 available
+Auberge Maya-Joie	03/07/2027	21 available
 Auberge Maya-Joie	03/07/2028	Close
 Auberge Maya-Joie	03/08/2027	Fully booked
 Auberge Maya-Joie	03/08/2028	Close
@@ -804,7 +804,7 @@ Auberge Maya-Joie	04/05/2027	Fully booked
 Auberge Maya-Joie	04/05/2028	Close
 Auberge Maya-Joie	04/06/2027	Fully booked
 Auberge Maya-Joie	04/06/2028	Close
-Auberge Maya-Joie	04/07/2027	22 available
+Auberge Maya-Joie	04/07/2027	20 available
 Auberge Maya-Joie	04/07/2028	Close
 Auberge Maya-Joie	04/08/2027	Fully booked
 Auberge Maya-Joie	04/08/2028	Close
@@ -4671,7 +4671,7 @@ Auberge la Grande Ourse	14/07/2027	Fully booked
 Auberge la Grande Ourse	14/07/2028	Close
 Auberge la Grande Ourse	14/08/2027	Fully booked
 Auberge la Grande Ourse	14/08/2028	Close
-Auberge la Grande Ourse	14/09/2027	2 available
+Auberge la Grande Ourse	14/09/2027	1 available
 Auberge la Grande Ourse	14/09/2028	Close
 Auberge la Grande Ourse	14/10/2027	Fully booked
 Auberge la Grande Ourse	14/10/2028	Close
@@ -7594,7 +7594,7 @@ Chalet Alpin du Tour (FFCAM)	15/07/2027	19 available
 Chalet Alpin du Tour (FFCAM)	15/07/2028	Close
 Chalet Alpin du Tour (FFCAM)	15/08/2027	12 available
 Chalet Alpin du Tour (FFCAM)	15/08/2028	Close
-Chalet Alpin du Tour (FFCAM)	15/09/2027	15 available
+Chalet Alpin du Tour (FFCAM)	15/09/2027	14 available
 Chalet Alpin du Tour (FFCAM)	15/09/2028	Close
 Chalet Alpin du Tour (FFCAM)	15/10/2027	Fully booked
 Chalet Alpin du Tour (FFCAM)	15/10/2028	Close
@@ -9460,7 +9460,7 @@ Gite le Randonneur du Mont Blanc	02/05/2027	Fully booked
 Gite le Randonneur du Mont Blanc	02/05/2028	Close
 Gite le Randonneur du Mont Blanc	02/06/2027	Fully booked
 Gite le Randonneur du Mont Blanc	02/06/2028	Close
-Gite le Randonneur du Mont Blanc	02/07/2027	22 available
+Gite le Randonneur du Mont Blanc	02/07/2027	20 available
 Gite le Randonneur du Mont Blanc	02/07/2028	Close
 Gite le Randonneur du Mont Blanc	02/08/2027	11 available
 Gite le Randonneur du Mont Blanc	02/08/2028	Close
@@ -10231,7 +10231,7 @@ Gîte Alpage de La Peule	04/05/2027	Fully booked
 Gîte Alpage de La Peule	04/05/2028	Close
 Gîte Alpage de La Peule	04/06/2027	Fully booked
 Gîte Alpage de La Peule	04/06/2028	Close
-Gîte Alpage de La Peule	04/07/2027	14 available
+Gîte Alpage de La Peule	04/07/2027	9 available
 Gîte Alpage de La Peule	04/07/2028	Close
 Gîte Alpage de La Peule	04/08/2027	29 available
 Gîte Alpage de La Peule	04/08/2028	Close
@@ -10424,7 +10424,7 @@ Gîte Alpage de La Peule	12/07/2027	1 available
 Gîte Alpage de La Peule	12/07/2028	Close
 Gîte Alpage de La Peule	12/08/2027	17 available
 Gîte Alpage de La Peule	12/08/2028	Close
-Gîte Alpage de La Peule	12/09/2027	8 available
+Gîte Alpage de La Peule	12/09/2027	7 available
 Gîte Alpage de La Peule	12/09/2028	Close
 Gîte Alpage de La Peule	12/10/2027	Fully booked
 Gîte Alpage de La Peule	12/10/2028	Close
@@ -11004,7 +11004,7 @@ Gîte La Léchère	06/06/2027	11 available
 Gîte La Léchère	06/06/2028	Close
 Gîte La Léchère	06/07/2027	1 available
 Gîte La Léchère	06/07/2028	Close
-Gîte La Léchère	06/08/2027	22 available
+Gîte La Léchère	06/08/2027	20 available
 Gîte La Léchère	06/08/2028	Close
 Gîte La Léchère	06/09/2027	1 available
 Gîte La Léchère	06/09/2028	Close
@@ -15402,7 +15402,7 @@ Gîte le Pontet	08/05/2027	2 available
 Gîte le Pontet	08/05/2028	Close
 Gîte le Pontet	08/06/2027	76 available
 Gîte le Pontet	08/06/2028	Close
-Gîte le Pontet	08/07/2027	14 available
+Gîte le Pontet	08/07/2027	9 available
 Gîte le Pontet	08/07/2028	Close
 Gîte le Pontet	08/08/2027	8 available
 Gîte le Pontet	08/08/2028	Close
@@ -22512,7 +22512,7 @@ Pension en Plein Air	02/05/2027	Fully booked
 Pension en Plein Air	02/05/2028	Close
 Pension en Plein Air	02/06/2027	75 available
 Pension en Plein Air	02/06/2028	Close
-Pension en Plein Air	02/07/2027	30 available
+Pension en Plein Air	02/07/2027	25 available
 Pension en Plein Air	02/07/2028	Close
 Pension en Plein Air	02/08/2027	21 available
 Pension en Plein Air	02/08/2028	Close
@@ -22776,7 +22776,7 @@ Pension en Plein Air	13/07/2027	1 available
 Pension en Plein Air	13/07/2028	Close
 Pension en Plein Air	13/08/2027	40 available
 Pension en Plein Air	13/08/2028	Close
-Pension en Plein Air	13/09/2027	4 available
+Pension en Plein Air	13/09/2027	3 available
 Pension en Plein Air	13/09/2028	Close
 Pension en Plein Air	13/10/2027	Fully booked
 Pension en Plein Air	13/10/2028	Close
@@ -24055,7 +24055,7 @@ Refuge Les Ecuries de Charamillon	06/05/2027	Close
 Refuge Les Ecuries de Charamillon	06/05/2028	Close
 Refuge Les Ecuries de Charamillon	06/06/2027	Fully booked
 Refuge Les Ecuries de Charamillon	06/06/2028	Close
-Refuge Les Ecuries de Charamillon	06/07/2027	24 available
+Refuge Les Ecuries de Charamillon	06/07/2027	22 available
 Refuge Les Ecuries de Charamillon	06/07/2028	Close
 Refuge Les Ecuries de Charamillon	06/08/2027	45 available
 Refuge Les Ecuries de Charamillon	06/08/2028	Close
@@ -28367,7 +28367,7 @@ Relais d'Arpette	04/07/2027	39 available
 Relais d'Arpette	04/07/2028	Close
 Relais d'Arpette	04/08/2027	90 available
 Relais d'Arpette	04/08/2028	Close
-Relais d'Arpette	04/09/2027	78 available
+Relais d'Arpette	04/09/2027	76 available
 Relais d'Arpette	04/09/2028	Close
 Relais d'Arpette	04/10/2027	Close
 Relais d'Arpette	04/10/2028	Close
@@ -28386,9 +28386,9 @@ Relais d'Arpette	05/05/2027	Close
 Relais d'Arpette	05/05/2028	Close
 Relais d'Arpette	05/06/2027	2 available
 Relais d'Arpette	05/06/2028	Close
-Relais d'Arpette	05/07/2027	39 available
+Relais d'Arpette	05/07/2027	37 available
 Relais d'Arpette	05/07/2028	Close
-Relais d'Arpette	05/08/2027	40 available
+Relais d'Arpette	05/08/2027	36 available
 Relais d'Arpette	05/08/2028	Close
 Relais d'Arpette	05/09/2027	32 available
 Relais d'Arpette	05/09/2028	Close
@@ -28434,7 +28434,7 @@ Relais d'Arpette	07/06/2027	137 available
 Relais d'Arpette	07/06/2028	Close
 Relais d'Arpette	07/07/2027	36 available
 Relais d'Arpette	07/07/2028	Close
-Relais d'Arpette	07/08/2027	65 available
+Relais d'Arpette	07/08/2027	63 available
 Relais d'Arpette	07/08/2028	Close
 Relais d'Arpette	07/09/2027	28 available
 Relais d'Arpette	07/09/2028	Close
@@ -28504,7 +28504,7 @@ Relais d'Arpette	10/05/2027	Close
 Relais d'Arpette	10/05/2028	Close
 Relais d'Arpette	10/06/2027	146 available
 Relais d'Arpette	10/06/2028	Close
-Relais d'Arpette	10/07/2027	85 available
+Relais d'Arpette	10/07/2027	81 available
 Relais d'Arpette	10/07/2028	Close
 Relais d'Arpette	10/08/2027	31 available
 Relais d'Arpette	10/08/2028	Close
@@ -28816,7 +28816,7 @@ Relais d'Arpette	23/05/2027	Close
 Relais d'Arpette	23/05/2028	Close
 Relais d'Arpette	23/06/2027	58 available
 Relais d'Arpette	23/06/2028	Close
-Relais d'Arpette	23/07/2027	84 available
+Relais d'Arpette	23/07/2027	80 available
 Relais d'Arpette	23/07/2028	Close
 Relais d'Arpette	23/08/2027	67 available
 Relais d'Arpette	23/08/2028	Close
@@ -29001,7 +29001,7 @@ Relais d'Arpette	31/05/2027	Close
 Relais d'Arpette	31/05/2028	Close
 Relais d'Arpette	31/07/2027	86 available
 Relais d'Arpette	31/07/2028	Close
-Relais d'Arpette	31/08/2027	31 available
+Relais d'Arpette	31/08/2027	27 available
 Relais d'Arpette	31/08/2028	Close
 Relais d'Arpette	31/10/2027	Close
 Relais d'Arpette	31/10/2028	Close
@@ -29065,7 +29065,7 @@ Rifugio Chapy Mont Blanc	03/05/2027	Close
 Rifugio Chapy Mont Blanc	03/05/2028	Close
 Rifugio Chapy Mont Blanc	03/06/2027	Close
 Rifugio Chapy Mont Blanc	03/06/2028	Close
-Rifugio Chapy Mont Blanc	03/07/2027	18 available
+Rifugio Chapy Mont Blanc	03/07/2027	16 available
 Rifugio Chapy Mont Blanc	03/07/2028	Close
 Rifugio Chapy Mont Blanc	03/08/2027	25 available
 Rifugio Chapy Mont Blanc	03/08/2028	Close
@@ -30683,7 +30683,7 @@ Rifugio Maison Vieille	10/07/2027	3 available
 Rifugio Maison Vieille	10/07/2028	Close
 Rifugio Maison Vieille	10/08/2027	18 available
 Rifugio Maison Vieille	10/08/2028	Close
-Rifugio Maison Vieille	10/09/2027	24 available
+Rifugio Maison Vieille	10/09/2027	23 available
 Rifugio Maison Vieille	10/09/2028	Close
 Rifugio Maison Vieille	10/10/2027	Fully booked
 Rifugio Maison Vieille	10/10/2028	Close
