@@ -30200,7 +30200,7 @@ Rifugio G. Bertone	22/05/2027	Close
 Rifugio G. Bertone	22/05/2028	Close
 Rifugio G. Bertone	22/06/2027	Fully booked
 Rifugio G. Bertone	22/06/2028	Close
-Rifugio G. Bertone	22/07/2027	Fully booked
+Rifugio G. Bertone	22/07/2027	2 available
 Rifugio G. Bertone	22/07/2028	Close
 Rifugio G. Bertone	22/08/2027	Fully booked
 Rifugio G. Bertone	22/08/2028	Close
