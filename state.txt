@@ -3453,7 +3453,7 @@ Auberge du Truc	24/06/2027	Fully booked
 Auberge du Truc	24/06/2028	Close
 Auberge du Truc	24/07/2027	15 available
 Auberge du Truc	24/07/2028	Close
-Auberge du Truc	24/08/2027	11 available
+Auberge du Truc	24/08/2027	10 available
 Auberge du Truc	24/08/2028	Close
 Auberge du Truc	24/09/2027	Fully booked
 Auberge du Truc	24/09/2028	Close
@@ -9223,7 +9223,7 @@ Chalet Les Méandres (ex Tupilak)	23/06/2027	34 available
 Chalet Les Méandres (ex Tupilak)	23/06/2028	Close
 Chalet Les Méandres (ex Tupilak)	23/07/2027	34 available
 Chalet Les Méandres (ex Tupilak)	23/07/2028	Close
-Chalet Les Méandres (ex Tupilak)	23/08/2027	28 available
+Chalet Les Méandres (ex Tupilak)	23/08/2027	26 available
 Chalet Les Méandres (ex Tupilak)	23/08/2028	Close
 Chalet Les Méandres (ex Tupilak)	23/09/2027	40 available
 Chalet Les Méandres (ex Tupilak)	23/09/2028	Close
@@ -25594,7 +25594,7 @@ Refuge de la Balme	11/07/2027	Fully booked
 Refuge de la Balme	11/07/2028	Close
 Refuge de la Balme	11/08/2027	8 available
 Refuge de la Balme	11/08/2028	Close
-Refuge de la Balme	11/09/2027	5 available
+Refuge de la Balme	11/09/2027	6 available
 Refuge de la Balme	11/09/2028	Close
 Refuge de la Balme	11/10/2027	Fully booked
 Refuge de la Balme	11/10/2028	Close
@@ -28054,7 +28054,7 @@ Refuge du Fioux	23/06/2027	24 available
 Refuge du Fioux	23/06/2028	Close
 Refuge du Fioux	23/07/2027	24 available
 Refuge du Fioux	23/07/2028	Close
-Refuge du Fioux	23/08/2027	20 available
+Refuge du Fioux	23/08/2027	19 available
 Refuge du Fioux	23/08/2028	Close
 Refuge du Fioux	23/09/2027	Fully booked
 Refuge du Fioux	23/09/2028	Close
@@ -30200,7 +30200,7 @@ Rifugio G. Bertone	22/05/2027	Close
 Rifugio G. Bertone	22/05/2028	Close
 Rifugio G. Bertone	22/06/2027	Fully booked
 Rifugio G. Bertone	22/06/2028	Close
-Rifugio G. Bertone	22/07/2027	2 available
+Rifugio G. Bertone	22/07/2027	Fully booked
 Rifugio G. Bertone	22/07/2028	Close
 Rifugio G. Bertone	22/08/2027	Fully booked
 Rifugio G. Bertone	22/08/2028	Close
@@ -30523,7 +30523,7 @@ Rifugio Maison Vieille	05/07/2027	8 available
 Rifugio Maison Vieille	05/07/2028	Close
 Rifugio Maison Vieille	05/08/2027	Fully booked
 Rifugio Maison Vieille	05/08/2028	Close
-Rifugio Maison Vieille	05/09/2027	21 available
+Rifugio Maison Vieille	05/09/2027	22 available
 Rifugio Maison Vieille	05/09/2028	Close
 Rifugio Maison Vieille	05/10/2027	Fully booked
 Rifugio Maison Vieille	05/10/2028	Close
@@ -30900,7 +30900,7 @@ Rifugio Maison Vieille	21/05/2027	Fully booked
 Rifugio Maison Vieille	21/05/2028	Close
 Rifugio Maison Vieille	21/06/2027	Fully booked
 Rifugio Maison Vieille	21/06/2028	Close
-Rifugio Maison Vieille	21/07/2027	4 available
+Rifugio Maison Vieille	21/07/2027	1 available
 Rifugio Maison Vieille	21/07/2028	Close
 Rifugio Maison Vieille	21/08/2027	24 available
 Rifugio Maison Vieille	21/08/2028	Close
