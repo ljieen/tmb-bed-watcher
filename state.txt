@@ -15066,7 +15066,7 @@ Gîte Saint Louis	25/06/2027	7 available
 Gîte Saint Louis	25/06/2028	Close
 Gîte Saint Louis	25/07/2027	15 available
 Gîte Saint Louis	25/07/2028	Close
-Gîte Saint Louis	25/08/2027	10 available
+Gîte Saint Louis	25/08/2027	Fully booked
 Gîte Saint Louis	25/08/2028	Close
 Gîte Saint Louis	25/09/2027	Close
 Gîte Saint Louis	25/09/2028	Close
@@ -15426,7 +15426,7 @@ Gîte le Pontet	10/04/2027	2 available
 Gîte le Pontet	10/04/2028	Close
 Gîte le Pontet	10/05/2027	2 available
 Gîte le Pontet	10/05/2028	Close
-Gîte le Pontet	10/06/2027	61 available
+Gîte le Pontet	10/06/2027	48 available
 Gîte le Pontet	10/06/2028	Close
 Gîte le Pontet	10/07/2027	Fully booked
 Gîte le Pontet	10/07/2028	Close
@@ -22720,7 +22720,7 @@ Pension en Plein Air	12/07/2027	Fully booked
 Pension en Plein Air	12/07/2028	Close
 Pension en Plein Air	12/08/2027	67 available
 Pension en Plein Air	12/08/2028	Close
-Pension en Plein Air	12/09/2027	13 available
+Pension en Plein Air	12/09/2027	15 available
 Pension en Plein Air	12/09/2028	Close
 Pension en Plein Air	12/10/2027	Fully booked
 Pension en Plein Air	12/10/2028	Close
