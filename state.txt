@@ -3453,7 +3453,7 @@ Auberge du Truc	24/06/2027	Fully booked
 Auberge du Truc	24/06/2028	Close
 Auberge du Truc	24/07/2027	15 available
 Auberge du Truc	24/07/2028	Close
-Auberge du Truc	24/08/2027	10 available
+Auberge du Truc	24/08/2027	11 available
 Auberge du Truc	24/08/2028	Close
 Auberge du Truc	24/09/2027	Fully booked
 Auberge du Truc	24/09/2028	Close
@@ -9223,7 +9223,7 @@ Chalet Les Méandres (ex Tupilak)	23/06/2027	34 available
 Chalet Les Méandres (ex Tupilak)	23/06/2028	Close
 Chalet Les Méandres (ex Tupilak)	23/07/2027	34 available
 Chalet Les Méandres (ex Tupilak)	23/07/2028	Close
-Chalet Les Méandres (ex Tupilak)	23/08/2027	26 available
+Chalet Les Méandres (ex Tupilak)	23/08/2027	28 available
 Chalet Les Méandres (ex Tupilak)	23/08/2028	Close
 Chalet Les Méandres (ex Tupilak)	23/09/2027	40 available
 Chalet Les Méandres (ex Tupilak)	23/09/2028	Close
@@ -15598,7 +15598,7 @@ Gîte le Pontet	17/06/2027	17 available
 Gîte le Pontet	17/06/2028	Close
 Gîte le Pontet	17/07/2027	Fully booked
 Gîte le Pontet	17/07/2028	Close
-Gîte le Pontet	17/08/2027	36 available
+Gîte le Pontet	17/08/2027	26 available
 Gîte le Pontet	17/08/2028	Close
 Gîte le Pontet	17/09/2027	69 available
 Gîte le Pontet	17/09/2028	Close
@@ -28054,7 +28054,7 @@ Refuge du Fioux	23/06/2027	24 available
 Refuge du Fioux	23/06/2028	Close
 Refuge du Fioux	23/07/2027	24 available
 Refuge du Fioux	23/07/2028	Close
-Refuge du Fioux	23/08/2027	19 available
+Refuge du Fioux	23/08/2027	20 available
 Refuge du Fioux	23/08/2028	Close
 Refuge du Fioux	23/09/2027	Fully booked
 Refuge du Fioux	23/09/2028	Close
