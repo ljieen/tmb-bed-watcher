@@ -2894,7 +2894,7 @@ Auberge du Truc	01/05/2027	Fully booked
 Auberge du Truc	01/05/2028	Close
 Auberge du Truc	01/06/2027	Fully booked
 Auberge du Truc	01/06/2028	Close
-Auberge du Truc	01/07/2027	3 available
+Auberge du Truc	01/07/2027	4 available
 Auberge du Truc	01/07/2028	Close
 Auberge du Truc	01/08/2027	11 available
 Auberge du Truc	01/08/2028	Close
@@ -9737,7 +9737,7 @@ Gite le Randonneur du Mont Blanc	16/06/2027	27 available
 Gite le Randonneur du Mont Blanc	16/06/2028	Close
 Gite le Randonneur du Mont Blanc	16/07/2027	27 available
 Gite le Randonneur du Mont Blanc	16/07/2028	Close
-Gite le Randonneur du Mont Blanc	16/08/2027	12 available
+Gite le Randonneur du Mont Blanc	16/08/2027	11 available
 Gite le Randonneur du Mont Blanc	16/08/2028	Close
 Gite le Randonneur du Mont Blanc	16/09/2027	Fully booked
 Gite le Randonneur du Mont Blanc	16/09/2028	Close
@@ -19908,7 +19908,7 @@ Hôtel du Col de la Forclaz	19/06/2027	Fully booked
 Hôtel du Col de la Forclaz	19/06/2028	Close
 Hôtel du Col de la Forclaz	19/07/2027	Fully booked
 Hôtel du Col de la Forclaz	19/07/2028	Close
-Hôtel du Col de la Forclaz	19/08/2027	4 available
+Hôtel du Col de la Forclaz	19/08/2027	2 available
 Hôtel du Col de la Forclaz	19/08/2028	Close
 Hôtel du Col de la Forclaz	19/09/2027	10 available
 Hôtel du Col de la Forclaz	19/09/2028	Close
@@ -21396,7 +21396,7 @@ La Fouly Lodge	21/07/2027	1 available
 La Fouly Lodge	21/07/2028	Close
 La Fouly Lodge	21/08/2027	11 available
 La Fouly Lodge	21/08/2028	Close
-La Fouly Lodge	21/09/2027	15 available
+La Fouly Lodge	21/09/2027	11 available
 La Fouly Lodge	21/09/2028	Close
 La Fouly Lodge	21/10/2027	Close
 La Fouly Lodge	21/10/2028	Close
