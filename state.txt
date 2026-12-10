@@ -8793,7 +8793,7 @@ Chalet Les Méandres (ex Tupilak)	07/07/2027	22 available
 Chalet Les Méandres (ex Tupilak)	07/07/2028	Close
 Chalet Les Méandres (ex Tupilak)	07/08/2027	38 available
 Chalet Les Méandres (ex Tupilak)	07/08/2028	Close
-Chalet Les Méandres (ex Tupilak)	07/09/2027	28 available
+Chalet Les Méandres (ex Tupilak)	07/09/2027	27 available
 Chalet Les Méandres (ex Tupilak)	07/09/2028	Close
 Chalet Les Méandres (ex Tupilak)	07/10/2027	40 available
 Chalet Les Méandres (ex Tupilak)	07/10/2028	Close
@@ -8816,7 +8816,7 @@ Chalet Les Méandres (ex Tupilak)	08/07/2027	36 available
 Chalet Les Méandres (ex Tupilak)	08/07/2028	Close
 Chalet Les Méandres (ex Tupilak)	08/08/2027	35 available
 Chalet Les Méandres (ex Tupilak)	08/08/2028	Close
-Chalet Les Méandres (ex Tupilak)	08/09/2027	31 available
+Chalet Les Méandres (ex Tupilak)	08/09/2027	30 available
 Chalet Les Méandres (ex Tupilak)	08/09/2028	Close
 Chalet Les Méandres (ex Tupilak)	08/10/2027	40 available
 Chalet Les Méandres (ex Tupilak)	08/10/2028	Close
@@ -15436,7 +15436,7 @@ Gîte le Pontet	14/05/2027	2 available
 Gîte le Pontet	14/05/2028	Close
 Gîte le Pontet	14/06/2027	11 available
 Gîte le Pontet	14/06/2028	Close
-Gîte le Pontet	14/07/2027	43 available
+Gîte le Pontet	14/07/2027	46 available
 Gîte le Pontet	14/07/2028	Close
 Gîte le Pontet	14/08/2027	22 available
 Gîte le Pontet	14/08/2028	Close
@@ -15678,7 +15678,7 @@ Gîte le Pontet	24/06/2027	23 available
 Gîte le Pontet	24/06/2028	Close
 Gîte le Pontet	24/07/2027	5 available
 Gîte le Pontet	24/07/2028	Close
-Gîte le Pontet	24/08/2027	52 available
+Gîte le Pontet	24/08/2027	54 available
 Gîte le Pontet	24/08/2028	Close
 Gîte le Pontet	24/09/2027	76 available
 Gîte le Pontet	24/09/2028	Close
@@ -30199,7 +30199,7 @@ Rifugio G. Bertone	29/05/2027	Close
 Rifugio G. Bertone	29/05/2028	Close
 Rifugio G. Bertone	29/06/2027	Fully booked
 Rifugio G. Bertone	29/06/2028	Close
-Rifugio G. Bertone	29/07/2027	1 available
+Rifugio G. Bertone	29/07/2027	Fully booked
 Rifugio G. Bertone	29/07/2028	Close
 Rifugio G. Bertone	29/08/2027	4 available
 Rifugio G. Bertone	29/08/2028	Close
@@ -30221,7 +30221,7 @@ Rifugio G. Bertone	30/05/2027	Close
 Rifugio G. Bertone	30/05/2028	Close
 Rifugio G. Bertone	30/06/2027	Fully booked
 Rifugio G. Bertone	30/06/2028	Close
-Rifugio G. Bertone	30/07/2027	1 available
+Rifugio G. Bertone	30/07/2027	Fully booked
 Rifugio G. Bertone	30/07/2028	Close
 Rifugio G. Bertone	30/08/2027	Fully booked
 Rifugio G. Bertone	30/08/2028	Close
@@ -30874,7 +30874,7 @@ Rifugio Maison Vieille	27/06/2027	10 available
 Rifugio Maison Vieille	27/06/2028	Close
 Rifugio Maison Vieille	27/07/2027	26 available
 Rifugio Maison Vieille	27/07/2028	Close
-Rifugio Maison Vieille	27/08/2027	32 available
+Rifugio Maison Vieille	27/08/2027	36 available
 Rifugio Maison Vieille	27/08/2028	Close
 Rifugio Maison Vieille	27/09/2027	Fully booked
 Rifugio Maison Vieille	27/09/2028	Close
