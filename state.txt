@@ -1339,7 +1339,7 @@ Auberge Maya-Joie	27/04/2027	Fully booked
 Auberge Maya-Joie	27/04/2028	Close
 Auberge Maya-Joie	27/05/2027	Fully booked
 Auberge Maya-Joie	27/05/2028	Close
-Auberge Maya-Joie	27/06/2027	21 available
+Auberge Maya-Joie	27/06/2027	22 available
 Auberge Maya-Joie	27/06/2028	Close
 Auberge Maya-Joie	27/07/2027	4 available
 Auberge Maya-Joie	27/07/2028	Close
@@ -3260,7 +3260,7 @@ Auberge du Truc	17/06/2027	Fully booked
 Auberge du Truc	17/06/2028	Close
 Auberge du Truc	17/07/2027	13 available
 Auberge du Truc	17/07/2028	Close
-Auberge du Truc	17/08/2027	8 available
+Auberge du Truc	17/08/2027	4 available
 Auberge du Truc	17/08/2028	Close
 Auberge du Truc	17/09/2027	15 available
 Auberge du Truc	17/09/2028	Close
@@ -13725,7 +13725,7 @@ Gîte Michel Fagot	03/07/2027	5 available
 Gîte Michel Fagot	03/07/2028	Close
 Gîte Michel Fagot	03/08/2027	7 available
 Gîte Michel Fagot	03/08/2028	Close
-Gîte Michel Fagot	03/09/2027	18 available
+Gîte Michel Fagot	03/09/2027	22 available
 Gîte Michel Fagot	03/09/2028	Close
 Gîte Michel Fagot	03/10/2027	Fully booked
 Gîte Michel Fagot	03/10/2028	Close
@@ -13932,7 +13932,7 @@ Gîte Michel Fagot	12/07/2027	7 available
 Gîte Michel Fagot	12/07/2028	Close
 Gîte Michel Fagot	12/08/2027	15 available
 Gîte Michel Fagot	12/08/2028	Close
-Gîte Michel Fagot	12/09/2027	7 available
+Gîte Michel Fagot	12/09/2027	11 available
 Gîte Michel Fagot	12/09/2028	Close
 Gîte Michel Fagot	12/10/2027	Close
 Gîte Michel Fagot	12/10/2028	Close
@@ -24575,7 +24575,7 @@ Refuge de Nant Borrant	06/04/2027	Close
 Refuge de Nant Borrant	06/04/2028	Close
 Refuge de Nant Borrant	06/05/2027	Close
 Refuge de Nant Borrant	06/05/2028	Close
-Refuge de Nant Borrant	06/06/2027	15 available
+Refuge de Nant Borrant	06/06/2027	13 available
 Refuge de Nant Borrant	06/06/2028	Close
 Refuge de Nant Borrant	06/07/2027	Fully booked
 Refuge de Nant Borrant	06/07/2028	Close
