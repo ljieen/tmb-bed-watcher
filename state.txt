@@ -1315,7 +1315,7 @@ Auberge Maya-Joie	26/04/2027	Fully booked
 Auberge Maya-Joie	26/04/2028	Close
 Auberge Maya-Joie	26/05/2027	Fully booked
 Auberge Maya-Joie	26/05/2028	Close
-Auberge Maya-Joie	26/06/2027	46 available
+Auberge Maya-Joie	26/06/2027	47 available
 Auberge Maya-Joie	26/06/2028	Close
 Auberge Maya-Joie	26/07/2027	Close
 Auberge Maya-Joie	26/07/2028	Close
