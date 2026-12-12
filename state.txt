@@ -9863,7 +9863,7 @@ Gite le Randonneur du Mont Blanc	23/06/2027	27 available
 Gite le Randonneur du Mont Blanc	23/06/2028	Close
 Gite le Randonneur du Mont Blanc	23/07/2027	27 available
 Gite le Randonneur du Mont Blanc	23/07/2028	Close
-Gite le Randonneur du Mont Blanc	23/08/2027	23 available
+Gite le Randonneur du Mont Blanc	23/08/2027	25 available
 Gite le Randonneur du Mont Blanc	23/08/2028	Close
 Gite le Randonneur du Mont Blanc	23/09/2027	Fully booked
 Gite le Randonneur du Mont Blanc	23/09/2028	Close
@@ -14964,7 +14964,7 @@ Gîte Saint Louis	26/06/2027	13 available
 Gîte Saint Louis	26/06/2028	Close
 Gîte Saint Louis	26/07/2027	3 available
 Gîte Saint Louis	26/07/2028	Close
-Gîte Saint Louis	26/08/2027	1 available
+Gîte Saint Louis	26/08/2027	3 available
 Gîte Saint Louis	26/08/2028	Close
 Gîte Saint Louis	26/09/2027	Close
 Gîte Saint Louis	26/09/2028	Close
@@ -21376,7 +21376,7 @@ La Fouly Lodge	24/06/2027	6 available
 La Fouly Lodge	24/06/2028	Close
 La Fouly Lodge	24/07/2027	2 available
 La Fouly Lodge	24/07/2028	Close
-La Fouly Lodge	24/08/2027	6 available
+La Fouly Lodge	24/08/2027	8 available
 La Fouly Lodge	24/08/2028	Close
 La Fouly Lodge	24/09/2027	13 available
 La Fouly Lodge	24/09/2028	Close
@@ -25640,7 +25640,7 @@ Refuge de la Balme	22/06/2027	Fully booked
 Refuge de la Balme	22/06/2028	Close
 Refuge de la Balme	22/07/2027	Fully booked
 Refuge de la Balme	22/07/2028	Close
-Refuge de la Balme	22/08/2027	Fully booked
+Refuge de la Balme	22/08/2027	2 available
 Refuge de la Balme	22/08/2028	Close
 Refuge de la Balme	22/09/2027	Fully booked
 Refuge de la Balme	22/09/2028	Close
