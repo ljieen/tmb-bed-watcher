@@ -1055,7 +1055,7 @@ Auberge Maya-Joie	15/07/2027	Close
 Auberge Maya-Joie	15/07/2028	Close
 Auberge Maya-Joie	15/08/2027	39 available
 Auberge Maya-Joie	15/08/2028	Close
-Auberge Maya-Joie	15/09/2027	6 available
+Auberge Maya-Joie	15/09/2027	4 available
 Auberge Maya-Joie	15/09/2028	Close
 Auberge Maya-Joie	15/10/2027	Fully booked
 Auberge Maya-Joie	15/10/2028	Close
@@ -9288,7 +9288,7 @@ Chalet Les Méandres (ex Tupilak)	29/06/2027	23 available
 Chalet Les Méandres (ex Tupilak)	29/06/2028	Close
 Chalet Les Méandres (ex Tupilak)	29/07/2027	37 available
 Chalet Les Méandres (ex Tupilak)	29/07/2028	Close
-Chalet Les Méandres (ex Tupilak)	29/08/2027	33 available
+Chalet Les Méandres (ex Tupilak)	29/08/2027	39 available
 Chalet Les Méandres (ex Tupilak)	29/08/2028	Close
 Chalet Les Méandres (ex Tupilak)	29/09/2027	40 available
 Chalet Les Méandres (ex Tupilak)	29/09/2028	Close
@@ -9863,7 +9863,7 @@ Gite le Randonneur du Mont Blanc	23/06/2027	27 available
 Gite le Randonneur du Mont Blanc	23/06/2028	Close
 Gite le Randonneur du Mont Blanc	23/07/2027	27 available
 Gite le Randonneur du Mont Blanc	23/07/2028	Close
-Gite le Randonneur du Mont Blanc	23/08/2027	25 available
+Gite le Randonneur du Mont Blanc	23/08/2027	23 available
 Gite le Randonneur du Mont Blanc	23/08/2028	Close
 Gite le Randonneur du Mont Blanc	23/09/2027	Fully booked
 Gite le Randonneur du Mont Blanc	23/09/2028	Close
@@ -10273,7 +10273,7 @@ Gîte Alpage de La Peule	10/06/2027	42 available
 Gîte Alpage de La Peule	10/06/2028	Close
 Gîte Alpage de La Peule	10/07/2027	18 available
 Gîte Alpage de La Peule	10/07/2028	Close
-Gîte Alpage de La Peule	10/08/2027	24 available
+Gîte Alpage de La Peule	10/08/2027	26 available
 Gîte Alpage de La Peule	10/08/2028	Close
 Gîte Alpage de La Peule	10/09/2027	17 available
 Gîte Alpage de La Peule	10/09/2028	Close
@@ -11849,7 +11849,7 @@ Gîte Le Moulin	16/05/2027	Close
 Gîte Le Moulin	16/05/2028	Close
 Gîte Le Moulin	16/06/2027	8 available
 Gîte Le Moulin	16/06/2028	Close
-Gîte Le Moulin	16/07/2027	Fully booked
+Gîte Le Moulin	16/07/2027	3 available
 Gîte Le Moulin	16/07/2028	Close
 Gîte Le Moulin	16/08/2027	17 available
 Gîte Le Moulin	16/08/2028	Close
@@ -14080,7 +14080,7 @@ Gîte Michel Fagot	19/07/2027	14 available
 Gîte Michel Fagot	19/07/2028	Close
 Gîte Michel Fagot	19/08/2027	7 available
 Gîte Michel Fagot	19/08/2028	Close
-Gîte Michel Fagot	19/09/2027	20 available
+Gîte Michel Fagot	19/09/2027	18 available
 Gîte Michel Fagot	19/09/2028	Close
 Gîte Michel Fagot	19/10/2027	Close
 Gîte Michel Fagot	19/10/2028	Close
@@ -14584,7 +14584,7 @@ Gîte Saint Louis	10/06/2027	Fully booked
 Gîte Saint Louis	10/06/2028	Close
 Gîte Saint Louis	10/07/2027	2 available
 Gîte Saint Louis	10/07/2028	Close
-Gîte Saint Louis	10/08/2027	8 available
+Gîte Saint Louis	10/08/2027	10 available
 Gîte Saint Louis	10/08/2028	Close
 Gîte Saint Louis	10/09/2027	6 available
 Gîte Saint Louis	10/09/2028	Close
@@ -14964,7 +14964,7 @@ Gîte Saint Louis	26/06/2027	13 available
 Gîte Saint Louis	26/06/2028	Close
 Gîte Saint Louis	26/07/2027	3 available
 Gîte Saint Louis	26/07/2028	Close
-Gîte Saint Louis	26/08/2027	3 available
+Gîte Saint Louis	26/08/2027	1 available
 Gîte Saint Louis	26/08/2028	Close
 Gîte Saint Louis	26/09/2027	Close
 Gîte Saint Louis	26/09/2028	Close
@@ -15221,7 +15221,7 @@ Gîte le Pontet	06/11/2028	Close
 Gîte le Pontet	06/12/2027	Fully booked
 Gîte le Pontet	07/01/2027	39 available
 Gîte le Pontet	07/01/2028	Close
-Gîte le Pontet	07/02/2027	38 available
+Gîte le Pontet	07/02/2027	37 available
 Gîte le Pontet	07/02/2028	Close
 Gîte le Pontet	07/03/2027	39 available
 Gîte le Pontet	07/03/2028	Close
@@ -15244,7 +15244,7 @@ Gîte le Pontet	07/11/2028	Close
 Gîte le Pontet	07/12/2027	Fully booked
 Gîte le Pontet	08/01/2027	39 available
 Gîte le Pontet	08/01/2028	Close
-Gîte le Pontet	08/02/2027	38 available
+Gîte le Pontet	08/02/2027	37 available
 Gîte le Pontet	08/02/2028	Close
 Gîte le Pontet	08/03/2027	39 available
 Gîte le Pontet	08/03/2028	Close
@@ -15267,7 +15267,7 @@ Gîte le Pontet	08/11/2028	Close
 Gîte le Pontet	08/12/2027	Fully booked
 Gîte le Pontet	09/01/2027	39 available
 Gîte le Pontet	09/01/2028	Close
-Gîte le Pontet	09/02/2027	38 available
+Gîte le Pontet	09/02/2027	37 available
 Gîte le Pontet	09/02/2028	Close
 Gîte le Pontet	09/03/2027	39 available
 Gîte le Pontet	09/03/2028	Close
@@ -15325,7 +15325,7 @@ Gîte le Pontet	11/06/2027	39 available
 Gîte le Pontet	11/06/2028	Close
 Gîte le Pontet	11/07/2027	Fully booked
 Gîte le Pontet	11/07/2028	Close
-Gîte le Pontet	11/08/2027	36 available
+Gîte le Pontet	11/08/2027	32 available
 Gîte le Pontet	11/08/2028	Close
 Gîte le Pontet	11/09/2027	27 available
 Gîte le Pontet	11/09/2028	Close
@@ -15336,7 +15336,7 @@ Gîte le Pontet	11/11/2028	Close
 Gîte le Pontet	11/12/2027	Fully booked
 Gîte le Pontet	12/01/2027	39 available
 Gîte le Pontet	12/01/2028	Close
-Gîte le Pontet	12/02/2027	38 available
+Gîte le Pontet	12/02/2027	33 available
 Gîte le Pontet	12/02/2028	Close
 Gîte le Pontet	12/03/2027	39 available
 Gîte le Pontet	12/03/2028	Close
@@ -15359,7 +15359,7 @@ Gîte le Pontet	12/11/2028	Close
 Gîte le Pontet	12/12/2027	Fully booked
 Gîte le Pontet	13/01/2027	39 available
 Gîte le Pontet	13/01/2028	Close
-Gîte le Pontet	13/02/2027	38 available
+Gîte le Pontet	13/02/2027	33 available
 Gîte le Pontet	13/02/2028	Close
 Gîte le Pontet	13/03/2027	39 available
 Gîte le Pontet	13/03/2028	Close
@@ -18024,7 +18024,7 @@ Hôtel Funivia	03/10/2028	Close
 Hôtel Funivia	03/11/2027	Close
 Hôtel Funivia	03/11/2028	Close
 Hôtel Funivia	03/12/2027	Close
-Hôtel Funivia	04/01/2027	Close
+Hôtel Funivia	04/01/2027	Fully booked
 Hôtel Funivia	04/01/2028	Close
 Hôtel Funivia	04/02/2027	Close
 Hôtel Funivia	04/02/2028	Close
@@ -18047,7 +18047,7 @@ Hôtel Funivia	04/10/2028	Close
 Hôtel Funivia	04/11/2027	Close
 Hôtel Funivia	04/11/2028	Close
 Hôtel Funivia	04/12/2027	Close
-Hôtel Funivia	05/01/2027	Close
+Hôtel Funivia	05/01/2027	Fully booked
 Hôtel Funivia	05/01/2028	Close
 Hôtel Funivia	05/02/2027	Close
 Hôtel Funivia	05/02/2028	Close
@@ -18070,7 +18070,7 @@ Hôtel Funivia	05/10/2028	Close
 Hôtel Funivia	05/11/2027	Close
 Hôtel Funivia	05/11/2028	Close
 Hôtel Funivia	05/12/2027	Close
-Hôtel Funivia	06/01/2027	Close
+Hôtel Funivia	06/01/2027	Fully booked
 Hôtel Funivia	06/01/2028	Close
 Hôtel Funivia	06/02/2027	Close
 Hôtel Funivia	06/02/2028	Close
@@ -18093,7 +18093,7 @@ Hôtel Funivia	06/10/2028	Close
 Hôtel Funivia	06/11/2027	Close
 Hôtel Funivia	06/11/2028	Close
 Hôtel Funivia	06/12/2027	Close
-Hôtel Funivia	07/01/2027	Close
+Hôtel Funivia	07/01/2027	Fully booked
 Hôtel Funivia	07/01/2028	Close
 Hôtel Funivia	07/02/2027	Close
 Hôtel Funivia	07/02/2028	Close
@@ -18116,7 +18116,7 @@ Hôtel Funivia	07/10/2028	Close
 Hôtel Funivia	07/11/2027	Close
 Hôtel Funivia	07/11/2028	Close
 Hôtel Funivia	07/12/2027	Close
-Hôtel Funivia	08/01/2027	Close
+Hôtel Funivia	08/01/2027	Fully booked
 Hôtel Funivia	08/01/2028	Close
 Hôtel Funivia	08/02/2027	Close
 Hôtel Funivia	08/02/2028	Close
@@ -18139,7 +18139,7 @@ Hôtel Funivia	08/10/2028	Close
 Hôtel Funivia	08/11/2027	Close
 Hôtel Funivia	08/11/2028	Close
 Hôtel Funivia	08/12/2027	Close
-Hôtel Funivia	09/01/2027	Close
+Hôtel Funivia	09/01/2027	Fully booked
 Hôtel Funivia	09/01/2028	Close
 Hôtel Funivia	09/02/2027	Close
 Hôtel Funivia	09/02/2028	Close
@@ -18162,7 +18162,7 @@ Hôtel Funivia	09/10/2028	Close
 Hôtel Funivia	09/11/2027	Close
 Hôtel Funivia	09/11/2028	Close
 Hôtel Funivia	09/12/2027	Close
-Hôtel Funivia	10/01/2027	Close
+Hôtel Funivia	10/01/2027	Fully booked
 Hôtel Funivia	10/01/2028	Close
 Hôtel Funivia	10/02/2027	Close
 Hôtel Funivia	10/02/2028	Close
@@ -18185,7 +18185,7 @@ Hôtel Funivia	10/10/2028	Close
 Hôtel Funivia	10/11/2027	Close
 Hôtel Funivia	10/11/2028	Close
 Hôtel Funivia	10/12/2027	Close
-Hôtel Funivia	11/01/2027	Close
+Hôtel Funivia	11/01/2027	Fully booked
 Hôtel Funivia	11/01/2028	Close
 Hôtel Funivia	11/02/2027	Close
 Hôtel Funivia	11/02/2028	Close
@@ -18220,7 +18220,7 @@ Hôtel Funivia	12/05/2027	Close
 Hôtel Funivia	12/05/2028	Close
 Hôtel Funivia	12/06/2027	16 available
 Hôtel Funivia	12/06/2028	Close
-Hôtel Funivia	12/07/2027	2 available
+Hôtel Funivia	12/07/2027	Fully booked
 Hôtel Funivia	12/07/2028	Close
 Hôtel Funivia	12/08/2027	Fully booked
 Hôtel Funivia	12/08/2028	Close
@@ -18266,7 +18266,7 @@ Hôtel Funivia	14/05/2027	Close
 Hôtel Funivia	14/05/2028	Close
 Hôtel Funivia	14/06/2027	16 available
 Hôtel Funivia	14/06/2028	Close
-Hôtel Funivia	14/07/2027	14 available
+Hôtel Funivia	14/07/2027	6 available
 Hôtel Funivia	14/07/2028	Close
 Hôtel Funivia	14/08/2027	Fully booked
 Hôtel Funivia	14/08/2028	Close
@@ -18386,7 +18386,7 @@ Hôtel Funivia	19/05/2027	Close
 Hôtel Funivia	19/05/2028	Close
 Hôtel Funivia	19/06/2027	14 available
 Hôtel Funivia	19/06/2028	Close
-Hôtel Funivia	19/07/2027	10 available
+Hôtel Funivia	19/07/2027	6 available
 Hôtel Funivia	19/07/2028	Close
 Hôtel Funivia	19/08/2027	Fully booked
 Hôtel Funivia	19/08/2028	Close
@@ -18434,7 +18434,7 @@ Hôtel Funivia	21/05/2027	Close
 Hôtel Funivia	21/05/2028	Close
 Hôtel Funivia	21/06/2027	8 available
 Hôtel Funivia	21/06/2028	Close
-Hôtel Funivia	21/07/2027	12 available
+Hôtel Funivia	21/07/2027	8 available
 Hôtel Funivia	21/07/2028	Close
 Hôtel Funivia	21/08/2027	Fully booked
 Hôtel Funivia	21/08/2028	Close
@@ -18486,7 +18486,7 @@ Hôtel Funivia	23/07/2027	Fully booked
 Hôtel Funivia	23/07/2028	Close
 Hôtel Funivia	23/08/2027	8 available
 Hôtel Funivia	23/08/2028	Close
-Hôtel Funivia	23/09/2027	10 available
+Hôtel Funivia	23/09/2027	8 available
 Hôtel Funivia	23/09/2028	Close
 Hôtel Funivia	23/10/2027	Fully booked
 Hôtel Funivia	23/10/2028	Close
@@ -18530,7 +18530,7 @@ Hôtel Funivia	25/05/2027	Close
 Hôtel Funivia	25/05/2028	Close
 Hôtel Funivia	25/06/2027	8 available
 Hôtel Funivia	25/06/2028	Close
-Hôtel Funivia	25/07/2027	14 available
+Hôtel Funivia	25/07/2027	10 available
 Hôtel Funivia	25/07/2028	Close
 Hôtel Funivia	25/08/2027	Fully booked
 Hôtel Funivia	25/08/2028	Close
@@ -18578,7 +18578,7 @@ Hôtel Funivia	27/05/2027	Close
 Hôtel Funivia	27/05/2028	Close
 Hôtel Funivia	27/06/2027	8 available
 Hôtel Funivia	27/06/2028	Close
-Hôtel Funivia	27/07/2027	14 available
+Hôtel Funivia	27/07/2027	10 available
 Hôtel Funivia	27/07/2028	Close
 Hôtel Funivia	27/08/2027	Fully booked
 Hôtel Funivia	27/08/2028	Close
@@ -21376,7 +21376,7 @@ La Fouly Lodge	24/06/2027	6 available
 La Fouly Lodge	24/06/2028	Close
 La Fouly Lodge	24/07/2027	2 available
 La Fouly Lodge	24/07/2028	Close
-La Fouly Lodge	24/08/2027	8 available
+La Fouly Lodge	24/08/2027	6 available
 La Fouly Lodge	24/08/2028	Close
 La Fouly Lodge	24/09/2027	13 available
 La Fouly Lodge	24/09/2028	Close
@@ -22025,7 +22025,7 @@ Les Chambres du Soleil	21/07/2027	Fully booked
 Les Chambres du Soleil	21/07/2028	Close
 Les Chambres du Soleil	21/08/2027	Fully booked
 Les Chambres du Soleil	21/08/2028	Close
-Les Chambres du Soleil	21/09/2027	3 available
+Les Chambres du Soleil	21/09/2027	Fully booked
 Les Chambres du Soleil	21/09/2028	Close
 Les Chambres du Soleil	21/10/2027	Fully booked
 Les Chambres du Soleil	21/10/2028	Close
@@ -23408,7 +23408,7 @@ Refuge Le Peuty	19/04/2027	Close
 Refuge Le Peuty	19/04/2028	Close
 Refuge Le Peuty	19/05/2027	Close
 Refuge Le Peuty	19/05/2028	Close
-Refuge Le Peuty	19/06/2027	3 available
+Refuge Le Peuty	19/06/2027	Fully booked
 Refuge Le Peuty	19/06/2028	Close
 Refuge Le Peuty	19/07/2027	Fully booked
 Refuge Le Peuty	19/07/2028	Close
@@ -24876,7 +24876,7 @@ Refuge de Nant Borrant	20/07/2027	Fully booked
 Refuge de Nant Borrant	20/07/2028	Close
 Refuge de Nant Borrant	20/08/2027	Fully booked
 Refuge de Nant Borrant	20/08/2028	Close
-Refuge de Nant Borrant	20/09/2027	32 available
+Refuge de Nant Borrant	20/09/2027	30 available
 Refuge de Nant Borrant	20/09/2028	Close
 Refuge de Nant Borrant	20/10/2027	Fully booked
 Refuge de Nant Borrant	20/10/2028	Close
@@ -25640,7 +25640,7 @@ Refuge de la Balme	22/06/2027	Fully booked
 Refuge de la Balme	22/06/2028	Close
 Refuge de la Balme	22/07/2027	Fully booked
 Refuge de la Balme	22/07/2028	Close
-Refuge de la Balme	22/08/2027	2 available
+Refuge de la Balme	22/08/2027	Fully booked
 Refuge de la Balme	22/08/2028	Close
 Refuge de la Balme	22/09/2027	Fully booked
 Refuge de la Balme	22/09/2028	Close
@@ -27985,7 +27985,7 @@ Refuge du Fioux	30/06/2027	21 available
 Refuge du Fioux	30/06/2028	Close
 Refuge du Fioux	30/07/2027	20 available
 Refuge du Fioux	30/07/2028	Close
-Refuge du Fioux	30/08/2027	2 available
+Refuge du Fioux	30/08/2027	8 available
 Refuge du Fioux	30/08/2028	Close
 Refuge du Fioux	30/09/2027	Fully booked
 Refuge du Fioux	30/09/2028	Close
@@ -28159,7 +28159,7 @@ Relais d'Arpette	07/05/2027	Close
 Relais d'Arpette	07/05/2028	Close
 Relais d'Arpette	07/06/2027	137 available
 Relais d'Arpette	07/06/2028	Close
-Relais d'Arpette	07/07/2027	36 available
+Relais d'Arpette	07/07/2027	35 available
 Relais d'Arpette	07/07/2028	Close
 Relais d'Arpette	07/08/2027	63 available
 Relais d'Arpette	07/08/2028	Close
@@ -28831,7 +28831,7 @@ Rifugio Chapy Mont Blanc	05/05/2027	Close
 Rifugio Chapy Mont Blanc	05/05/2028	Close
 Rifugio Chapy Mont Blanc	05/06/2027	Close
 Rifugio Chapy Mont Blanc	05/06/2028	Close
-Rifugio Chapy Mont Blanc	05/07/2027	19 available
+Rifugio Chapy Mont Blanc	05/07/2027	18 available
 Rifugio Chapy Mont Blanc	05/07/2028	Close
 Rifugio Chapy Mont Blanc	05/08/2027	18 available
 Rifugio Chapy Mont Blanc	05/08/2028	Close
@@ -29708,7 +29708,7 @@ Rifugio G. Bertone	12/04/2027	Close
 Rifugio G. Bertone	12/04/2028	Close
 Rifugio G. Bertone	12/05/2027	Close
 Rifugio G. Bertone	12/05/2028	Close
-Rifugio G. Bertone	12/06/2027	1 available
+Rifugio G. Bertone	12/06/2027	Fully booked
 Rifugio G. Bertone	12/06/2028	Close
 Rifugio G. Bertone	12/07/2027	Fully booked
 Rifugio G. Bertone	12/07/2028	Close
@@ -30338,7 +30338,7 @@ Rifugio Maison Vieille	08/06/2027	38 available
 Rifugio Maison Vieille	08/06/2028	Close
 Rifugio Maison Vieille	08/07/2027	3 available
 Rifugio Maison Vieille	08/07/2028	Close
-Rifugio Maison Vieille	08/08/2027	13 available
+Rifugio Maison Vieille	08/08/2027	15 available
 Rifugio Maison Vieille	08/08/2028	Close
 Rifugio Maison Vieille	08/09/2027	Fully booked
 Rifugio Maison Vieille	08/09/2028	Close
@@ -30897,7 +30897,7 @@ Rifugio Monte Bianco - Cai Uget	01/07/2027	10 available
 Rifugio Monte Bianco - Cai Uget	01/07/2028	Close
 Rifugio Monte Bianco - Cai Uget	01/08/2027	27 available
 Rifugio Monte Bianco - Cai Uget	01/08/2028	Close
-Rifugio Monte Bianco - Cai Uget	01/09/2027	6 available
+Rifugio Monte Bianco - Cai Uget	01/09/2027	8 available
 Rifugio Monte Bianco - Cai Uget	01/09/2028	Close
 Rifugio Monte Bianco - Cai Uget	01/10/2027	Fully booked
 Rifugio Monte Bianco - Cai Uget	01/10/2028	Close
@@ -30918,9 +30918,9 @@ Rifugio Monte Bianco - Cai Uget	02/06/2027	6 available
 Rifugio Monte Bianco - Cai Uget	02/06/2028	Close
 Rifugio Monte Bianco - Cai Uget	02/07/2027	51 available
 Rifugio Monte Bianco - Cai Uget	02/07/2028	Close
-Rifugio Monte Bianco - Cai Uget	02/08/2027	25 available
+Rifugio Monte Bianco - Cai Uget	02/08/2027	22 available
 Rifugio Monte Bianco - Cai Uget	02/08/2028	Close
-Rifugio Monte Bianco - Cai Uget	02/09/2027	Fully booked
+Rifugio Monte Bianco - Cai Uget	02/09/2027	8 available
 Rifugio Monte Bianco - Cai Uget	02/09/2028	Close
 Rifugio Monte Bianco - Cai Uget	02/10/2027	Fully booked
 Rifugio Monte Bianco - Cai Uget	02/10/2028	Close
@@ -30941,7 +30941,7 @@ Rifugio Monte Bianco - Cai Uget	03/06/2027	38 available
 Rifugio Monte Bianco - Cai Uget	03/06/2028	Close
 Rifugio Monte Bianco - Cai Uget	03/07/2027	9 available
 Rifugio Monte Bianco - Cai Uget	03/07/2028	Close
-Rifugio Monte Bianco - Cai Uget	03/08/2027	Fully booked
+Rifugio Monte Bianco - Cai Uget	03/08/2027	2 available
 Rifugio Monte Bianco - Cai Uget	03/08/2028	Close
 Rifugio Monte Bianco - Cai Uget	03/09/2027	26 available
 Rifugio Monte Bianco - Cai Uget	03/09/2028	Close
@@ -30964,9 +30964,9 @@ Rifugio Monte Bianco - Cai Uget	04/06/2027	39 available
 Rifugio Monte Bianco - Cai Uget	04/06/2028	Close
 Rifugio Monte Bianco - Cai Uget	04/07/2027	6 available
 Rifugio Monte Bianco - Cai Uget	04/07/2028	Close
-Rifugio Monte Bianco - Cai Uget	04/08/2027	6 available
+Rifugio Monte Bianco - Cai Uget	04/08/2027	8 available
 Rifugio Monte Bianco - Cai Uget	04/08/2028	Close
-Rifugio Monte Bianco - Cai Uget	04/09/2027	Fully booked
+Rifugio Monte Bianco - Cai Uget	04/09/2027	7 available
 Rifugio Monte Bianco - Cai Uget	04/09/2028	Close
 Rifugio Monte Bianco - Cai Uget	04/10/2027	Fully booked
 Rifugio Monte Bianco - Cai Uget	04/10/2028	Close
@@ -31033,7 +31033,7 @@ Rifugio Monte Bianco - Cai Uget	07/06/2027	57 available
 Rifugio Monte Bianco - Cai Uget	07/06/2028	Close
 Rifugio Monte Bianco - Cai Uget	07/07/2027	Fully booked
 Rifugio Monte Bianco - Cai Uget	07/07/2028	Close
-Rifugio Monte Bianco - Cai Uget	07/08/2027	8 available
+Rifugio Monte Bianco - Cai Uget	07/08/2027	12 available
 Rifugio Monte Bianco - Cai Uget	07/08/2028	Close
 Rifugio Monte Bianco - Cai Uget	07/09/2027	3 available
 Rifugio Monte Bianco - Cai Uget	07/09/2028	Close
@@ -31058,7 +31058,7 @@ Rifugio Monte Bianco - Cai Uget	08/07/2027	12 available
 Rifugio Monte Bianco - Cai Uget	08/07/2028	Close
 Rifugio Monte Bianco - Cai Uget	08/08/2027	21 available
 Rifugio Monte Bianco - Cai Uget	08/08/2028	Close
-Rifugio Monte Bianco - Cai Uget	08/09/2027	1 available
+Rifugio Monte Bianco - Cai Uget	08/09/2027	5 available
 Rifugio Monte Bianco - Cai Uget	08/09/2028	Close
 Rifugio Monte Bianco - Cai Uget	08/10/2027	Fully booked
 Rifugio Monte Bianco - Cai Uget	08/10/2028	Close
@@ -31081,7 +31081,7 @@ Rifugio Monte Bianco - Cai Uget	09/07/2027	46 available
 Rifugio Monte Bianco - Cai Uget	09/07/2028	Close
 Rifugio Monte Bianco - Cai Uget	09/08/2027	16 available
 Rifugio Monte Bianco - Cai Uget	09/08/2028	Close
-Rifugio Monte Bianco - Cai Uget	09/09/2027	Fully booked
+Rifugio Monte Bianco - Cai Uget	09/09/2027	8 available
 Rifugio Monte Bianco - Cai Uget	09/09/2028	Close
 Rifugio Monte Bianco - Cai Uget	09/10/2027	Fully booked
 Rifugio Monte Bianco - Cai Uget	09/10/2028	Close
@@ -31102,7 +31102,7 @@ Rifugio Monte Bianco - Cai Uget	10/06/2027	48 available
 Rifugio Monte Bianco - Cai Uget	10/06/2028	Close
 Rifugio Monte Bianco - Cai Uget	10/07/2027	6 available
 Rifugio Monte Bianco - Cai Uget	10/07/2028	Close
-Rifugio Monte Bianco - Cai Uget	10/08/2027	2 available
+Rifugio Monte Bianco - Cai Uget	10/08/2027	8 available
 Rifugio Monte Bianco - Cai Uget	10/08/2028	Close
 Rifugio Monte Bianco - Cai Uget	10/09/2027	21 available
 Rifugio Monte Bianco - Cai Uget	10/09/2028	Close
@@ -31125,9 +31125,9 @@ Rifugio Monte Bianco - Cai Uget	11/06/2027	60 available
 Rifugio Monte Bianco - Cai Uget	11/06/2028	Close
 Rifugio Monte Bianco - Cai Uget	11/07/2027	6 available
 Rifugio Monte Bianco - Cai Uget	11/07/2028	Close
-Rifugio Monte Bianco - Cai Uget	11/08/2027	8 available
+Rifugio Monte Bianco - Cai Uget	11/08/2027	10 available
 Rifugio Monte Bianco - Cai Uget	11/08/2028	Close
-Rifugio Monte Bianco - Cai Uget	11/09/2027	4 available
+Rifugio Monte Bianco - Cai Uget	11/09/2027	11 available
 Rifugio Monte Bianco - Cai Uget	11/09/2028	Close
 Rifugio Monte Bianco - Cai Uget	11/10/2027	Fully booked
 Rifugio Monte Bianco - Cai Uget	11/10/2028	Close
@@ -31148,7 +31148,7 @@ Rifugio Monte Bianco - Cai Uget	12/06/2027	64 available
 Rifugio Monte Bianco - Cai Uget	12/06/2028	Close
 Rifugio Monte Bianco - Cai Uget	12/07/2027	12 available
 Rifugio Monte Bianco - Cai Uget	12/07/2028	Close
-Rifugio Monte Bianco - Cai Uget	12/08/2027	Fully booked
+Rifugio Monte Bianco - Cai Uget	12/08/2027	7 available
 Rifugio Monte Bianco - Cai Uget	12/08/2028	Close
 Rifugio Monte Bianco - Cai Uget	12/09/2027	12 available
 Rifugio Monte Bianco - Cai Uget	12/09/2028	Close
@@ -31171,7 +31171,7 @@ Rifugio Monte Bianco - Cai Uget	13/06/2027	33 available
 Rifugio Monte Bianco - Cai Uget	13/06/2028	Close
 Rifugio Monte Bianco - Cai Uget	13/07/2027	Fully booked
 Rifugio Monte Bianco - Cai Uget	13/07/2028	Close
-Rifugio Monte Bianco - Cai Uget	13/08/2027	38 available
+Rifugio Monte Bianco - Cai Uget	13/08/2027	40 available
 Rifugio Monte Bianco - Cai Uget	13/08/2028	Close
 Rifugio Monte Bianco - Cai Uget	13/09/2027	16 available
 Rifugio Monte Bianco - Cai Uget	13/09/2028	Close
@@ -31195,9 +31195,9 @@ Rifugio Monte Bianco - Cai Uget	14/06/2027	16 available
 Rifugio Monte Bianco - Cai Uget	14/06/2028	Close
 Rifugio Monte Bianco - Cai Uget	14/07/2027	2 available
 Rifugio Monte Bianco - Cai Uget	14/07/2028	Close
-Rifugio Monte Bianco - Cai Uget	14/08/2027	3 available
+Rifugio Monte Bianco - Cai Uget	14/08/2027	10 available
 Rifugio Monte Bianco - Cai Uget	14/08/2028	Close
-Rifugio Monte Bianco - Cai Uget	14/09/2027	Fully booked
+Rifugio Monte Bianco - Cai Uget	14/09/2027	6 available
 Rifugio Monte Bianco - Cai Uget	14/09/2028	Close
 Rifugio Monte Bianco - Cai Uget	14/10/2027	Fully booked
 Rifugio Monte Bianco - Cai Uget	14/10/2028	Close
@@ -31221,7 +31221,7 @@ Rifugio Monte Bianco - Cai Uget	15/07/2027	8 available
 Rifugio Monte Bianco - Cai Uget	15/07/2028	Close
 Rifugio Monte Bianco - Cai Uget	15/08/2027	27 available
 Rifugio Monte Bianco - Cai Uget	15/08/2028	Close
-Rifugio Monte Bianco - Cai Uget	15/09/2027	Fully booked
+Rifugio Monte Bianco - Cai Uget	15/09/2027	2 available
 Rifugio Monte Bianco - Cai Uget	15/09/2028	Close
 Rifugio Monte Bianco - Cai Uget	15/10/2027	Fully booked
 Rifugio Monte Bianco - Cai Uget	15/10/2028	Close
@@ -31245,7 +31245,7 @@ Rifugio Monte Bianco - Cai Uget	16/07/2027	43 available
 Rifugio Monte Bianco - Cai Uget	16/07/2028	Close
 Rifugio Monte Bianco - Cai Uget	16/08/2027	14 available
 Rifugio Monte Bianco - Cai Uget	16/08/2028	Close
-Rifugio Monte Bianco - Cai Uget	16/09/2027	Fully booked
+Rifugio Monte Bianco - Cai Uget	16/09/2027	3 available
 Rifugio Monte Bianco - Cai Uget	16/09/2028	Close
 Rifugio Monte Bianco - Cai Uget	16/10/2027	Fully booked
 Rifugio Monte Bianco - Cai Uget	16/10/2028	Close
@@ -31267,7 +31267,7 @@ Rifugio Monte Bianco - Cai Uget	17/06/2027	33 available
 Rifugio Monte Bianco - Cai Uget	17/06/2028	Close
 Rifugio Monte Bianco - Cai Uget	17/07/2027	6 available
 Rifugio Monte Bianco - Cai Uget	17/07/2028	Close
-Rifugio Monte Bianco - Cai Uget	17/08/2027	Fully booked
+Rifugio Monte Bianco - Cai Uget	17/08/2027	4 available
 Rifugio Monte Bianco - Cai Uget	17/08/2028	Close
 Rifugio Monte Bianco - Cai Uget	17/09/2027	35 available
 Rifugio Monte Bianco - Cai Uget	17/09/2028	Close
@@ -31291,7 +31291,7 @@ Rifugio Monte Bianco - Cai Uget	18/06/2027	26 available
 Rifugio Monte Bianco - Cai Uget	18/06/2028	Close
 Rifugio Monte Bianco - Cai Uget	18/07/2027	26 available
 Rifugio Monte Bianco - Cai Uget	18/07/2028	Close
-Rifugio Monte Bianco - Cai Uget	18/08/2027	2 available
+Rifugio Monte Bianco - Cai Uget	18/08/2027	4 available
 Rifugio Monte Bianco - Cai Uget	18/08/2028	Close
 Rifugio Monte Bianco - Cai Uget	18/09/2027	52 available
 Rifugio Monte Bianco - Cai Uget	18/09/2028	Close
@@ -31315,7 +31315,7 @@ Rifugio Monte Bianco - Cai Uget	19/06/2027	9 available
 Rifugio Monte Bianco - Cai Uget	19/06/2028	Close
 Rifugio Monte Bianco - Cai Uget	19/07/2027	12 available
 Rifugio Monte Bianco - Cai Uget	19/07/2028	Close
-Rifugio Monte Bianco - Cai Uget	19/08/2027	2 available
+Rifugio Monte Bianco - Cai Uget	19/08/2027	10 available
 Rifugio Monte Bianco - Cai Uget	19/08/2028	Close
 Rifugio Monte Bianco - Cai Uget	19/09/2027	42 available
 Rifugio Monte Bianco - Cai Uget	19/09/2028	Close
@@ -31363,7 +31363,7 @@ Rifugio Monte Bianco - Cai Uget	21/06/2027	16 available
 Rifugio Monte Bianco - Cai Uget	21/06/2028	Close
 Rifugio Monte Bianco - Cai Uget	21/07/2027	3 available
 Rifugio Monte Bianco - Cai Uget	21/07/2028	Close
-Rifugio Monte Bianco - Cai Uget	21/08/2027	Fully booked
+Rifugio Monte Bianco - Cai Uget	21/08/2027	4 available
 Rifugio Monte Bianco - Cai Uget	21/08/2028	Close
 Rifugio Monte Bianco - Cai Uget	21/09/2027	28 available
 Rifugio Monte Bianco - Cai Uget	21/09/2028	Close
@@ -31389,7 +31389,7 @@ Rifugio Monte Bianco - Cai Uget	22/07/2027	8 available
 Rifugio Monte Bianco - Cai Uget	22/07/2028	Close
 Rifugio Monte Bianco - Cai Uget	22/08/2027	22 available
 Rifugio Monte Bianco - Cai Uget	22/08/2028	Close
-Rifugio Monte Bianco - Cai Uget	22/09/2027	38 available
+Rifugio Monte Bianco - Cai Uget	22/09/2027	22 available
 Rifugio Monte Bianco - Cai Uget	22/09/2028	Close
 Rifugio Monte Bianco - Cai Uget	22/10/2027	Fully booked
 Rifugio Monte Bianco - Cai Uget	22/10/2028	Close
@@ -31435,7 +31435,7 @@ Rifugio Monte Bianco - Cai Uget	24/06/2027	7 available
 Rifugio Monte Bianco - Cai Uget	24/06/2028	Close
 Rifugio Monte Bianco - Cai Uget	24/07/2027	16 available
 Rifugio Monte Bianco - Cai Uget	24/07/2028	Close
-Rifugio Monte Bianco - Cai Uget	24/08/2027	1 available
+Rifugio Monte Bianco - Cai Uget	24/08/2027	7 available
 Rifugio Monte Bianco - Cai Uget	24/08/2028	Close
 Rifugio Monte Bianco - Cai Uget	24/09/2027	Fully booked
 Rifugio Monte Bianco - Cai Uget	24/09/2028	Close
@@ -31483,7 +31483,7 @@ Rifugio Monte Bianco - Cai Uget	26/06/2027	8 available
 Rifugio Monte Bianco - Cai Uget	26/06/2028	Close
 Rifugio Monte Bianco - Cai Uget	26/07/2027	16 available
 Rifugio Monte Bianco - Cai Uget	26/07/2028	Close
-Rifugio Monte Bianco - Cai Uget	26/08/2027	4 available
+Rifugio Monte Bianco - Cai Uget	26/08/2027	11 available
 Rifugio Monte Bianco - Cai Uget	26/08/2028	Close
 Rifugio Monte Bianco - Cai Uget	26/09/2027	Fully booked
 Rifugio Monte Bianco - Cai Uget	26/09/2028	Close
@@ -31531,7 +31531,7 @@ Rifugio Monte Bianco - Cai Uget	28/06/2027	33 available
 Rifugio Monte Bianco - Cai Uget	28/06/2028	Close
 Rifugio Monte Bianco - Cai Uget	28/07/2027	Fully booked
 Rifugio Monte Bianco - Cai Uget	28/07/2028	Close
-Rifugio Monte Bianco - Cai Uget	28/08/2027	3 available
+Rifugio Monte Bianco - Cai Uget	28/08/2027	10 available
 Rifugio Monte Bianco - Cai Uget	28/08/2028	Close
 Rifugio Monte Bianco - Cai Uget	28/09/2027	Fully booked
 Rifugio Monte Bianco - Cai Uget	28/09/2028	Close
@@ -31594,7 +31594,7 @@ Rifugio Monte Bianco - Cai Uget	31/05/2027	39 available
 Rifugio Monte Bianco - Cai Uget	31/05/2028	Close
 Rifugio Monte Bianco - Cai Uget	31/07/2027	7 available
 Rifugio Monte Bianco - Cai Uget	31/07/2028	Close
-Rifugio Monte Bianco - Cai Uget	31/08/2027	2 available
+Rifugio Monte Bianco - Cai Uget	31/08/2027	8 available
 Rifugio Monte Bianco - Cai Uget	31/08/2028	Close
 Rifugio Monte Bianco - Cai Uget	31/10/2027	Fully booked
 Rifugio Monte Bianco - Cai Uget	31/10/2028	Close
