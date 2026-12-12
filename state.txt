@@ -477,7 +477,7 @@ Auberge Gîte Bon Abri	21/05/2027	Fully booked
 Auberge Gîte Bon Abri	21/05/2028	Close
 Auberge Gîte Bon Abri	21/06/2027	Fully booked
 Auberge Gîte Bon Abri	21/06/2028	Close
-Auberge Gîte Bon Abri	21/07/2027	31 available
+Auberge Gîte Bon Abri	21/07/2027	27 available
 Auberge Gîte Bon Abri	21/07/2028	Close
 Auberge Gîte Bon Abri	21/08/2027	17 available
 Auberge Gîte Bon Abri	21/08/2028	Close
@@ -647,7 +647,7 @@ Auberge Gîte Bon Abri	28/06/2027	5 available
 Auberge Gîte Bon Abri	28/06/2028	Close
 Auberge Gîte Bon Abri	28/07/2027	19 available
 Auberge Gîte Bon Abri	28/07/2028	Close
-Auberge Gîte Bon Abri	28/08/2027	44 available
+Auberge Gîte Bon Abri	28/08/2027	42 available
 Auberge Gîte Bon Abri	28/08/2028	Close
 Auberge Gîte Bon Abri	28/09/2027	Fully booked
 Auberge Gîte Bon Abri	28/09/2028	Close
@@ -2396,7 +2396,7 @@ Auberge des Glaciers	11/06/2027	47 available
 Auberge des Glaciers	11/06/2028	Close
 Auberge des Glaciers	11/07/2027	Fully booked
 Auberge des Glaciers	11/07/2028	Close
-Auberge des Glaciers	11/08/2027	3 available
+Auberge des Glaciers	11/08/2027	1 available
 Auberge des Glaciers	11/08/2028	Close
 Auberge des Glaciers	11/09/2027	Fully booked
 Auberge des Glaciers	11/09/2028	Close
@@ -2442,7 +2442,7 @@ Auberge des Glaciers	13/06/2027	45 available
 Auberge des Glaciers	13/06/2028	Close
 Auberge des Glaciers	13/07/2027	Fully booked
 Auberge des Glaciers	13/07/2028	Close
-Auberge des Glaciers	13/08/2027	39 available
+Auberge des Glaciers	13/08/2027	37 available
 Auberge des Glaciers	13/08/2028	Close
 Auberge des Glaciers	13/09/2027	Fully booked
 Auberge des Glaciers	13/09/2028	Close
@@ -5019,7 +5019,7 @@ Auberge la Grande Ourse	31/05/2027	Fully booked
 Auberge la Grande Ourse	31/05/2028	Close
 Auberge la Grande Ourse	31/07/2027	Fully booked
 Auberge la Grande Ourse	31/07/2028	Close
-Auberge la Grande Ourse	31/08/2027	2 available
+Auberge la Grande Ourse	31/08/2027	1 available
 Auberge la Grande Ourse	31/08/2028	Close
 Auberge la Grande Ourse	31/10/2027	Fully booked
 Auberge la Grande Ourse	31/10/2028	Close
@@ -5921,7 +5921,7 @@ Cabane du Combal	08/07/2027	Close
 Cabane du Combal	08/07/2028	Close
 Cabane du Combal	08/08/2027	Fully booked
 Cabane du Combal	08/08/2028	Close
-Cabane du Combal	08/09/2027	Fully booked
+Cabane du Combal	08/09/2027	Close
 Cabane du Combal	08/09/2028	Close
 Cabane du Combal	08/10/2027	Fully booked
 Cabane du Combal	08/10/2028	Close
@@ -7215,7 +7215,7 @@ Chalet Alpin du Tour (FFCAM)	02/05/2027	20 available
 Chalet Alpin du Tour (FFCAM)	02/05/2028	Close
 Chalet Alpin du Tour (FFCAM)	02/06/2027	20 available
 Chalet Alpin du Tour (FFCAM)	02/06/2028	Close
-Chalet Alpin du Tour (FFCAM)	02/07/2027	17 available
+Chalet Alpin du Tour (FFCAM)	02/07/2027	15 available
 Chalet Alpin du Tour (FFCAM)	02/07/2028	Close
 Chalet Alpin du Tour (FFCAM)	02/08/2027	28 available
 Chalet Alpin du Tour (FFCAM)	02/08/2028	Close
@@ -8813,7 +8813,7 @@ Chalet Les Méandres (ex Tupilak)	09/06/2027	40 available
 Chalet Les Méandres (ex Tupilak)	09/06/2028	Close
 Chalet Les Méandres (ex Tupilak)	09/07/2027	27 available
 Chalet Les Méandres (ex Tupilak)	09/07/2028	Close
-Chalet Les Méandres (ex Tupilak)	09/08/2027	26 available
+Chalet Les Méandres (ex Tupilak)	09/08/2027	25 available
 Chalet Les Méandres (ex Tupilak)	09/08/2028	Close
 Chalet Les Méandres (ex Tupilak)	09/09/2027	38 available
 Chalet Les Méandres (ex Tupilak)	09/09/2028	Close
@@ -9117,7 +9117,7 @@ Chalet Les Méandres (ex Tupilak)	22/04/2027	33 available
 Chalet Les Méandres (ex Tupilak)	22/04/2028	Close
 Chalet Les Méandres (ex Tupilak)	22/05/2027	33 available
 Chalet Les Méandres (ex Tupilak)	22/05/2028	Close
-Chalet Les Méandres (ex Tupilak)	22/06/2027	22 available
+Chalet Les Méandres (ex Tupilak)	22/06/2027	20 available
 Chalet Les Méandres (ex Tupilak)	22/06/2028	Close
 Chalet Les Méandres (ex Tupilak)	22/07/2027	39 available
 Chalet Les Méandres (ex Tupilak)	22/07/2028	Close
@@ -9578,7 +9578,7 @@ Gite le Randonneur du Mont Blanc	11/06/2027	Fully booked
 Gite le Randonneur du Mont Blanc	11/06/2028	Close
 Gite le Randonneur du Mont Blanc	11/07/2027	9 available
 Gite le Randonneur du Mont Blanc	11/07/2028	Close
-Gite le Randonneur du Mont Blanc	11/08/2027	10 available
+Gite le Randonneur du Mont Blanc	11/08/2027	8 available
 Gite le Randonneur du Mont Blanc	11/08/2028	Close
 Gite le Randonneur du Mont Blanc	11/09/2027	Fully booked
 Gite le Randonneur du Mont Blanc	11/09/2028	Close
@@ -9979,7 +9979,7 @@ Gite le Randonneur du Mont Blanc	28/04/2027	Fully booked
 Gite le Randonneur du Mont Blanc	28/04/2028	Close
 Gite le Randonneur du Mont Blanc	28/05/2027	Fully booked
 Gite le Randonneur du Mont Blanc	28/05/2028	Close
-Gite le Randonneur du Mont Blanc	28/06/2027	19 available
+Gite le Randonneur du Mont Blanc	28/06/2027	17 available
 Gite le Randonneur du Mont Blanc	28/06/2028	Close
 Gite le Randonneur du Mont Blanc	28/07/2027	Fully booked
 Gite le Randonneur du Mont Blanc	28/07/2028	Close
@@ -10110,7 +10110,7 @@ Gîte Alpage de La Peule	03/05/2027	Fully booked
 Gîte Alpage de La Peule	03/05/2028	Close
 Gîte Alpage de La Peule	03/06/2027	Fully booked
 Gîte Alpage de La Peule	03/06/2028	Close
-Gîte Alpage de La Peule	03/07/2027	8 available
+Gîte Alpage de La Peule	03/07/2027	4 available
 Gîte Alpage de La Peule	03/07/2028	Close
 Gîte Alpage de La Peule	03/08/2027	16 available
 Gîte Alpage de La Peule	03/08/2028	Close
@@ -13956,7 +13956,7 @@ Gîte Michel Fagot	14/05/2027	Fully booked
 Gîte Michel Fagot	14/05/2028	Close
 Gîte Michel Fagot	14/06/2027	12 available
 Gîte Michel Fagot	14/06/2028	Close
-Gîte Michel Fagot	14/07/2027	19 available
+Gîte Michel Fagot	14/07/2027	18 available
 Gîte Michel Fagot	14/07/2028	Close
 Gîte Michel Fagot	14/08/2027	14 available
 Gîte Michel Fagot	14/08/2028	Close
@@ -15081,15 +15081,15 @@ Gîte Saint Louis	31/10/2027	Fully booked
 Gîte Saint Louis	31/10/2028	Close
 Gîte Saint Louis	31/12/2026	Fully booked
 Gîte Saint Louis	31/12/2027	Close
-Gîte le Pontet	01/01/2027	39 available
+Gîte le Pontet	01/01/2027	37 available
 Gîte le Pontet	01/01/2028	Close
-Gîte le Pontet	01/02/2027	39 available
+Gîte le Pontet	01/02/2027	37 available
 Gîte le Pontet	01/02/2028	Close
-Gîte le Pontet	01/03/2027	39 available
+Gîte le Pontet	01/03/2027	37 available
 Gîte le Pontet	01/03/2028	Close
-Gîte le Pontet	01/04/2027	2 available
+Gîte le Pontet	01/04/2027	Fully booked
 Gîte le Pontet	01/04/2028	Close
-Gîte le Pontet	01/05/2027	2 available
+Gîte le Pontet	01/05/2027	Fully booked
 Gîte le Pontet	01/05/2028	Close
 Gîte le Pontet	01/06/2027	75 available
 Gîte le Pontet	01/06/2028	Close
@@ -15104,15 +15104,15 @@ Gîte le Pontet	01/10/2028	Close
 Gîte le Pontet	01/11/2027	Fully booked
 Gîte le Pontet	01/11/2028	Close
 Gîte le Pontet	01/12/2027	Fully booked
-Gîte le Pontet	02/01/2027	39 available
+Gîte le Pontet	02/01/2027	37 available
 Gîte le Pontet	02/01/2028	Close
-Gîte le Pontet	02/02/2027	39 available
+Gîte le Pontet	02/02/2027	37 available
 Gîte le Pontet	02/02/2028	Close
-Gîte le Pontet	02/03/2027	39 available
+Gîte le Pontet	02/03/2027	37 available
 Gîte le Pontet	02/03/2028	Close
-Gîte le Pontet	02/04/2027	2 available
+Gîte le Pontet	02/04/2027	Fully booked
 Gîte le Pontet	02/04/2028	Close
-Gîte le Pontet	02/05/2027	2 available
+Gîte le Pontet	02/05/2027	Fully booked
 Gîte le Pontet	02/05/2028	Close
 Gîte le Pontet	02/06/2027	76 available
 Gîte le Pontet	02/06/2028	Close
@@ -15127,15 +15127,15 @@ Gîte le Pontet	02/10/2028	Close
 Gîte le Pontet	02/11/2027	Fully booked
 Gîte le Pontet	02/11/2028	Close
 Gîte le Pontet	02/12/2027	Fully booked
-Gîte le Pontet	03/01/2027	39 available
+Gîte le Pontet	03/01/2027	37 available
 Gîte le Pontet	03/01/2028	Close
-Gîte le Pontet	03/02/2027	39 available
+Gîte le Pontet	03/02/2027	37 available
 Gîte le Pontet	03/02/2028	Close
-Gîte le Pontet	03/03/2027	39 available
+Gîte le Pontet	03/03/2027	37 available
 Gîte le Pontet	03/03/2028	Close
-Gîte le Pontet	03/04/2027	2 available
+Gîte le Pontet	03/04/2027	Fully booked
 Gîte le Pontet	03/04/2028	Close
-Gîte le Pontet	03/05/2027	2 available
+Gîte le Pontet	03/05/2027	Fully booked
 Gîte le Pontet	03/05/2028	Close
 Gîte le Pontet	03/06/2027	76 available
 Gîte le Pontet	03/06/2028	Close
@@ -15150,15 +15150,15 @@ Gîte le Pontet	03/10/2028	Close
 Gîte le Pontet	03/11/2027	Fully booked
 Gîte le Pontet	03/11/2028	Close
 Gîte le Pontet	03/12/2027	Fully booked
-Gîte le Pontet	04/01/2027	39 available
+Gîte le Pontet	04/01/2027	37 available
 Gîte le Pontet	04/01/2028	Close
-Gîte le Pontet	04/02/2027	39 available
+Gîte le Pontet	04/02/2027	37 available
 Gîte le Pontet	04/02/2028	Close
-Gîte le Pontet	04/03/2027	39 available
+Gîte le Pontet	04/03/2027	37 available
 Gîte le Pontet	04/03/2028	Close
-Gîte le Pontet	04/04/2027	2 available
+Gîte le Pontet	04/04/2027	Fully booked
 Gîte le Pontet	04/04/2028	Close
-Gîte le Pontet	04/05/2027	2 available
+Gîte le Pontet	04/05/2027	Fully booked
 Gîte le Pontet	04/05/2028	Close
 Gîte le Pontet	04/06/2027	59 available
 Gîte le Pontet	04/06/2028	Close
@@ -15173,21 +15173,21 @@ Gîte le Pontet	04/10/2028	Close
 Gîte le Pontet	04/11/2027	Fully booked
 Gîte le Pontet	04/11/2028	Close
 Gîte le Pontet	04/12/2027	Fully booked
-Gîte le Pontet	05/01/2027	39 available
+Gîte le Pontet	05/01/2027	37 available
 Gîte le Pontet	05/01/2028	Close
-Gîte le Pontet	05/02/2027	39 available
+Gîte le Pontet	05/02/2027	37 available
 Gîte le Pontet	05/02/2028	Close
-Gîte le Pontet	05/03/2027	39 available
+Gîte le Pontet	05/03/2027	37 available
 Gîte le Pontet	05/03/2028	Close
-Gîte le Pontet	05/04/2027	2 available
+Gîte le Pontet	05/04/2027	Fully booked
 Gîte le Pontet	05/04/2028	Close
-Gîte le Pontet	05/05/2027	2 available
+Gîte le Pontet	05/05/2027	Fully booked
 Gîte le Pontet	05/05/2028	Close
 Gîte le Pontet	05/06/2027	67 available
 Gîte le Pontet	05/06/2028	Close
 Gîte le Pontet	05/07/2027	Fully booked
 Gîte le Pontet	05/07/2028	Close
-Gîte le Pontet	05/08/2027	35 available
+Gîte le Pontet	05/08/2027	38 available
 Gîte le Pontet	05/08/2028	Close
 Gîte le Pontet	05/09/2027	Fully booked
 Gîte le Pontet	05/09/2028	Close
@@ -15196,15 +15196,15 @@ Gîte le Pontet	05/10/2028	Close
 Gîte le Pontet	05/11/2027	Fully booked
 Gîte le Pontet	05/11/2028	Close
 Gîte le Pontet	05/12/2027	Fully booked
-Gîte le Pontet	06/01/2027	39 available
+Gîte le Pontet	06/01/2027	37 available
 Gîte le Pontet	06/01/2028	Close
-Gîte le Pontet	06/02/2027	39 available
+Gîte le Pontet	06/02/2027	37 available
 Gîte le Pontet	06/02/2028	Close
-Gîte le Pontet	06/03/2027	39 available
+Gîte le Pontet	06/03/2027	37 available
 Gîte le Pontet	06/03/2028	Close
-Gîte le Pontet	06/04/2027	2 available
+Gîte le Pontet	06/04/2027	Fully booked
 Gîte le Pontet	06/04/2028	Close
-Gîte le Pontet	06/05/2027	2 available
+Gîte le Pontet	06/05/2027	Fully booked
 Gîte le Pontet	06/05/2028	Close
 Gîte le Pontet	06/06/2027	40 available
 Gîte le Pontet	06/06/2028	Close
@@ -15219,15 +15219,15 @@ Gîte le Pontet	06/10/2028	Close
 Gîte le Pontet	06/11/2027	Fully booked
 Gîte le Pontet	06/11/2028	Close
 Gîte le Pontet	06/12/2027	Fully booked
-Gîte le Pontet	07/01/2027	39 available
+Gîte le Pontet	07/01/2027	37 available
 Gîte le Pontet	07/01/2028	Close
-Gîte le Pontet	07/02/2027	37 available
+Gîte le Pontet	07/02/2027	35 available
 Gîte le Pontet	07/02/2028	Close
-Gîte le Pontet	07/03/2027	39 available
+Gîte le Pontet	07/03/2027	37 available
 Gîte le Pontet	07/03/2028	Close
-Gîte le Pontet	07/04/2027	2 available
+Gîte le Pontet	07/04/2027	Fully booked
 Gîte le Pontet	07/04/2028	Close
-Gîte le Pontet	07/05/2027	2 available
+Gîte le Pontet	07/05/2027	Fully booked
 Gîte le Pontet	07/05/2028	Close
 Gîte le Pontet	07/06/2027	61 available
 Gîte le Pontet	07/06/2028	Close
@@ -15242,15 +15242,15 @@ Gîte le Pontet	07/10/2028	Close
 Gîte le Pontet	07/11/2027	Fully booked
 Gîte le Pontet	07/11/2028	Close
 Gîte le Pontet	07/12/2027	Fully booked
-Gîte le Pontet	08/01/2027	39 available
+Gîte le Pontet	08/01/2027	37 available
 Gîte le Pontet	08/01/2028	Close
-Gîte le Pontet	08/02/2027	37 available
+Gîte le Pontet	08/02/2027	35 available
 Gîte le Pontet	08/02/2028	Close
-Gîte le Pontet	08/03/2027	39 available
+Gîte le Pontet	08/03/2027	37 available
 Gîte le Pontet	08/03/2028	Close
-Gîte le Pontet	08/04/2027	2 available
+Gîte le Pontet	08/04/2027	Fully booked
 Gîte le Pontet	08/04/2028	Close
-Gîte le Pontet	08/05/2027	2 available
+Gîte le Pontet	08/05/2027	Fully booked
 Gîte le Pontet	08/05/2028	Close
 Gîte le Pontet	08/06/2027	76 available
 Gîte le Pontet	08/06/2028	Close
@@ -15265,15 +15265,15 @@ Gîte le Pontet	08/10/2028	Close
 Gîte le Pontet	08/11/2027	Fully booked
 Gîte le Pontet	08/11/2028	Close
 Gîte le Pontet	08/12/2027	Fully booked
-Gîte le Pontet	09/01/2027	39 available
+Gîte le Pontet	09/01/2027	37 available
 Gîte le Pontet	09/01/2028	Close
-Gîte le Pontet	09/02/2027	37 available
+Gîte le Pontet	09/02/2027	35 available
 Gîte le Pontet	09/02/2028	Close
-Gîte le Pontet	09/03/2027	39 available
+Gîte le Pontet	09/03/2027	37 available
 Gîte le Pontet	09/03/2028	Close
-Gîte le Pontet	09/04/2027	2 available
+Gîte le Pontet	09/04/2027	Fully booked
 Gîte le Pontet	09/04/2028	Close
-Gîte le Pontet	09/05/2027	2 available
+Gîte le Pontet	09/05/2027	Fully booked
 Gîte le Pontet	09/05/2028	Close
 Gîte le Pontet	09/06/2027	59 available
 Gîte le Pontet	09/06/2028	Close
@@ -15288,15 +15288,15 @@ Gîte le Pontet	09/10/2028	Close
 Gîte le Pontet	09/11/2027	Fully booked
 Gîte le Pontet	09/11/2028	Close
 Gîte le Pontet	09/12/2027	Fully booked
-Gîte le Pontet	10/01/2027	39 available
+Gîte le Pontet	10/01/2027	37 available
 Gîte le Pontet	10/01/2028	Close
-Gîte le Pontet	10/02/2027	39 available
+Gîte le Pontet	10/02/2027	37 available
 Gîte le Pontet	10/02/2028	Close
-Gîte le Pontet	10/03/2027	39 available
+Gîte le Pontet	10/03/2027	37 available
 Gîte le Pontet	10/03/2028	Close
-Gîte le Pontet	10/04/2027	2 available
+Gîte le Pontet	10/04/2027	Fully booked
 Gîte le Pontet	10/04/2028	Close
-Gîte le Pontet	10/05/2027	2 available
+Gîte le Pontet	10/05/2027	Fully booked
 Gîte le Pontet	10/05/2028	Close
 Gîte le Pontet	10/06/2027	45 available
 Gîte le Pontet	10/06/2028	Close
@@ -15311,15 +15311,15 @@ Gîte le Pontet	10/10/2028	Close
 Gîte le Pontet	10/11/2027	Fully booked
 Gîte le Pontet	10/11/2028	Close
 Gîte le Pontet	10/12/2027	Fully booked
-Gîte le Pontet	11/01/2027	39 available
+Gîte le Pontet	11/01/2027	37 available
 Gîte le Pontet	11/01/2028	Close
-Gîte le Pontet	11/02/2027	39 available
+Gîte le Pontet	11/02/2027	37 available
 Gîte le Pontet	11/02/2028	Close
-Gîte le Pontet	11/03/2027	39 available
+Gîte le Pontet	11/03/2027	37 available
 Gîte le Pontet	11/03/2028	Close
-Gîte le Pontet	11/04/2027	2 available
+Gîte le Pontet	11/04/2027	Fully booked
 Gîte le Pontet	11/04/2028	Close
-Gîte le Pontet	11/05/2027	2 available
+Gîte le Pontet	11/05/2027	Fully booked
 Gîte le Pontet	11/05/2028	Close
 Gîte le Pontet	11/06/2027	39 available
 Gîte le Pontet	11/06/2028	Close
@@ -15334,15 +15334,15 @@ Gîte le Pontet	11/10/2028	Close
 Gîte le Pontet	11/11/2027	Fully booked
 Gîte le Pontet	11/11/2028	Close
 Gîte le Pontet	11/12/2027	Fully booked
-Gîte le Pontet	12/01/2027	39 available
+Gîte le Pontet	12/01/2027	37 available
 Gîte le Pontet	12/01/2028	Close
-Gîte le Pontet	12/02/2027	33 available
+Gîte le Pontet	12/02/2027	31 available
 Gîte le Pontet	12/02/2028	Close
-Gîte le Pontet	12/03/2027	39 available
+Gîte le Pontet	12/03/2027	37 available
 Gîte le Pontet	12/03/2028	Close
-Gîte le Pontet	12/04/2027	2 available
+Gîte le Pontet	12/04/2027	Fully booked
 Gîte le Pontet	12/04/2028	Close
-Gîte le Pontet	12/05/2027	2 available
+Gîte le Pontet	12/05/2027	Fully booked
 Gîte le Pontet	12/05/2028	Close
 Gîte le Pontet	12/06/2027	4 available
 Gîte le Pontet	12/06/2028	Close
@@ -15357,15 +15357,15 @@ Gîte le Pontet	12/10/2028	Close
 Gîte le Pontet	12/11/2027	Fully booked
 Gîte le Pontet	12/11/2028	Close
 Gîte le Pontet	12/12/2027	Fully booked
-Gîte le Pontet	13/01/2027	39 available
+Gîte le Pontet	13/01/2027	37 available
 Gîte le Pontet	13/01/2028	Close
-Gîte le Pontet	13/02/2027	33 available
+Gîte le Pontet	13/02/2027	31 available
 Gîte le Pontet	13/02/2028	Close
-Gîte le Pontet	13/03/2027	39 available
+Gîte le Pontet	13/03/2027	37 available
 Gîte le Pontet	13/03/2028	Close
-Gîte le Pontet	13/04/2027	2 available
+Gîte le Pontet	13/04/2027	Fully booked
 Gîte le Pontet	13/04/2028	Close
-Gîte le Pontet	13/05/2027	2 available
+Gîte le Pontet	13/05/2027	Fully booked
 Gîte le Pontet	13/05/2028	Close
 Gîte le Pontet	13/06/2027	25 available
 Gîte le Pontet	13/06/2028	Close
@@ -15380,19 +15380,19 @@ Gîte le Pontet	13/10/2028	Close
 Gîte le Pontet	13/11/2027	Fully booked
 Gîte le Pontet	13/11/2028	Close
 Gîte le Pontet	13/12/2027	Fully booked
-Gîte le Pontet	14/01/2027	39 available
+Gîte le Pontet	14/01/2027	37 available
 Gîte le Pontet	14/01/2028	Close
-Gîte le Pontet	14/02/2027	39 available
+Gîte le Pontet	14/02/2027	37 available
 Gîte le Pontet	14/02/2028	Close
-Gîte le Pontet	14/03/2027	39 available
+Gîte le Pontet	14/03/2027	37 available
 Gîte le Pontet	14/03/2028	Close
-Gîte le Pontet	14/04/2027	2 available
+Gîte le Pontet	14/04/2027	Fully booked
 Gîte le Pontet	14/04/2028	Close
-Gîte le Pontet	14/05/2027	2 available
+Gîte le Pontet	14/05/2027	Fully booked
 Gîte le Pontet	14/05/2028	Close
 Gîte le Pontet	14/06/2027	11 available
 Gîte le Pontet	14/06/2028	Close
-Gîte le Pontet	14/07/2027	46 available
+Gîte le Pontet	14/07/2027	49 available
 Gîte le Pontet	14/07/2028	Close
 Gîte le Pontet	14/08/2027	22 available
 Gîte le Pontet	14/08/2028	Close
@@ -15402,17 +15402,17 @@ Gîte le Pontet	14/10/2027	Fully booked
 Gîte le Pontet	14/10/2028	Close
 Gîte le Pontet	14/11/2027	Fully booked
 Gîte le Pontet	14/11/2028	Close
-Gîte le Pontet	14/12/2026	39 available
+Gîte le Pontet	14/12/2026	37 available
 Gîte le Pontet	14/12/2027	Fully booked
-Gîte le Pontet	15/01/2027	39 available
+Gîte le Pontet	15/01/2027	37 available
 Gîte le Pontet	15/01/2028	Close
-Gîte le Pontet	15/02/2027	39 available
+Gîte le Pontet	15/02/2027	37 available
 Gîte le Pontet	15/02/2028	Close
-Gîte le Pontet	15/03/2027	39 available
+Gîte le Pontet	15/03/2027	37 available
 Gîte le Pontet	15/03/2028	Close
-Gîte le Pontet	15/04/2027	2 available
+Gîte le Pontet	15/04/2027	Fully booked
 Gîte le Pontet	15/04/2028	Close
-Gîte le Pontet	15/05/2027	2 available
+Gîte le Pontet	15/05/2027	Fully booked
 Gîte le Pontet	15/05/2028	Close
 Gîte le Pontet	15/06/2027	18 available
 Gîte le Pontet	15/06/2028	Close
@@ -15426,17 +15426,17 @@ Gîte le Pontet	15/10/2027	Fully booked
 Gîte le Pontet	15/10/2028	Close
 Gîte le Pontet	15/11/2027	Fully booked
 Gîte le Pontet	15/11/2028	Close
-Gîte le Pontet	15/12/2026	39 available
+Gîte le Pontet	15/12/2026	37 available
 Gîte le Pontet	15/12/2027	Fully booked
-Gîte le Pontet	16/01/2027	39 available
+Gîte le Pontet	16/01/2027	37 available
 Gîte le Pontet	16/01/2028	Close
-Gîte le Pontet	16/02/2027	39 available
+Gîte le Pontet	16/02/2027	37 available
 Gîte le Pontet	16/02/2028	Close
-Gîte le Pontet	16/03/2027	39 available
+Gîte le Pontet	16/03/2027	37 available
 Gîte le Pontet	16/03/2028	Close
-Gîte le Pontet	16/04/2027	2 available
+Gîte le Pontet	16/04/2027	Fully booked
 Gîte le Pontet	16/04/2028	Close
-Gîte le Pontet	16/05/2027	2 available
+Gîte le Pontet	16/05/2027	Fully booked
 Gîte le Pontet	16/05/2028	Close
 Gîte le Pontet	16/06/2027	37 available
 Gîte le Pontet	16/06/2028	Close
@@ -15450,23 +15450,23 @@ Gîte le Pontet	16/10/2027	Fully booked
 Gîte le Pontet	16/10/2028	Close
 Gîte le Pontet	16/11/2027	Fully booked
 Gîte le Pontet	16/11/2028	Close
-Gîte le Pontet	16/12/2026	39 available
+Gîte le Pontet	16/12/2026	37 available
 Gîte le Pontet	16/12/2027	Fully booked
-Gîte le Pontet	17/01/2027	39 available
+Gîte le Pontet	17/01/2027	37 available
 Gîte le Pontet	17/01/2028	Close
-Gîte le Pontet	17/02/2027	39 available
+Gîte le Pontet	17/02/2027	37 available
 Gîte le Pontet	17/02/2028	Close
-Gîte le Pontet	17/03/2027	39 available
+Gîte le Pontet	17/03/2027	37 available
 Gîte le Pontet	17/03/2028	Close
-Gîte le Pontet	17/04/2027	2 available
+Gîte le Pontet	17/04/2027	Fully booked
 Gîte le Pontet	17/04/2028	Close
-Gîte le Pontet	17/05/2027	2 available
+Gîte le Pontet	17/05/2027	Fully booked
 Gîte le Pontet	17/05/2028	Close
 Gîte le Pontet	17/06/2027	17 available
 Gîte le Pontet	17/06/2028	Close
 Gîte le Pontet	17/07/2027	Fully booked
 Gîte le Pontet	17/07/2028	Close
-Gîte le Pontet	17/08/2027	18 available
+Gîte le Pontet	17/08/2027	20 available
 Gîte le Pontet	17/08/2028	Close
 Gîte le Pontet	17/09/2027	69 available
 Gîte le Pontet	17/09/2028	Close
@@ -15474,19 +15474,19 @@ Gîte le Pontet	17/10/2027	Fully booked
 Gîte le Pontet	17/10/2028	Close
 Gîte le Pontet	17/11/2027	Fully booked
 Gîte le Pontet	17/11/2028	Close
-Gîte le Pontet	17/12/2026	39 available
+Gîte le Pontet	17/12/2026	37 available
 Gîte le Pontet	17/12/2027	Fully booked
-Gîte le Pontet	18/01/2027	39 available
+Gîte le Pontet	18/01/2027	37 available
 Gîte le Pontet	18/01/2028	Close
-Gîte le Pontet	18/02/2027	39 available
+Gîte le Pontet	18/02/2027	37 available
 Gîte le Pontet	18/02/2028	Close
-Gîte le Pontet	18/03/2027	39 available
+Gîte le Pontet	18/03/2027	37 available
 Gîte le Pontet	18/03/2028	Close
-Gîte le Pontet	18/04/2027	2 available
+Gîte le Pontet	18/04/2027	Fully booked
 Gîte le Pontet	18/04/2028	Close
-Gîte le Pontet	18/05/2027	2 available
+Gîte le Pontet	18/05/2027	Fully booked
 Gîte le Pontet	18/05/2028	Close
-Gîte le Pontet	18/06/2027	30 available
+Gîte le Pontet	18/06/2027	37 available
 Gîte le Pontet	18/06/2028	Close
 Gîte le Pontet	18/07/2027	4 available
 Gîte le Pontet	18/07/2028	Close
@@ -15498,23 +15498,23 @@ Gîte le Pontet	18/10/2027	Fully booked
 Gîte le Pontet	18/10/2028	Close
 Gîte le Pontet	18/11/2027	Fully booked
 Gîte le Pontet	18/11/2028	Close
-Gîte le Pontet	18/12/2026	39 available
+Gîte le Pontet	18/12/2026	37 available
 Gîte le Pontet	18/12/2027	Fully booked
-Gîte le Pontet	19/01/2027	39 available
+Gîte le Pontet	19/01/2027	37 available
 Gîte le Pontet	19/01/2028	Close
-Gîte le Pontet	19/02/2027	39 available
+Gîte le Pontet	19/02/2027	37 available
 Gîte le Pontet	19/02/2028	Close
-Gîte le Pontet	19/03/2027	39 available
+Gîte le Pontet	19/03/2027	37 available
 Gîte le Pontet	19/03/2028	Close
-Gîte le Pontet	19/04/2027	2 available
+Gîte le Pontet	19/04/2027	Fully booked
 Gîte le Pontet	19/04/2028	Close
-Gîte le Pontet	19/05/2027	2 available
+Gîte le Pontet	19/05/2027	Fully booked
 Gîte le Pontet	19/05/2028	Close
 Gîte le Pontet	19/06/2027	2 available
 Gîte le Pontet	19/06/2028	Close
 Gîte le Pontet	19/07/2027	Fully booked
 Gîte le Pontet	19/07/2028	Close
-Gîte le Pontet	19/08/2027	34 available
+Gîte le Pontet	19/08/2027	36 available
 Gîte le Pontet	19/08/2028	Close
 Gîte le Pontet	19/09/2027	68 available
 Gîte le Pontet	19/09/2028	Close
@@ -15522,17 +15522,17 @@ Gîte le Pontet	19/10/2027	Fully booked
 Gîte le Pontet	19/10/2028	Close
 Gîte le Pontet	19/11/2027	Fully booked
 Gîte le Pontet	19/11/2028	Close
-Gîte le Pontet	19/12/2026	38 available
+Gîte le Pontet	19/12/2026	36 available
 Gîte le Pontet	19/12/2027	Fully booked
-Gîte le Pontet	20/01/2027	39 available
+Gîte le Pontet	20/01/2027	37 available
 Gîte le Pontet	20/01/2028	Close
-Gîte le Pontet	20/02/2027	39 available
+Gîte le Pontet	20/02/2027	37 available
 Gîte le Pontet	20/02/2028	Close
-Gîte le Pontet	20/03/2027	39 available
+Gîte le Pontet	20/03/2027	37 available
 Gîte le Pontet	20/03/2028	Close
-Gîte le Pontet	20/04/2027	2 available
+Gîte le Pontet	20/04/2027	Fully booked
 Gîte le Pontet	20/04/2028	Close
-Gîte le Pontet	20/05/2027	2 available
+Gîte le Pontet	20/05/2027	Fully booked
 Gîte le Pontet	20/05/2028	Close
 Gîte le Pontet	20/06/2027	Fully booked
 Gîte le Pontet	20/06/2028	Close
@@ -15546,17 +15546,17 @@ Gîte le Pontet	20/10/2027	Fully booked
 Gîte le Pontet	20/10/2028	Close
 Gîte le Pontet	20/11/2027	Fully booked
 Gîte le Pontet	20/11/2028	Close
-Gîte le Pontet	20/12/2026	38 available
+Gîte le Pontet	20/12/2026	36 available
 Gîte le Pontet	20/12/2027	Fully booked
-Gîte le Pontet	21/01/2027	39 available
+Gîte le Pontet	21/01/2027	37 available
 Gîte le Pontet	21/01/2028	Close
-Gîte le Pontet	21/02/2027	32 available
+Gîte le Pontet	21/02/2027	30 available
 Gîte le Pontet	21/02/2028	Close
-Gîte le Pontet	21/03/2027	32 available
+Gîte le Pontet	21/03/2027	30 available
 Gîte le Pontet	21/03/2028	Close
-Gîte le Pontet	21/04/2027	2 available
+Gîte le Pontet	21/04/2027	Fully booked
 Gîte le Pontet	21/04/2028	Close
-Gîte le Pontet	21/05/2027	2 available
+Gîte le Pontet	21/05/2027	Fully booked
 Gîte le Pontet	21/05/2028	Close
 Gîte le Pontet	21/06/2027	Fully booked
 Gîte le Pontet	21/06/2028	Close
@@ -15570,17 +15570,17 @@ Gîte le Pontet	21/10/2027	Fully booked
 Gîte le Pontet	21/10/2028	Close
 Gîte le Pontet	21/11/2027	Fully booked
 Gîte le Pontet	21/11/2028	Close
-Gîte le Pontet	21/12/2026	38 available
+Gîte le Pontet	21/12/2026	36 available
 Gîte le Pontet	21/12/2027	Fully booked
-Gîte le Pontet	22/01/2027	22 available
+Gîte le Pontet	22/01/2027	20 available
 Gîte le Pontet	22/01/2028	Close
-Gîte le Pontet	22/02/2027	19 available
+Gîte le Pontet	22/02/2027	17 available
 Gîte le Pontet	22/02/2028	Close
-Gîte le Pontet	22/03/2027	39 available
+Gîte le Pontet	22/03/2027	37 available
 Gîte le Pontet	22/03/2028	Close
-Gîte le Pontet	22/04/2027	2 available
+Gîte le Pontet	22/04/2027	Fully booked
 Gîte le Pontet	22/04/2028	Close
-Gîte le Pontet	22/05/2027	2 available
+Gîte le Pontet	22/05/2027	Fully booked
 Gîte le Pontet	22/05/2028	Close
 Gîte le Pontet	22/06/2027	Fully booked
 Gîte le Pontet	22/06/2028	Close
@@ -15594,17 +15594,17 @@ Gîte le Pontet	22/10/2027	Fully booked
 Gîte le Pontet	22/10/2028	Close
 Gîte le Pontet	22/11/2027	Fully booked
 Gîte le Pontet	22/11/2028	Close
-Gîte le Pontet	22/12/2026	38 available
+Gîte le Pontet	22/12/2026	36 available
 Gîte le Pontet	22/12/2027	Fully booked
-Gîte le Pontet	23/01/2027	22 available
+Gîte le Pontet	23/01/2027	20 available
 Gîte le Pontet	23/01/2028	Close
-Gîte le Pontet	23/02/2027	19 available
+Gîte le Pontet	23/02/2027	17 available
 Gîte le Pontet	23/02/2028	Close
-Gîte le Pontet	23/03/2027	39 available
+Gîte le Pontet	23/03/2027	37 available
 Gîte le Pontet	23/03/2028	Close
-Gîte le Pontet	23/04/2027	2 available
+Gîte le Pontet	23/04/2027	Fully booked
 Gîte le Pontet	23/04/2028	Close
-Gîte le Pontet	23/05/2027	2 available
+Gîte le Pontet	23/05/2027	Fully booked
 Gîte le Pontet	23/05/2028	Close
 Gîte le Pontet	23/06/2027	31 available
 Gîte le Pontet	23/06/2028	Close
@@ -15618,17 +15618,17 @@ Gîte le Pontet	23/10/2027	Fully booked
 Gîte le Pontet	23/10/2028	Close
 Gîte le Pontet	23/11/2027	Fully booked
 Gîte le Pontet	23/11/2028	Close
-Gîte le Pontet	23/12/2026	38 available
+Gîte le Pontet	23/12/2026	36 available
 Gîte le Pontet	23/12/2027	Fully booked
-Gîte le Pontet	24/01/2027	32 available
+Gîte le Pontet	24/01/2027	30 available
 Gîte le Pontet	24/01/2028	Close
-Gîte le Pontet	24/02/2027	19 available
+Gîte le Pontet	24/02/2027	17 available
 Gîte le Pontet	24/02/2028	Close
-Gîte le Pontet	24/03/2027	39 available
+Gîte le Pontet	24/03/2027	37 available
 Gîte le Pontet	24/03/2028	Close
-Gîte le Pontet	24/04/2027	2 available
+Gîte le Pontet	24/04/2027	Fully booked
 Gîte le Pontet	24/04/2028	Close
-Gîte le Pontet	24/05/2027	2 available
+Gîte le Pontet	24/05/2027	Fully booked
 Gîte le Pontet	24/05/2028	Close
 Gîte le Pontet	24/06/2027	23 available
 Gîte le Pontet	24/06/2028	Close
@@ -15642,17 +15642,17 @@ Gîte le Pontet	24/10/2027	Fully booked
 Gîte le Pontet	24/10/2028	Close
 Gîte le Pontet	24/11/2027	Fully booked
 Gîte le Pontet	24/11/2028	Close
-Gîte le Pontet	24/12/2026	38 available
+Gîte le Pontet	24/12/2026	36 available
 Gîte le Pontet	24/12/2027	Fully booked
-Gîte le Pontet	25/01/2027	39 available
+Gîte le Pontet	25/01/2027	37 available
 Gîte le Pontet	25/01/2028	Close
-Gîte le Pontet	25/02/2027	39 available
+Gîte le Pontet	25/02/2027	37 available
 Gîte le Pontet	25/02/2028	Close
-Gîte le Pontet	25/03/2027	39 available
+Gîte le Pontet	25/03/2027	37 available
 Gîte le Pontet	25/03/2028	Close
-Gîte le Pontet	25/04/2027	2 available
+Gîte le Pontet	25/04/2027	Fully booked
 Gîte le Pontet	25/04/2028	Close
-Gîte le Pontet	25/05/2027	2 available
+Gîte le Pontet	25/05/2027	Fully booked
 Gîte le Pontet	25/05/2028	Close
 Gîte le Pontet	25/06/2027	4 available
 Gîte le Pontet	25/06/2028	Close
@@ -15666,17 +15666,17 @@ Gîte le Pontet	25/10/2027	Fully booked
 Gîte le Pontet	25/10/2028	Close
 Gîte le Pontet	25/11/2027	Fully booked
 Gîte le Pontet	25/11/2028	Close
-Gîte le Pontet	25/12/2026	38 available
+Gîte le Pontet	25/12/2026	36 available
 Gîte le Pontet	25/12/2027	Fully booked
-Gîte le Pontet	26/01/2027	39 available
+Gîte le Pontet	26/01/2027	37 available
 Gîte le Pontet	26/01/2028	Close
-Gîte le Pontet	26/02/2027	39 available
+Gîte le Pontet	26/02/2027	37 available
 Gîte le Pontet	26/02/2028	Close
-Gîte le Pontet	26/03/2027	39 available
+Gîte le Pontet	26/03/2027	37 available
 Gîte le Pontet	26/03/2028	Close
-Gîte le Pontet	26/04/2027	2 available
+Gîte le Pontet	26/04/2027	Fully booked
 Gîte le Pontet	26/04/2028	Close
-Gîte le Pontet	26/05/2027	2 available
+Gîte le Pontet	26/05/2027	Fully booked
 Gîte le Pontet	26/05/2028	Close
 Gîte le Pontet	26/06/2027	Fully booked
 Gîte le Pontet	26/06/2028	Close
@@ -15690,21 +15690,21 @@ Gîte le Pontet	26/10/2027	Fully booked
 Gîte le Pontet	26/10/2028	Close
 Gîte le Pontet	26/11/2027	Fully booked
 Gîte le Pontet	26/11/2028	Close
-Gîte le Pontet	26/12/2026	39 available
+Gîte le Pontet	26/12/2026	37 available
 Gîte le Pontet	26/12/2027	Fully booked
-Gîte le Pontet	27/01/2027	39 available
+Gîte le Pontet	27/01/2027	37 available
 Gîte le Pontet	27/01/2028	Close
-Gîte le Pontet	27/02/2027	39 available
+Gîte le Pontet	27/02/2027	37 available
 Gîte le Pontet	27/02/2028	Close
-Gîte le Pontet	27/03/2027	39 available
+Gîte le Pontet	27/03/2027	37 available
 Gîte le Pontet	27/03/2028	Close
-Gîte le Pontet	27/04/2027	2 available
+Gîte le Pontet	27/04/2027	Fully booked
 Gîte le Pontet	27/04/2028	Close
-Gîte le Pontet	27/05/2027	2 available
+Gîte le Pontet	27/05/2027	Fully booked
 Gîte le Pontet	27/05/2028	Close
 Gîte le Pontet	27/06/2027	Fully booked
 Gîte le Pontet	27/06/2028	Close
-Gîte le Pontet	27/07/2027	13 available
+Gîte le Pontet	27/07/2027	15 available
 Gîte le Pontet	27/07/2028	Close
 Gîte le Pontet	27/08/2027	11 available
 Gîte le Pontet	27/08/2028	Close
@@ -15714,17 +15714,17 @@ Gîte le Pontet	27/10/2027	Fully booked
 Gîte le Pontet	27/10/2028	Close
 Gîte le Pontet	27/11/2027	Fully booked
 Gîte le Pontet	27/11/2028	Close
-Gîte le Pontet	27/12/2026	39 available
+Gîte le Pontet	27/12/2026	37 available
 Gîte le Pontet	27/12/2027	Fully booked
-Gîte le Pontet	28/01/2027	39 available
+Gîte le Pontet	28/01/2027	37 available
 Gîte le Pontet	28/01/2028	Close
-Gîte le Pontet	28/02/2027	32 available
+Gîte le Pontet	28/02/2027	30 available
 Gîte le Pontet	28/02/2028	Close
-Gîte le Pontet	28/03/2027	39 available
+Gîte le Pontet	28/03/2027	37 available
 Gîte le Pontet	28/03/2028	Close
-Gîte le Pontet	28/04/2027	2 available
+Gîte le Pontet	28/04/2027	Fully booked
 Gîte le Pontet	28/04/2028	Close
-Gîte le Pontet	28/05/2027	2 available
+Gîte le Pontet	28/05/2027	Fully booked
 Gîte le Pontet	28/05/2028	Close
 Gîte le Pontet	28/06/2027	Fully booked
 Gîte le Pontet	28/06/2028	Close
@@ -15738,16 +15738,16 @@ Gîte le Pontet	28/10/2027	Fully booked
 Gîte le Pontet	28/10/2028	Close
 Gîte le Pontet	28/11/2027	Fully booked
 Gîte le Pontet	28/11/2028	Close
-Gîte le Pontet	28/12/2026	39 available
+Gîte le Pontet	28/12/2026	37 available
 Gîte le Pontet	28/12/2027	Fully booked
-Gîte le Pontet	29/01/2027	39 available
+Gîte le Pontet	29/01/2027	37 available
 Gîte le Pontet	29/01/2028	Close
 Gîte le Pontet	29/02/2028	Close
-Gîte le Pontet	29/03/2027	39 available
+Gîte le Pontet	29/03/2027	37 available
 Gîte le Pontet	29/03/2028	Close
-Gîte le Pontet	29/04/2027	2 available
+Gîte le Pontet	29/04/2027	Fully booked
 Gîte le Pontet	29/04/2028	Close
-Gîte le Pontet	29/05/2027	2 available
+Gîte le Pontet	29/05/2027	Fully booked
 Gîte le Pontet	29/05/2028	Close
 Gîte le Pontet	29/06/2027	Fully booked
 Gîte le Pontet	29/06/2028	Close
@@ -15761,15 +15761,15 @@ Gîte le Pontet	29/10/2027	Fully booked
 Gîte le Pontet	29/10/2028	Close
 Gîte le Pontet	29/11/2027	Fully booked
 Gîte le Pontet	29/11/2028	Close
-Gîte le Pontet	29/12/2026	38 available
+Gîte le Pontet	29/12/2026	36 available
 Gîte le Pontet	29/12/2027	Fully booked
-Gîte le Pontet	30/01/2027	39 available
+Gîte le Pontet	30/01/2027	37 available
 Gîte le Pontet	30/01/2028	Close
-Gîte le Pontet	30/03/2027	39 available
+Gîte le Pontet	30/03/2027	37 available
 Gîte le Pontet	30/03/2028	Close
-Gîte le Pontet	30/04/2027	2 available
+Gîte le Pontet	30/04/2027	Fully booked
 Gîte le Pontet	30/04/2028	Close
-Gîte le Pontet	30/05/2027	2 available
+Gîte le Pontet	30/05/2027	Fully booked
 Gîte le Pontet	30/05/2028	Close
 Gîte le Pontet	30/06/2027	3 available
 Gîte le Pontet	30/06/2028	Close
@@ -15783,13 +15783,13 @@ Gîte le Pontet	30/10/2027	Fully booked
 Gîte le Pontet	30/10/2028	Close
 Gîte le Pontet	30/11/2027	Fully booked
 Gîte le Pontet	30/11/2028	Close
-Gîte le Pontet	30/12/2026	39 available
+Gîte le Pontet	30/12/2026	37 available
 Gîte le Pontet	30/12/2027	Fully booked
-Gîte le Pontet	31/01/2027	32 available
+Gîte le Pontet	31/01/2027	30 available
 Gîte le Pontet	31/01/2028	Close
-Gîte le Pontet	31/03/2027	39 available
+Gîte le Pontet	31/03/2027	37 available
 Gîte le Pontet	31/03/2028	Close
-Gîte le Pontet	31/05/2027	2 available
+Gîte le Pontet	31/05/2027	Fully booked
 Gîte le Pontet	31/05/2028	Close
 Gîte le Pontet	31/07/2027	Fully booked
 Gîte le Pontet	31/07/2028	Close
@@ -15797,7 +15797,7 @@ Gîte le Pontet	31/08/2027	Fully booked
 Gîte le Pontet	31/08/2028	Close
 Gîte le Pontet	31/10/2027	Fully booked
 Gîte le Pontet	31/10/2028	Close
-Gîte le Pontet	31/12/2026	39 available
+Gîte le Pontet	31/12/2026	37 available
 Gîte le Pontet	31/12/2027	Fully booked
 Hotel du Col de Fenêtre	01/01/2027	Fully booked
 Hotel du Col de Fenêtre	01/01/2028	Close
@@ -17858,7 +17858,7 @@ Hôtel Edelweiss	27/04/2027	Close
 Hôtel Edelweiss	27/04/2028	Close
 Hôtel Edelweiss	27/05/2027	Close
 Hôtel Edelweiss	27/05/2028	Close
-Hôtel Edelweiss	27/06/2027	2 available
+Hôtel Edelweiss	27/06/2027	1 available
 Hôtel Edelweiss	27/06/2028	Close
 Hôtel Edelweiss	27/07/2027	1 available
 Hôtel Edelweiss	27/07/2028	Close
@@ -17927,7 +17927,7 @@ Hôtel Edelweiss	30/04/2027	Close
 Hôtel Edelweiss	30/04/2028	Close
 Hôtel Edelweiss	30/05/2027	Close
 Hôtel Edelweiss	30/05/2028	Close
-Hôtel Edelweiss	30/06/2027	2 available
+Hôtel Edelweiss	30/06/2027	Fully booked
 Hôtel Edelweiss	30/06/2028	Close
 Hôtel Edelweiss	30/07/2027	5 available
 Hôtel Edelweiss	30/07/2028	Close
@@ -22906,7 +22906,7 @@ Pension en Plein Air	28/04/2027	Fully booked
 Pension en Plein Air	28/04/2028	Close
 Pension en Plein Air	28/05/2027	Fully booked
 Pension en Plein Air	28/05/2028	Close
-Pension en Plein Air	28/06/2027	12 available
+Pension en Plein Air	28/06/2027	11 available
 Pension en Plein Air	28/06/2028	Close
 Pension en Plein Air	28/07/2027	15 available
 Pension en Plein Air	28/07/2028	Close
@@ -22953,7 +22953,7 @@ Pension en Plein Air	30/05/2027	Fully booked
 Pension en Plein Air	30/05/2028	Close
 Pension en Plein Air	30/06/2027	35 available
 Pension en Plein Air	30/06/2028	Close
-Pension en Plein Air	30/07/2027	40 available
+Pension en Plein Air	30/07/2027	23 available
 Pension en Plein Air	30/07/2028	Close
 Pension en Plein Air	30/08/2027	47 available
 Pension en Plein Air	30/08/2028	Close
@@ -23801,7 +23801,7 @@ Refuge Les Ecuries de Charamillon	05/05/2027	Close
 Refuge Les Ecuries de Charamillon	05/05/2028	Close
 Refuge Les Ecuries de Charamillon	05/06/2027	Fully booked
 Refuge Les Ecuries de Charamillon	05/06/2028	Close
-Refuge Les Ecuries de Charamillon	05/07/2027	32 available
+Refuge Les Ecuries de Charamillon	05/07/2027	26 available
 Refuge Les Ecuries de Charamillon	05/07/2028	Close
 Refuge Les Ecuries de Charamillon	05/08/2027	39 available
 Refuge Les Ecuries de Charamillon	05/08/2028	Close
@@ -25147,7 +25147,7 @@ Refuge de la Balme	01/05/2027	Close
 Refuge de la Balme	01/05/2028	Close
 Refuge de la Balme	01/06/2027	Close
 Refuge de la Balme	01/06/2028	Close
-Refuge de la Balme	01/07/2027	Fully booked
+Refuge de la Balme	01/07/2027	4 available
 Refuge de la Balme	01/07/2028	Close
 Refuge de la Balme	01/08/2027	Fully booked
 Refuge de la Balme	01/08/2028	Close
@@ -28021,7 +28021,7 @@ Relais d'Arpette	01/05/2027	Close
 Relais d'Arpette	01/05/2028	Close
 Relais d'Arpette	01/06/2027	160 available
 Relais d'Arpette	01/06/2028	Close
-Relais d'Arpette	01/07/2027	63 available
+Relais d'Arpette	01/07/2027	61 available
 Relais d'Arpette	01/07/2028	Close
 Relais d'Arpette	01/08/2027	60 available
 Relais d'Arpette	01/08/2028	Close
@@ -28069,7 +28069,7 @@ Relais d'Arpette	03/06/2027	162 available
 Relais d'Arpette	03/06/2028	Close
 Relais d'Arpette	03/07/2027	62 available
 Relais d'Arpette	03/07/2028	Close
-Relais d'Arpette	03/08/2027	40 available
+Relais d'Arpette	03/08/2027	38 available
 Relais d'Arpette	03/08/2028	Close
 Relais d'Arpette	03/09/2027	77 available
 Relais d'Arpette	03/09/2028	Close
@@ -28090,7 +28090,7 @@ Relais d'Arpette	04/05/2027	Close
 Relais d'Arpette	04/05/2028	Close
 Relais d'Arpette	04/06/2027	136 available
 Relais d'Arpette	04/06/2028	Close
-Relais d'Arpette	04/07/2027	35 available
+Relais d'Arpette	04/07/2027	31 available
 Relais d'Arpette	04/07/2028	Close
 Relais d'Arpette	04/08/2027	90 available
 Relais d'Arpette	04/08/2028	Close
@@ -28322,7 +28322,7 @@ Relais d'Arpette	14/06/2027	83 available
 Relais d'Arpette	14/06/2028	Close
 Relais d'Arpette	14/07/2027	57 available
 Relais d'Arpette	14/07/2028	Close
-Relais d'Arpette	14/08/2027	110 available
+Relais d'Arpette	14/08/2027	108 available
 Relais d'Arpette	14/08/2028	Close
 Relais d'Arpette	14/09/2027	41 available
 Relais d'Arpette	14/09/2028	Close
@@ -28994,7 +28994,7 @@ Rifugio Chapy Mont Blanc	12/06/2027	17 available
 Rifugio Chapy Mont Blanc	12/06/2028	Close
 Rifugio Chapy Mont Blanc	12/07/2027	22 available
 Rifugio Chapy Mont Blanc	12/07/2028	Close
-Rifugio Chapy Mont Blanc	12/08/2027	18 available
+Rifugio Chapy Mont Blanc	12/08/2027	16 available
 Rifugio Chapy Mont Blanc	12/08/2028	Close
 Rifugio Chapy Mont Blanc	12/09/2027	25 available
 Rifugio Chapy Mont Blanc	12/09/2028	Close
@@ -29017,7 +29017,7 @@ Rifugio Chapy Mont Blanc	13/06/2027	16 available
 Rifugio Chapy Mont Blanc	13/06/2028	Close
 Rifugio Chapy Mont Blanc	13/07/2027	3 available
 Rifugio Chapy Mont Blanc	13/07/2028	Close
-Rifugio Chapy Mont Blanc	13/08/2027	18 available
+Rifugio Chapy Mont Blanc	13/08/2027	17 available
 Rifugio Chapy Mont Blanc	13/08/2028	Close
 Rifugio Chapy Mont Blanc	13/09/2027	19 available
 Rifugio Chapy Mont Blanc	13/09/2028	Close
@@ -29758,7 +29758,7 @@ Rifugio G. Bertone	14/06/2027	Fully booked
 Rifugio G. Bertone	14/06/2028	Close
 Rifugio G. Bertone	14/07/2027	Fully booked
 Rifugio G. Bertone	14/07/2028	Close
-Rifugio G. Bertone	14/08/2027	Fully booked
+Rifugio G. Bertone	14/08/2027	2 available
 Rifugio G. Bertone	14/08/2028	Close
 Rifugio G. Bertone	14/09/2027	Fully booked
 Rifugio G. Bertone	14/09/2028	Close
@@ -29948,7 +29948,7 @@ Rifugio G. Bertone	22/05/2027	Close
 Rifugio G. Bertone	22/05/2028	Close
 Rifugio G. Bertone	22/06/2027	Fully booked
 Rifugio G. Bertone	22/06/2028	Close
-Rifugio G. Bertone	22/07/2027	2 available
+Rifugio G. Bertone	22/07/2027	1 available
 Rifugio G. Bertone	22/07/2028	Close
 Rifugio G. Bertone	22/08/2027	Fully booked
 Rifugio G. Bertone	22/08/2028	Close
@@ -30853,7 +30853,7 @@ Rifugio Maison Vieille	30/04/2027	Fully booked
 Rifugio Maison Vieille	30/04/2028	Close
 Rifugio Maison Vieille	30/05/2027	Fully booked
 Rifugio Maison Vieille	30/05/2028	Close
-Rifugio Maison Vieille	30/06/2027	Fully booked
+Rifugio Maison Vieille	30/06/2027	4 available
 Rifugio Maison Vieille	30/06/2028	Close
 Rifugio Maison Vieille	30/07/2027	26 available
 Rifugio Maison Vieille	30/07/2028	Close
@@ -30916,7 +30916,7 @@ Rifugio Monte Bianco - Cai Uget	02/05/2027	Close
 Rifugio Monte Bianco - Cai Uget	02/05/2028	Close
 Rifugio Monte Bianco - Cai Uget	02/06/2027	6 available
 Rifugio Monte Bianco - Cai Uget	02/06/2028	Close
-Rifugio Monte Bianco - Cai Uget	02/07/2027	51 available
+Rifugio Monte Bianco - Cai Uget	02/07/2027	45 available
 Rifugio Monte Bianco - Cai Uget	02/07/2028	Close
 Rifugio Monte Bianco - Cai Uget	02/08/2027	22 available
 Rifugio Monte Bianco - Cai Uget	02/08/2028	Close
@@ -30966,7 +30966,7 @@ Rifugio Monte Bianco - Cai Uget	04/07/2027	6 available
 Rifugio Monte Bianco - Cai Uget	04/07/2028	Close
 Rifugio Monte Bianco - Cai Uget	04/08/2027	8 available
 Rifugio Monte Bianco - Cai Uget	04/08/2028	Close
-Rifugio Monte Bianco - Cai Uget	04/09/2027	7 available
+Rifugio Monte Bianco - Cai Uget	04/09/2027	5 available
 Rifugio Monte Bianco - Cai Uget	04/09/2028	Close
 Rifugio Monte Bianco - Cai Uget	04/10/2027	Fully booked
 Rifugio Monte Bianco - Cai Uget	04/10/2028	Close
@@ -31455,7 +31455,7 @@ Rifugio Monte Bianco - Cai Uget	25/04/2027	Close
 Rifugio Monte Bianco - Cai Uget	25/04/2028	Close
 Rifugio Monte Bianco - Cai Uget	25/05/2027	Fully booked
 Rifugio Monte Bianco - Cai Uget	25/05/2028	Close
-Rifugio Monte Bianco - Cai Uget	25/06/2027	29 available
+Rifugio Monte Bianco - Cai Uget	25/06/2027	27 available
 Rifugio Monte Bianco - Cai Uget	25/06/2028	Close
 Rifugio Monte Bianco - Cai Uget	25/07/2027	25 available
 Rifugio Monte Bianco - Cai Uget	25/07/2028	Close
