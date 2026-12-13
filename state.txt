@@ -2301,7 +2301,7 @@ Auberge des Glaciers	07/06/2027	49 available
 Auberge des Glaciers	07/06/2028	Close
 Auberge des Glaciers	07/07/2027	Fully booked
 Auberge des Glaciers	07/07/2028	Close
-Auberge des Glaciers	07/08/2027	19 available
+Auberge des Glaciers	07/08/2027	17 available
 Auberge des Glaciers	07/08/2028	Close
 Auberge des Glaciers	07/09/2027	1 available
 Auberge des Glaciers	07/09/2028	Close
@@ -13890,7 +13890,7 @@ Gîte Michel Fagot	12/05/2027	Fully booked
 Gîte Michel Fagot	12/05/2028	Close
 Gîte Michel Fagot	12/06/2027	7 available
 Gîte Michel Fagot	12/06/2028	Close
-Gîte Michel Fagot	12/07/2027	7 available
+Gîte Michel Fagot	12/07/2027	5 available
 Gîte Michel Fagot	12/07/2028	Close
 Gîte Michel Fagot	12/08/2027	15 available
 Gîte Michel Fagot	12/08/2028	Close
@@ -22517,7 +22517,7 @@ Pension en Plein Air	13/05/2027	Fully booked
 Pension en Plein Air	13/05/2028	Close
 Pension en Plein Air	13/06/2027	66 available
 Pension en Plein Air	13/06/2028	Close
-Pension en Plein Air	13/07/2027	1 available
+Pension en Plein Air	13/07/2027	Fully booked
 Pension en Plein Air	13/07/2028	Close
 Pension en Plein Air	13/08/2027	40 available
 Pension en Plein Air	13/08/2028	Close
@@ -22780,7 +22780,7 @@ Pension en Plein Air	24/05/2027	Fully booked
 Pension en Plein Air	24/05/2028	Close
 Pension en Plein Air	24/06/2027	39 available
 Pension en Plein Air	24/06/2028	Close
-Pension en Plein Air	24/07/2027	34 available
+Pension en Plein Air	24/07/2027	36 available
 Pension en Plein Air	24/07/2028	Close
 Pension en Plein Air	24/08/2027	3 available
 Pension en Plein Air	24/08/2028	Close
@@ -24332,7 +24332,7 @@ Refuge Les Ecuries de Charamillon	29/04/2027	Close
 Refuge Les Ecuries de Charamillon	29/04/2028	Close
 Refuge Les Ecuries de Charamillon	29/05/2027	Close
 Refuge Les Ecuries de Charamillon	29/05/2028	Close
-Refuge Les Ecuries de Charamillon	29/06/2027	39 available
+Refuge Les Ecuries de Charamillon	29/06/2027	37 available
 Refuge Les Ecuries de Charamillon	29/06/2028	Close
 Refuge Les Ecuries de Charamillon	29/07/2027	39 available
 Refuge Les Ecuries de Charamillon	29/07/2028	Close
@@ -25112,7 +25112,7 @@ Refuge de la Balme	01/05/2027	Close
 Refuge de la Balme	01/05/2028	Close
 Refuge de la Balme	01/06/2027	Close
 Refuge de la Balme	01/06/2028	Close
-Refuge de la Balme	01/07/2027	3 available
+Refuge de la Balme	01/07/2027	4 available
 Refuge de la Balme	01/07/2028	Close
 Refuge de la Balme	01/08/2027	Fully booked
 Refuge de la Balme	01/08/2028	Close
@@ -28168,7 +28168,7 @@ Relais d'Arpette	09/06/2027	145 available
 Relais d'Arpette	09/06/2028	Close
 Relais d'Arpette	09/07/2027	44 available
 Relais d'Arpette	09/07/2028	Close
-Relais d'Arpette	09/08/2027	66 available
+Relais d'Arpette	09/08/2027	68 available
 Relais d'Arpette	09/08/2028	Close
 Relais d'Arpette	09/09/2027	35 available
 Relais d'Arpette	09/09/2028	Close
