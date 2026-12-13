@@ -22404,7 +22404,7 @@ Pension en Plein Air	08/06/2027	58 available
 Pension en Plein Air	08/06/2028	Close
 Pension en Plein Air	08/07/2027	Fully booked
 Pension en Plein Air	08/07/2028	Close
-Pension en Plein Air	08/08/2027	31 available
+Pension en Plein Air	08/08/2027	29 available
 Pension en Plein Air	08/08/2028	Close
 Pension en Plein Air	08/09/2027	7 available
 Pension en Plein Air	08/09/2028	Close
