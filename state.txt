@@ -2878,7 +2878,7 @@ Auberge du Truc	01/05/2027	Fully booked
 Auberge du Truc	01/05/2028	Close
 Auberge du Truc	01/06/2027	Fully booked
 Auberge du Truc	01/06/2028	Close
-Auberge du Truc	01/07/2027	4 available
+Auberge du Truc	01/07/2027	1 available
 Auberge du Truc	01/07/2028	Close
 Auberge du Truc	01/08/2027	11 available
 Auberge du Truc	01/08/2028	Close
@@ -9104,7 +9104,7 @@ Chalet Les Méandres (ex Tupilak)	22/04/2027	33 available
 Chalet Les Méandres (ex Tupilak)	22/04/2028	Close
 Chalet Les Méandres (ex Tupilak)	22/05/2027	33 available
 Chalet Les Méandres (ex Tupilak)	22/05/2028	Close
-Chalet Les Méandres (ex Tupilak)	22/06/2027	20 available
+Chalet Les Méandres (ex Tupilak)	22/06/2027	21 available
 Chalet Les Méandres (ex Tupilak)	22/06/2028	Close
 Chalet Les Méandres (ex Tupilak)	22/07/2027	39 available
 Chalet Les Méandres (ex Tupilak)	22/07/2028	Close
@@ -10490,7 +10490,7 @@ Gîte Alpage de La Peule	20/04/2027	Fully booked
 Gîte Alpage de La Peule	20/04/2028	Close
 Gîte Alpage de La Peule	20/05/2027	Fully booked
 Gîte Alpage de La Peule	20/05/2028	Close
-Gîte Alpage de La Peule	20/06/2027	2 available
+Gîte Alpage de La Peule	20/06/2027	Fully booked
 Gîte Alpage de La Peule	20/06/2028	Close
 Gîte Alpage de La Peule	20/07/2027	14 available
 Gîte Alpage de La Peule	20/07/2028	Close
@@ -13890,7 +13890,7 @@ Gîte Michel Fagot	12/05/2027	Fully booked
 Gîte Michel Fagot	12/05/2028	Close
 Gîte Michel Fagot	12/06/2027	7 available
 Gîte Michel Fagot	12/06/2028	Close
-Gîte Michel Fagot	12/07/2027	5 available
+Gîte Michel Fagot	12/07/2027	7 available
 Gîte Michel Fagot	12/07/2028	Close
 Gîte Michel Fagot	12/08/2027	15 available
 Gîte Michel Fagot	12/08/2028	Close
@@ -22517,7 +22517,7 @@ Pension en Plein Air	13/05/2027	Fully booked
 Pension en Plein Air	13/05/2028	Close
 Pension en Plein Air	13/06/2027	66 available
 Pension en Plein Air	13/06/2028	Close
-Pension en Plein Air	13/07/2027	Fully booked
+Pension en Plein Air	13/07/2027	1 available
 Pension en Plein Air	13/07/2028	Close
 Pension en Plein Air	13/08/2027	40 available
 Pension en Plein Air	13/08/2028	Close
@@ -25112,7 +25112,7 @@ Refuge de la Balme	01/05/2027	Close
 Refuge de la Balme	01/05/2028	Close
 Refuge de la Balme	01/06/2027	Close
 Refuge de la Balme	01/06/2028	Close
-Refuge de la Balme	01/07/2027	4 available
+Refuge de la Balme	01/07/2027	1 available
 Refuge de la Balme	01/07/2028	Close
 Refuge de la Balme	01/08/2027	Fully booked
 Refuge de la Balme	01/08/2028	Close
@@ -30048,7 +30048,7 @@ Rifugio G. Bertone	28/04/2027	Close
 Rifugio G. Bertone	28/04/2028	Close
 Rifugio G. Bertone	28/05/2027	Close
 Rifugio G. Bertone	28/05/2028	Close
-Rifugio G. Bertone	28/06/2027	Fully booked
+Rifugio G. Bertone	28/06/2027	1 available
 Rifugio G. Bertone	28/06/2028	Close
 Rifugio G. Bertone	28/07/2027	Fully booked
 Rifugio G. Bertone	28/07/2028	Close
