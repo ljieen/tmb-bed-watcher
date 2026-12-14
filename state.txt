@@ -2765,7 +2765,7 @@ Auberge des Glaciers	27/04/2027	Fully booked
 Auberge des Glaciers	27/04/2028	Close
 Auberge des Glaciers	27/05/2027	Fully booked
 Auberge des Glaciers	27/05/2028	Close
-Auberge des Glaciers	27/06/2027	14 available
+Auberge des Glaciers	27/06/2027	12 available
 Auberge des Glaciers	27/06/2028	Close
 Auberge des Glaciers	27/07/2027	22 available
 Auberge des Glaciers	27/07/2028	Close
@@ -19443,7 +19443,7 @@ Hôtel du Col de la Forclaz	05/06/2027	20 available
 Hôtel du Col de la Forclaz	05/06/2028	Close
 Hôtel du Col de la Forclaz	05/07/2027	Fully booked
 Hôtel du Col de la Forclaz	05/07/2028	Close
-Hôtel du Col de la Forclaz	05/08/2027	Fully booked
+Hôtel du Col de la Forclaz	05/08/2027	2 available
 Hôtel du Col de la Forclaz	05/08/2028	Close
 Hôtel du Col de la Forclaz	05/09/2027	Fully booked
 Hôtel du Col de la Forclaz	05/09/2028	Close
