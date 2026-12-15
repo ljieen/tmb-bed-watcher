@@ -8915,7 +8915,7 @@ Chalet Les Méandres (ex Tupilak)	15/06/2027	32 available
 Chalet Les Méandres (ex Tupilak)	15/06/2028	Close
 Chalet Les Méandres (ex Tupilak)	15/07/2027	30 available
 Chalet Les Méandres (ex Tupilak)	15/07/2028	Close
-Chalet Les Méandres (ex Tupilak)	15/08/2027	38 available
+Chalet Les Méandres (ex Tupilak)	15/08/2027	36 available
 Chalet Les Méandres (ex Tupilak)	15/08/2028	Close
 Chalet Les Méandres (ex Tupilak)	15/09/2027	32 available
 Chalet Les Méandres (ex Tupilak)	15/09/2028	Close
@@ -9841,7 +9841,7 @@ Gite le Randonneur du Mont Blanc	24/04/2027	Fully booked
 Gite le Randonneur du Mont Blanc	24/04/2028	Close
 Gite le Randonneur du Mont Blanc	24/05/2027	Fully booked
 Gite le Randonneur du Mont Blanc	24/05/2028	Close
-Gite le Randonneur du Mont Blanc	24/06/2027	12 available
+Gite le Randonneur du Mont Blanc	24/06/2027	11 available
 Gite le Randonneur du Mont Blanc	24/06/2028	Close
 Gite le Randonneur du Mont Blanc	24/07/2027	25 available
 Gite le Randonneur du Mont Blanc	24/07/2028	Close
@@ -20910,7 +20910,7 @@ La Fouly Lodge	08/06/2027	15 available
 La Fouly Lodge	08/06/2028	Close
 La Fouly Lodge	08/07/2027	Fully booked
 La Fouly Lodge	08/07/2028	Close
-La Fouly Lodge	08/08/2027	11 available
+La Fouly Lodge	08/08/2027	9 available
 La Fouly Lodge	08/08/2028	Close
 La Fouly Lodge	08/09/2027	Fully booked
 La Fouly Lodge	08/09/2028	Close
