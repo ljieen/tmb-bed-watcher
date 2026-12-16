@@ -11784,7 +11784,7 @@ Gîte Le Moulin	16/06/2027	7 available
 Gîte Le Moulin	16/06/2028	Close
 Gîte Le Moulin	16/07/2027	3 available
 Gîte Le Moulin	16/07/2028	Close
-Gîte Le Moulin	16/08/2027	12 available
+Gîte Le Moulin	16/08/2027	17 available
 Gîte Le Moulin	16/08/2028	Close
 Gîte Le Moulin	16/09/2027	1 available
 Gîte Le Moulin	16/09/2028	Close
