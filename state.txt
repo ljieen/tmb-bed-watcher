@@ -2517,7 +2517,7 @@ Auberge des Glaciers	17/05/2027	Fully booked
 Auberge des Glaciers	17/05/2028	Close
 Auberge des Glaciers	17/06/2027	5 available
 Auberge des Glaciers	17/06/2028	Close
-Auberge des Glaciers	17/07/2027	8 available
+Auberge des Glaciers	17/07/2027	7 available
 Auberge des Glaciers	17/07/2028	Close
 Auberge des Glaciers	17/08/2027	22 available
 Auberge des Glaciers	17/08/2028	Close
@@ -8198,7 +8198,7 @@ Chalet La Grange	16/05/2027	Fully booked
 Chalet La Grange	16/05/2028	Close
 Chalet La Grange	16/06/2027	Fully booked
 Chalet La Grange	16/06/2028	Close
-Chalet La Grange	16/07/2027	3 available
+Chalet La Grange	16/07/2027	2 available
 Chalet La Grange	16/07/2028	Close
 Chalet La Grange	16/08/2027	Fully booked
 Chalet La Grange	16/08/2028	Close
@@ -24972,7 +24972,7 @@ Refuge de la Balme	01/05/2027	Close
 Refuge de la Balme	01/05/2028	Close
 Refuge de la Balme	01/06/2027	Close
 Refuge de la Balme	01/06/2028	Close
-Refuge de la Balme	01/07/2027	Fully booked
+Refuge de la Balme	01/07/2027	2 available
 Refuge de la Balme	01/07/2028	Close
 Refuge de la Balme	01/08/2027	Fully booked
 Refuge de la Balme	01/08/2028	Close
@@ -28288,7 +28288,7 @@ Relais d'Arpette	21/05/2027	Close
 Relais d'Arpette	21/05/2028	Close
 Relais d'Arpette	21/06/2027	47 available
 Relais d'Arpette	21/06/2028	Close
-Relais d'Arpette	21/07/2027	32 available
+Relais d'Arpette	21/07/2027	31 available
 Relais d'Arpette	21/07/2028	Close
 Relais d'Arpette	21/08/2027	64 available
 Relais d'Arpette	21/08/2028	Close
