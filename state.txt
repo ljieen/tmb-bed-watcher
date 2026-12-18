@@ -9210,7 +9210,7 @@ Chalet Les Méandres (ex Tupilak)	29/06/2027	28 available
 Chalet Les Méandres (ex Tupilak)	29/06/2028	Close
 Chalet Les Méandres (ex Tupilak)	29/07/2027	37 available
 Chalet Les Méandres (ex Tupilak)	29/07/2028	Close
-Chalet Les Méandres (ex Tupilak)	29/08/2027	39 available
+Chalet Les Méandres (ex Tupilak)	29/08/2027	37 available
 Chalet Les Méandres (ex Tupilak)	29/08/2028	Close
 Chalet Les Méandres (ex Tupilak)	29/09/2027	40 available
 Chalet Les Méandres (ex Tupilak)	29/09/2028	Close
@@ -22385,7 +22385,7 @@ Pension en Plein Air	14/05/2027	Fully booked
 Pension en Plein Air	14/05/2028	Close
 Pension en Plein Air	14/06/2027	46 available
 Pension en Plein Air	14/06/2028	Close
-Pension en Plein Air	14/07/2027	11 available
+Pension en Plein Air	14/07/2027	9 available
 Pension en Plein Air	14/07/2028	Close
 Pension en Plein Air	14/08/2027	52 available
 Pension en Plein Air	14/08/2028	Close
@@ -23264,7 +23264,7 @@ Refuge Le Peuty	21/07/2027	Fully booked
 Refuge Le Peuty	21/07/2028	Close
 Refuge Le Peuty	21/08/2027	Fully booked
 Refuge Le Peuty	21/08/2028	Close
-Refuge Le Peuty	21/09/2027	14 available
+Refuge Le Peuty	21/09/2027	17 available
 Refuge Le Peuty	21/09/2028	Close
 Refuge Le Peuty	21/10/2027	Close
 Refuge Le Peuty	21/10/2028	Close
