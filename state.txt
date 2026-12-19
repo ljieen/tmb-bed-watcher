@@ -2625,7 +2625,7 @@ Auberge des Glaciers	22/04/2027	Fully booked
 Auberge des Glaciers	22/04/2028	Close
 Auberge des Glaciers	22/05/2027	Fully booked
 Auberge des Glaciers	22/05/2028	Close
-Auberge des Glaciers	22/06/2027	18 available
+Auberge des Glaciers	22/06/2027	16 available
 Auberge des Glaciers	22/06/2028	Close
 Auberge des Glaciers	22/07/2027	2 available
 Auberge des Glaciers	22/07/2028	Close
@@ -17515,7 +17515,7 @@ Hôtel Edelweiss	20/04/2027	Close
 Hôtel Edelweiss	20/04/2028	Close
 Hôtel Edelweiss	20/05/2027	Close
 Hôtel Edelweiss	20/05/2028	Close
-Hôtel Edelweiss	20/06/2027	17 available
+Hôtel Edelweiss	20/06/2027	15 available
 Hôtel Edelweiss	20/06/2028	Close
 Hôtel Edelweiss	20/07/2027	Fully booked
 Hôtel Edelweiss	20/07/2028	Close
@@ -22562,7 +22562,7 @@ Pension en Plein Air	23/04/2027	Fully booked
 Pension en Plein Air	23/04/2028	Close
 Pension en Plein Air	23/05/2027	Fully booked
 Pension en Plein Air	23/05/2028	Close
-Pension en Plein Air	23/06/2027	27 available
+Pension en Plein Air	23/06/2027	25 available
 Pension en Plein Air	23/06/2028	Close
 Pension en Plein Air	23/07/2027	35 available
 Pension en Plein Air	23/07/2028	Close
