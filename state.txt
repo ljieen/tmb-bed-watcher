@@ -480,7 +480,6 @@ Auberge Gîte Bon Abri	21/10/2027	Close
 Auberge Gîte Bon Abri	21/10/2028	Close
 Auberge Gîte Bon Abri	21/11/2027	Close
 Auberge Gîte Bon Abri	21/11/2028	Close
-Auberge Gîte Bon Abri	21/12/2026	Fully booked
 Auberge Gîte Bon Abri	21/12/2027	Close
 Auberge Gîte Bon Abri	22/01/2027	Fully booked
 Auberge Gîte Bon Abri	22/01/2028	Close
@@ -1191,7 +1190,6 @@ Auberge Maya-Joie	21/10/2027	Fully booked
 Auberge Maya-Joie	21/10/2028	Close
 Auberge Maya-Joie	21/11/2027	Close
 Auberge Maya-Joie	21/11/2028	Close
-Auberge Maya-Joie	21/12/2026	Fully booked
 Auberge Maya-Joie	21/12/2027	Close
 Auberge Maya-Joie	22/01/2027	Fully booked
 Auberge Maya-Joie	22/01/2028	Close
@@ -1412,7 +1410,7 @@ Auberge Maya-Joie	31/03/2027	Fully booked
 Auberge Maya-Joie	31/03/2028	Close
 Auberge Maya-Joie	31/05/2027	Fully booked
 Auberge Maya-Joie	31/05/2028	Close
-Auberge Maya-Joie	31/07/2027	43 available
+Auberge Maya-Joie	31/07/2027	42 available
 Auberge Maya-Joie	31/07/2028	Close
 Auberge Maya-Joie	31/08/2027	Fully booked
 Auberge Maya-Joie	31/08/2028	Close
@@ -1902,7 +1900,6 @@ Auberge Mont-Blanc	21/10/2027	Close
 Auberge Mont-Blanc	21/10/2028	Close
 Auberge Mont-Blanc	21/11/2027	Close
 Auberge Mont-Blanc	21/11/2028	Close
-Auberge Mont-Blanc	21/12/2026	Close
 Auberge Mont-Blanc	21/12/2027	Close
 Auberge Mont-Blanc	22/01/2027	Close
 Auberge Mont-Blanc	22/01/2028	Close
@@ -2613,7 +2610,6 @@ Auberge des Glaciers	21/10/2027	Fully booked
 Auberge des Glaciers	21/10/2028	Close
 Auberge des Glaciers	21/11/2027	Close
 Auberge des Glaciers	21/11/2028	Close
-Auberge des Glaciers	21/12/2026	Fully booked
 Auberge des Glaciers	21/12/2027	Close
 Auberge des Glaciers	22/01/2027	Fully booked
 Auberge des Glaciers	22/01/2028	Close
@@ -2836,7 +2832,7 @@ Auberge des Glaciers	31/05/2027	Fully booked
 Auberge des Glaciers	31/05/2028	Close
 Auberge des Glaciers	31/07/2027	6 available
 Auberge des Glaciers	31/07/2028	Close
-Auberge des Glaciers	31/08/2027	33 available
+Auberge des Glaciers	31/08/2027	31 available
 Auberge des Glaciers	31/08/2028	Close
 Auberge des Glaciers	31/10/2027	Close
 Auberge des Glaciers	31/10/2028	Close
@@ -3324,7 +3320,6 @@ Auberge du Truc	21/10/2027	Fully booked
 Auberge du Truc	21/10/2028	Close
 Auberge du Truc	21/11/2027	Close
 Auberge du Truc	21/11/2028	Close
-Auberge du Truc	21/12/2026	Fully booked
 Auberge du Truc	21/12/2027	Close
 Auberge du Truc	22/01/2027	Fully booked
 Auberge du Truc	22/01/2028	Close
@@ -3410,7 +3405,7 @@ Auberge du Truc	25/05/2027	Fully booked
 Auberge du Truc	25/05/2028	Close
 Auberge du Truc	25/06/2027	2 available
 Auberge du Truc	25/06/2028	Close
-Auberge du Truc	25/07/2027	12 available
+Auberge du Truc	25/07/2027	11 available
 Auberge du Truc	25/07/2028	Close
 Auberge du Truc	25/08/2027	Fully booked
 Auberge du Truc	25/08/2028	Close
@@ -4035,7 +4030,6 @@ Auberge la Boërne	21/10/2027	Fully booked
 Auberge la Boërne	21/10/2028	Close
 Auberge la Boërne	21/11/2027	Close
 Auberge la Boërne	21/11/2028	Close
-Auberge la Boërne	21/12/2026	31 available
 Auberge la Boërne	21/12/2027	Close
 Auberge la Boërne	22/01/2027	Fully booked
 Auberge la Boërne	22/01/2028	Close
@@ -4723,7 +4717,6 @@ Auberge la Grande Ourse	20/10/2027	Fully booked
 Auberge la Grande Ourse	20/10/2028	Close
 Auberge la Grande Ourse	20/11/2027	Close
 Auberge la Grande Ourse	20/11/2028	Close
-Auberge la Grande Ourse	20/12/2026	Fully booked
 Auberge la Grande Ourse	20/12/2027	Close
 Auberge la Grande Ourse	21/01/2027	Fully booked
 Auberge la Grande Ourse	21/01/2028	Close
@@ -4905,7 +4898,7 @@ Auberge la Grande Ourse	28/05/2027	Fully booked
 Auberge la Grande Ourse	28/05/2028	Close
 Auberge la Grande Ourse	28/06/2027	Fully booked
 Auberge la Grande Ourse	28/06/2028	Close
-Auberge la Grande Ourse	28/07/2027	Fully booked
+Auberge la Grande Ourse	28/07/2027	2 available
 Auberge la Grande Ourse	28/07/2028	Close
 Auberge la Grande Ourse	28/08/2027	Fully booked
 Auberge la Grande Ourse	28/08/2028	Close
@@ -5435,7 +5428,6 @@ Auberge-Refuge de la Nova	20/10/2027	Fully booked
 Auberge-Refuge de la Nova	20/10/2028	Close
 Auberge-Refuge de la Nova	20/11/2027	Fully booked
 Auberge-Refuge de la Nova	20/11/2028	Close
-Auberge-Refuge de la Nova	20/12/2026	Fully booked
 Auberge-Refuge de la Nova	20/12/2027	Close
 Auberge-Refuge de la Nova	21/01/2027	Fully booked
 Auberge-Refuge de la Nova	21/01/2028	Close
@@ -6170,7 +6162,6 @@ Cabane du Combal	21/10/2027	Fully booked
 Cabane du Combal	21/10/2028	Close
 Cabane du Combal	21/11/2027	Fully booked
 Cabane du Combal	21/11/2028	Close
-Cabane du Combal	21/12/2026	Close
 Cabane du Combal	21/12/2027	Fully booked
 Cabane du Combal	22/01/2027	Close
 Cabane du Combal	22/01/2028	Close
@@ -6881,7 +6872,6 @@ Chalet 'Le Dolent'	21/10/2027	Close
 Chalet 'Le Dolent'	21/10/2028	Close
 Chalet 'Le Dolent'	21/11/2027	Close
 Chalet 'Le Dolent'	21/11/2028	Close
-Chalet 'Le Dolent'	21/12/2026	Fully booked
 Chalet 'Le Dolent'	21/12/2027	Close
 Chalet 'Le Dolent'	22/01/2027	Fully booked
 Chalet 'Le Dolent'	22/01/2028	Close
@@ -7638,7 +7628,6 @@ Chalet Alpin du Tour (FFCAM)	23/10/2027	Fully booked
 Chalet Alpin du Tour (FFCAM)	23/10/2028	Close
 Chalet Alpin du Tour (FFCAM)	23/11/2027	Close
 Chalet Alpin du Tour (FFCAM)	23/11/2028	Close
-Chalet Alpin du Tour (FFCAM)	23/12/2026	Close
 Chalet Alpin du Tour (FFCAM)	23/12/2027	Close
 Chalet Alpin du Tour (FFCAM)	24/01/2027	Close
 Chalet Alpin du Tour (FFCAM)	24/01/2028	Close
@@ -8278,7 +8267,6 @@ Chalet La Grange	20/10/2027	Fully booked
 Chalet La Grange	20/10/2028	Close
 Chalet La Grange	20/11/2027	Close
 Chalet La Grange	20/11/2028	Close
-Chalet La Grange	20/12/2026	Fully booked
 Chalet La Grange	20/12/2027	Close
 Chalet La Grange	21/01/2027	Fully booked
 Chalet La Grange	21/01/2028	Close
@@ -8608,7 +8596,7 @@ Chalet Les Méandres (ex Tupilak)	04/03/2027	33 available
 Chalet Les Méandres (ex Tupilak)	04/03/2028	Close
 Chalet Les Méandres (ex Tupilak)	04/04/2027	33 available
 Chalet Les Méandres (ex Tupilak)	04/04/2028	Close
-Chalet Les Méandres (ex Tupilak)	04/05/2027	31 available
+Chalet Les Méandres (ex Tupilak)	04/05/2027	33 available
 Chalet Les Méandres (ex Tupilak)	04/05/2028	Close
 Chalet Les Méandres (ex Tupilak)	04/06/2027	38 available
 Chalet Les Méandres (ex Tupilak)	04/06/2028	Close
@@ -8708,7 +8696,7 @@ Chalet Les Méandres (ex Tupilak)	08/07/2027	34 available
 Chalet Les Méandres (ex Tupilak)	08/07/2028	Close
 Chalet Les Méandres (ex Tupilak)	08/08/2027	35 available
 Chalet Les Méandres (ex Tupilak)	08/08/2028	Close
-Chalet Les Méandres (ex Tupilak)	08/09/2027	30 available
+Chalet Les Méandres (ex Tupilak)	08/09/2027	31 available
 Chalet Les Méandres (ex Tupilak)	08/09/2028	Close
 Chalet Les Méandres (ex Tupilak)	08/10/2027	40 available
 Chalet Les Méandres (ex Tupilak)	08/10/2028	Close
@@ -8990,7 +8978,6 @@ Chalet Les Méandres (ex Tupilak)	20/10/2027	Fully booked
 Chalet Les Méandres (ex Tupilak)	20/10/2028	Close
 Chalet Les Méandres (ex Tupilak)	20/11/2027	Close
 Chalet Les Méandres (ex Tupilak)	20/11/2028	Close
-Chalet Les Méandres (ex Tupilak)	20/12/2026	40 available
 Chalet Les Méandres (ex Tupilak)	20/12/2027	Close
 Chalet Les Méandres (ex Tupilak)	21/01/2027	33 available
 Chalet Les Méandres (ex Tupilak)	21/01/2028	Close
@@ -9126,7 +9113,7 @@ Chalet Les Méandres (ex Tupilak)	26/06/2027	27 available
 Chalet Les Méandres (ex Tupilak)	26/06/2028	Close
 Chalet Les Méandres (ex Tupilak)	26/07/2027	17 available
 Chalet Les Méandres (ex Tupilak)	26/07/2028	Close
-Chalet Les Méandres (ex Tupilak)	26/08/2027	23 available
+Chalet Les Méandres (ex Tupilak)	26/08/2027	21 available
 Chalet Les Méandres (ex Tupilak)	26/08/2028	Close
 Chalet Les Méandres (ex Tupilak)	26/09/2027	38 available
 Chalet Les Méandres (ex Tupilak)	26/09/2028	Close
@@ -9324,7 +9311,7 @@ Gite le Randonneur du Mont Blanc	04/05/2027	Fully booked
 Gite le Randonneur du Mont Blanc	04/05/2028	Close
 Gite le Randonneur du Mont Blanc	04/06/2027	Fully booked
 Gite le Randonneur du Mont Blanc	04/06/2028	Close
-Gite le Randonneur du Mont Blanc	04/07/2027	14 available
+Gite le Randonneur du Mont Blanc	04/07/2027	12 available
 Gite le Randonneur du Mont Blanc	04/07/2028	Close
 Gite le Randonneur du Mont Blanc	04/08/2027	17 available
 Gite le Randonneur du Mont Blanc	04/08/2028	Close
@@ -9725,7 +9712,6 @@ Gite le Randonneur du Mont Blanc	21/10/2027	Fully booked
 Gite le Randonneur du Mont Blanc	21/10/2028	Close
 Gite le Randonneur du Mont Blanc	21/11/2027	Fully booked
 Gite le Randonneur du Mont Blanc	21/11/2028	Close
-Gite le Randonneur du Mont Blanc	21/12/2026	Fully booked
 Gite le Randonneur du Mont Blanc	21/12/2027	Fully booked
 Gite le Randonneur du Mont Blanc	22/01/2027	Fully booked
 Gite le Randonneur du Mont Blanc	22/01/2028	Close
@@ -10436,7 +10422,6 @@ Gîte Alpage de La Peule	21/10/2027	Fully booked
 Gîte Alpage de La Peule	21/10/2028	Close
 Gîte Alpage de La Peule	21/11/2027	Close
 Gîte Alpage de La Peule	21/11/2028	Close
-Gîte Alpage de La Peule	21/12/2026	Fully booked
 Gîte Alpage de La Peule	21/12/2027	Close
 Gîte Alpage de La Peule	22/01/2027	Fully booked
 Gîte Alpage de La Peule	22/01/2028	Close
@@ -11124,7 +11109,6 @@ Gîte La Léchère	20/10/2027	Fully booked
 Gîte La Léchère	20/10/2028	Close
 Gîte La Léchère	20/11/2027	Fully booked
 Gîte La Léchère	20/11/2028	Close
-Gîte La Léchère	20/12/2026	Fully booked
 Gîte La Léchère	20/12/2027	Fully booked
 Gîte La Léchère	21/01/2027	Fully booked
 Gîte La Léchère	21/01/2028	Close
@@ -11236,7 +11220,7 @@ Gîte La Léchère	25/06/2027	20 available
 Gîte La Léchère	25/06/2028	Close
 Gîte La Léchère	25/07/2027	Close
 Gîte La Léchère	25/07/2028	Close
-Gîte La Léchère	25/08/2027	4 available
+Gîte La Léchère	25/08/2027	6 available
 Gîte La Léchère	25/08/2028	Close
 Gîte La Léchère	25/09/2027	Close
 Gîte La Léchère	25/09/2028	Close
@@ -11836,7 +11820,6 @@ Gîte Le Moulin	20/10/2027	Fully booked
 Gîte Le Moulin	20/10/2028	Close
 Gîte Le Moulin	20/11/2027	Close
 Gîte Le Moulin	20/11/2028	Close
-Gîte Le Moulin	20/12/2026	10 available
 Gîte Le Moulin	20/12/2027	Close
 Gîte Le Moulin	21/01/2027	10 available
 Gîte Le Moulin	21/01/2028	Close
@@ -12571,7 +12554,6 @@ Gîte Les Mélèzes	21/10/2027	Close
 Gîte Les Mélèzes	21/10/2028	Close
 Gîte Les Mélèzes	21/11/2027	Close
 Gîte Les Mélèzes	21/11/2028	Close
-Gîte Les Mélèzes	21/12/2026	Close
 Gîte Les Mélèzes	21/12/2027	Close
 Gîte Les Mélèzes	22/01/2027	Close
 Gîte Les Mélèzes	22/01/2028	Close
@@ -13282,7 +13264,6 @@ Gîte Mermoud	21/10/2027	Fully booked
 Gîte Mermoud	21/10/2028	Close
 Gîte Mermoud	21/11/2027	Close
 Gîte Mermoud	21/11/2028	Close
-Gîte Mermoud	21/12/2026	Fully booked
 Gîte Mermoud	21/12/2027	Close
 Gîte Mermoud	22/01/2027	Fully booked
 Gîte Mermoud	22/01/2028	Close
@@ -13939,7 +13920,7 @@ Gîte Michel Fagot	19/06/2027	7 available
 Gîte Michel Fagot	19/06/2028	Close
 Gîte Michel Fagot	19/07/2027	14 available
 Gîte Michel Fagot	19/07/2028	Close
-Gîte Michel Fagot	19/08/2027	7 available
+Gîte Michel Fagot	19/08/2027	3 available
 Gîte Michel Fagot	19/08/2028	Close
 Gîte Michel Fagot	19/09/2027	18 available
 Gîte Michel Fagot	19/09/2028	Close
@@ -13970,7 +13951,6 @@ Gîte Michel Fagot	20/10/2027	Close
 Gîte Michel Fagot	20/10/2028	Close
 Gîte Michel Fagot	20/11/2027	Close
 Gîte Michel Fagot	20/11/2028	Close
-Gîte Michel Fagot	20/12/2026	4 available
 Gîte Michel Fagot	20/12/2027	Close
 Gîte Michel Fagot	21/01/2027	4 available
 Gîte Michel Fagot	21/01/2028	Close
@@ -14056,7 +14036,7 @@ Gîte Michel Fagot	24/05/2027	Fully booked
 Gîte Michel Fagot	24/05/2028	Close
 Gîte Michel Fagot	24/06/2027	11 available
 Gîte Michel Fagot	24/06/2028	Close
-Gîte Michel Fagot	24/07/2027	16 available
+Gîte Michel Fagot	24/07/2027	15 available
 Gîte Michel Fagot	24/07/2028	Close
 Gîte Michel Fagot	24/08/2027	6 available
 Gîte Michel Fagot	24/08/2028	Close
@@ -14262,7 +14242,7 @@ Gîte Saint Louis	02/07/2027	10 available
 Gîte Saint Louis	02/07/2028	Close
 Gîte Saint Louis	02/08/2027	10 available
 Gîte Saint Louis	02/08/2028	Close
-Gîte Saint Louis	02/09/2027	10 available
+Gîte Saint Louis	02/09/2027	8 available
 Gîte Saint Louis	02/09/2028	Close
 Gîte Saint Louis	02/10/2027	Fully booked
 Gîte Saint Louis	02/10/2028	Close
@@ -14705,7 +14685,6 @@ Gîte Saint Louis	21/10/2027	Fully booked
 Gîte Saint Louis	21/10/2028	Close
 Gîte Saint Louis	21/11/2027	Close
 Gîte Saint Louis	21/11/2028	Close
-Gîte Saint Louis	21/12/2026	Fully booked
 Gîte Saint Louis	21/12/2027	Close
 Gîte Saint Louis	22/01/2027	Fully booked
 Gîte Saint Louis	22/01/2028	Close
@@ -15385,7 +15364,7 @@ Gîte le Pontet	20/06/2027	Fully booked
 Gîte le Pontet	20/06/2028	Close
 Gîte le Pontet	20/07/2027	Fully booked
 Gîte le Pontet	20/07/2028	Close
-Gîte le Pontet	20/08/2027	19 available
+Gîte le Pontet	20/08/2027	21 available
 Gîte le Pontet	20/08/2028	Close
 Gîte le Pontet	20/09/2027	68 available
 Gîte le Pontet	20/09/2028	Close
@@ -15416,7 +15395,6 @@ Gîte le Pontet	21/10/2027	Fully booked
 Gîte le Pontet	21/10/2028	Close
 Gîte le Pontet	21/11/2027	Fully booked
 Gîte le Pontet	21/11/2028	Close
-Gîte le Pontet	21/12/2026	37 available
 Gîte le Pontet	21/12/2027	Fully booked
 Gîte le Pontet	22/01/2027	20 available
 Gîte le Pontet	22/01/2028	Close
@@ -15430,7 +15408,7 @@ Gîte le Pontet	22/05/2027	Fully booked
 Gîte le Pontet	22/05/2028	Close
 Gîte le Pontet	22/06/2027	Fully booked
 Gîte le Pontet	22/06/2028	Close
-Gîte le Pontet	22/07/2027	39 available
+Gîte le Pontet	22/07/2027	41 available
 Gîte le Pontet	22/07/2028	Close
 Gîte le Pontet	22/08/2027	10 available
 Gîte le Pontet	22/08/2028	Close
@@ -15552,7 +15530,7 @@ Gîte le Pontet	27/06/2027	Fully booked
 Gîte le Pontet	27/06/2028	Close
 Gîte le Pontet	27/07/2027	15 available
 Gîte le Pontet	27/07/2028	Close
-Gîte le Pontet	27/08/2027	11 available
+Gîte le Pontet	27/08/2027	9 available
 Gîte le Pontet	27/08/2028	Close
 Gîte le Pontet	27/09/2027	76 available
 Gîte le Pontet	27/09/2028	Close
@@ -16127,7 +16105,6 @@ Hotel du Col de Fenêtre	21/10/2027	Close
 Hotel du Col de Fenêtre	21/10/2028	Close
 Hotel du Col de Fenêtre	21/11/2027	Close
 Hotel du Col de Fenêtre	21/11/2028	Close
-Hotel du Col de Fenêtre	21/12/2026	Fully booked
 Hotel du Col de Fenêtre	21/12/2027	Close
 Hotel du Col de Fenêtre	22/01/2027	Fully booked
 Hotel du Col de Fenêtre	22/01/2028	Close
@@ -16237,7 +16214,7 @@ Hotel du Col de Fenêtre	26/05/2027	Fully booked
 Hotel du Col de Fenêtre	26/05/2028	Close
 Hotel du Col de Fenêtre	26/06/2027	Fully booked
 Hotel du Col de Fenêtre	26/06/2028	Close
-Hotel du Col de Fenêtre	26/07/2027	9 available
+Hotel du Col de Fenêtre	26/07/2027	11 available
 Hotel du Col de Fenêtre	26/07/2028	Close
 Hotel du Col de Fenêtre	26/08/2027	Fully booked
 Hotel du Col de Fenêtre	26/08/2028	Close
@@ -16815,7 +16792,6 @@ Hôtel Chalet Val Ferret	20/10/2027	Close
 Hôtel Chalet Val Ferret	20/10/2028	Close
 Hôtel Chalet Val Ferret	20/11/2027	Close
 Hôtel Chalet Val Ferret	20/11/2028	Close
-Hôtel Chalet Val Ferret	20/12/2026	Close
 Hôtel Chalet Val Ferret	20/12/2027	Close
 Hôtel Chalet Val Ferret	21/01/2027	Close
 Hôtel Chalet Val Ferret	21/01/2028	Close
@@ -17527,7 +17503,6 @@ Hôtel Edelweiss	20/10/2027	Close
 Hôtel Edelweiss	20/10/2028	Close
 Hôtel Edelweiss	20/11/2027	Close
 Hôtel Edelweiss	20/11/2028	Close
-Hôtel Edelweiss	20/12/2026	Close
 Hôtel Edelweiss	20/12/2027	Close
 Hôtel Edelweiss	21/01/2027	Close
 Hôtel Edelweiss	21/01/2028	Close
@@ -18262,7 +18237,6 @@ Hôtel Funivia	21/10/2027	Fully booked
 Hôtel Funivia	21/10/2028	Close
 Hôtel Funivia	21/11/2027	Close
 Hôtel Funivia	21/11/2028	Close
-Hôtel Funivia	21/12/2026	Fully booked
 Hôtel Funivia	21/12/2027	Close
 Hôtel Funivia	22/01/2027	Close
 Hôtel Funivia	22/01/2028	Close
@@ -18973,7 +18947,6 @@ Hôtel Lavachey	21/10/2027	Close
 Hôtel Lavachey	21/10/2028	Close
 Hôtel Lavachey	21/11/2027	Close
 Hôtel Lavachey	21/11/2028	Close
-Hôtel Lavachey	21/12/2026	Close
 Hôtel Lavachey	21/12/2027	Close
 Hôtel Lavachey	22/01/2027	Close
 Hôtel Lavachey	22/01/2028	Close
@@ -19684,7 +19657,6 @@ Hôtel du Col de la Forclaz	21/10/2027	Fully booked
 Hôtel du Col de la Forclaz	21/10/2028	Close
 Hôtel du Col de la Forclaz	21/11/2027	Fully booked
 Hôtel du Col de la Forclaz	21/11/2028	Close
-Hôtel du Col de la Forclaz	21/12/2026	Fully booked
 Hôtel du Col de la Forclaz	21/12/2027	Fully booked
 Hôtel du Col de la Forclaz	22/01/2027	Fully booked
 Hôtel du Col de la Forclaz	22/01/2028	Close
@@ -20113,7 +20085,7 @@ La Ferme à Piron	09/07/2027	Fully booked
 La Ferme à Piron	09/07/2028	Close
 La Ferme à Piron	09/08/2027	Fully booked
 La Ferme à Piron	09/08/2028	Close
-La Ferme à Piron	09/09/2027	2 available
+La Ferme à Piron	09/09/2027	3 available
 La Ferme à Piron	09/09/2028	Close
 La Ferme à Piron	09/10/2027	Close
 La Ferme à Piron	09/10/2028	Close
@@ -20245,7 +20217,7 @@ La Ferme à Piron	15/04/2027	Close
 La Ferme à Piron	15/04/2028	Close
 La Ferme à Piron	15/05/2027	Close
 La Ferme à Piron	15/05/2028	Close
-La Ferme à Piron	15/06/2027	2 available
+La Ferme à Piron	15/06/2027	Fully booked
 La Ferme à Piron	15/06/2028	Close
 La Ferme à Piron	15/07/2027	6 available
 La Ferme à Piron	15/07/2028	Close
@@ -20510,7 +20482,6 @@ La Ferme à Piron	26/10/2027	Close
 La Ferme à Piron	26/10/2028	Close
 La Ferme à Piron	26/11/2027	Close
 La Ferme à Piron	26/11/2028	Close
-La Ferme à Piron	26/12/2026	Close
 La Ferme à Piron	26/12/2027	Close
 La Ferme à Piron	27/01/2027	Close
 La Ferme à Piron	27/01/2028	Close
@@ -21078,7 +21049,6 @@ La Fouly Lodge	20/10/2027	Close
 La Fouly Lodge	20/10/2028	Close
 La Fouly Lodge	20/11/2027	Close
 La Fouly Lodge	20/11/2028	Close
-La Fouly Lodge	20/12/2026	Close
 La Fouly Lodge	20/12/2027	Close
 La Fouly Lodge	21/01/2027	Close
 La Fouly Lodge	21/01/2028	Close
@@ -21790,7 +21760,6 @@ Les Chambres du Soleil	20/10/2027	Fully booked
 Les Chambres du Soleil	20/10/2028	Close
 Les Chambres du Soleil	20/11/2027	Fully booked
 Les Chambres du Soleil	20/11/2028	Close
-Les Chambres du Soleil	20/12/2026	Fully booked
 Les Chambres du Soleil	20/12/2027	Close
 Les Chambres du Soleil	21/01/2027	Fully booked
 Les Chambres du Soleil	21/01/2028	Close
@@ -21924,7 +21893,7 @@ Les Chambres du Soleil	26/05/2027	Fully booked
 Les Chambres du Soleil	26/05/2028	Close
 Les Chambres du Soleil	26/06/2027	Fully booked
 Les Chambres du Soleil	26/06/2028	Close
-Les Chambres du Soleil	26/07/2027	1 available
+Les Chambres du Soleil	26/07/2027	Fully booked
 Les Chambres du Soleil	26/07/2028	Close
 Les Chambres du Soleil	26/08/2027	Fully booked
 Les Chambres du Soleil	26/08/2028	Close
@@ -21974,7 +21943,7 @@ Les Chambres du Soleil	28/06/2027	Fully booked
 Les Chambres du Soleil	28/06/2028	Close
 Les Chambres du Soleil	28/07/2027	Fully booked
 Les Chambres du Soleil	28/07/2028	Close
-Les Chambres du Soleil	28/08/2027	3 available
+Les Chambres du Soleil	28/08/2027	Fully booked
 Les Chambres du Soleil	28/08/2028	Close
 Les Chambres du Soleil	28/09/2027	28 available
 Les Chambres du Soleil	28/09/2028	Close
@@ -22193,7 +22162,7 @@ Pension en Plein Air	07/05/2027	Fully booked
 Pension en Plein Air	07/05/2028	Close
 Pension en Plein Air	07/06/2027	63 available
 Pension en Plein Air	07/06/2028	Close
-Pension en Plein Air	07/07/2027	9 available
+Pension en Plein Air	07/07/2027	7 available
 Pension en Plein Air	07/07/2028	Close
 Pension en Plein Air	07/08/2027	37 available
 Pension en Plein Air	07/08/2028	Close
@@ -22502,7 +22471,6 @@ Pension en Plein Air	20/10/2027	Close
 Pension en Plein Air	20/10/2028	Close
 Pension en Plein Air	20/11/2027	Close
 Pension en Plein Air	20/11/2028	Close
-Pension en Plein Air	20/12/2026	Fully booked
 Pension en Plein Air	20/12/2027	Fully booked
 Pension en Plein Air	21/01/2027	Close
 Pension en Plein Air	21/01/2028	Close
@@ -23237,7 +23205,6 @@ Refuge Le Peuty	21/10/2027	Close
 Refuge Le Peuty	21/10/2028	Close
 Refuge Le Peuty	21/11/2027	Close
 Refuge Le Peuty	21/11/2028	Close
-Refuge Le Peuty	21/12/2026	Close
 Refuge Le Peuty	21/12/2027	Close
 Refuge Le Peuty	22/01/2027	Close
 Refuge Le Peuty	22/01/2028	Close
@@ -23373,7 +23340,7 @@ Refuge Le Peuty	27/06/2027	Fully booked
 Refuge Le Peuty	27/06/2028	Close
 Refuge Le Peuty	27/07/2027	Fully booked
 Refuge Le Peuty	27/07/2028	Close
-Refuge Le Peuty	27/08/2027	3 available
+Refuge Le Peuty	27/08/2027	5 available
 Refuge Le Peuty	27/08/2028	Close
 Refuge Le Peuty	27/09/2027	23 available
 Refuge Le Peuty	27/09/2028	Close
@@ -23528,7 +23495,7 @@ Refuge Les Ecuries de Charamillon	03/07/2027	16 available
 Refuge Les Ecuries de Charamillon	03/07/2028	Close
 Refuge Les Ecuries de Charamillon	03/08/2027	18 available
 Refuge Les Ecuries de Charamillon	03/08/2028	Close
-Refuge Les Ecuries de Charamillon	03/09/2027	25 available
+Refuge Les Ecuries de Charamillon	03/09/2027	23 available
 Refuge Les Ecuries de Charamillon	03/09/2028	Close
 Refuge Les Ecuries de Charamillon	03/10/2027	Fully booked
 Refuge Les Ecuries de Charamillon	03/10/2028	Close
@@ -23871,7 +23838,7 @@ Refuge Les Ecuries de Charamillon	18/06/2027	32 available
 Refuge Les Ecuries de Charamillon	18/06/2028	Close
 Refuge Les Ecuries de Charamillon	18/07/2027	19 available
 Refuge Les Ecuries de Charamillon	18/07/2028	Close
-Refuge Les Ecuries de Charamillon	18/08/2027	18 available
+Refuge Les Ecuries de Charamillon	18/08/2027	22 available
 Refuge Les Ecuries de Charamillon	18/08/2028	Close
 Refuge Les Ecuries de Charamillon	18/09/2027	35 available
 Refuge Les Ecuries de Charamillon	18/09/2028	Close
@@ -23925,7 +23892,6 @@ Refuge Les Ecuries de Charamillon	20/10/2027	Close
 Refuge Les Ecuries de Charamillon	20/10/2028	Close
 Refuge Les Ecuries de Charamillon	20/11/2027	Close
 Refuge Les Ecuries de Charamillon	20/11/2028	Close
-Refuge Les Ecuries de Charamillon	20/12/2026	Fully booked
 Refuge Les Ecuries de Charamillon	20/12/2027	Close
 Refuge Les Ecuries de Charamillon	21/01/2027	Close
 Refuge Les Ecuries de Charamillon	21/01/2028	Close
@@ -24637,7 +24603,6 @@ Refuge de Nant Borrant	20/10/2027	Fully booked
 Refuge de Nant Borrant	20/10/2028	Close
 Refuge de Nant Borrant	20/11/2027	Fully booked
 Refuge de Nant Borrant	20/11/2028	Close
-Refuge de Nant Borrant	20/12/2026	Close
 Refuge de Nant Borrant	20/12/2027	Close
 Refuge de Nant Borrant	21/01/2027	Close
 Refuge de Nant Borrant	21/01/2028	Close
@@ -25372,7 +25337,6 @@ Refuge de la Balme	21/10/2027	Close
 Refuge de la Balme	21/10/2028	Close
 Refuge de la Balme	21/11/2027	Close
 Refuge de la Balme	21/11/2028	Close
-Refuge de la Balme	21/12/2026	Close
 Refuge de la Balme	21/12/2027	Close
 Refuge de la Balme	22/01/2027	Close
 Refuge de la Balme	22/01/2028	Close
@@ -26060,7 +26024,6 @@ Refuge des Mottets	20/10/2027	Close
 Refuge des Mottets	20/10/2028	Close
 Refuge des Mottets	20/11/2027	Close
 Refuge des Mottets	20/11/2028	Close
-Refuge des Mottets	20/12/2026	Close
 Refuge des Mottets	20/12/2027	Close
 Refuge des Mottets	21/01/2027	Close
 Refuge des Mottets	21/01/2028	Close
@@ -26536,7 +26499,7 @@ Refuge des Prés	10/07/2027	Fully booked
 Refuge des Prés	10/07/2028	Close
 Refuge des Prés	10/08/2027	1 available
 Refuge des Prés	10/08/2028	Close
-Refuge des Prés	10/09/2027	11 available
+Refuge des Prés	10/09/2027	12 available
 Refuge des Prés	10/09/2028	Close
 Refuge des Prés	10/10/2027	Fully booked
 Refuge des Prés	10/10/2028	Close
@@ -26795,7 +26758,6 @@ Refuge des Prés	21/10/2027	30 available
 Refuge des Prés	21/10/2028	Close
 Refuge des Prés	21/11/2027	Fully booked
 Refuge des Prés	21/11/2028	Close
-Refuge des Prés	21/12/2026	25 available
 Refuge des Prés	21/12/2027	Close
 Refuge des Prés	22/01/2027	Fully booked
 Refuge des Prés	22/01/2028	Close
@@ -26963,7 +26925,7 @@ Refuge des Prés	28/10/2027	30 available
 Refuge des Prés	28/10/2028	Close
 Refuge des Prés	28/11/2027	Fully booked
 Refuge des Prés	28/11/2028	Close
-Refuge des Prés	28/12/2026	Fully booked
+Refuge des Prés	28/12/2026	1 available
 Refuge des Prés	28/12/2027	Close
 Refuge des Prés	29/01/2027	Fully booked
 Refuge des Prés	29/01/2028	Close
@@ -27483,7 +27445,6 @@ Refuge du Fioux	20/10/2027	Fully booked
 Refuge du Fioux	20/10/2028	Close
 Refuge du Fioux	20/11/2027	Close
 Refuge du Fioux	20/11/2028	Close
-Refuge du Fioux	20/12/2026	Close
 Refuge du Fioux	20/12/2027	Close
 Refuge du Fioux	21/01/2027	Close
 Refuge du Fioux	21/01/2028	Close
@@ -27752,7 +27713,7 @@ Relais d'Arpette	01/07/2027	61 available
 Relais d'Arpette	01/07/2028	Close
 Relais d'Arpette	01/08/2027	61 available
 Relais d'Arpette	01/08/2028	Close
-Relais d'Arpette	01/09/2027	78 available
+Relais d'Arpette	01/09/2027	76 available
 Relais d'Arpette	01/09/2028	Close
 Relais d'Arpette	01/10/2027	Close
 Relais d'Arpette	01/10/2028	Close
@@ -28218,7 +28179,6 @@ Relais d'Arpette	21/10/2027	Close
 Relais d'Arpette	21/10/2028	Close
 Relais d'Arpette	21/11/2027	Close
 Relais d'Arpette	21/11/2028	Close
-Relais d'Arpette	21/12/2026	Close
 Relais d'Arpette	21/12/2027	Close
 Relais d'Arpette	22/01/2027	Close
 Relais d'Arpette	22/01/2028	Close
@@ -28330,7 +28290,7 @@ Relais d'Arpette	26/06/2027	89 available
 Relais d'Arpette	26/06/2028	Close
 Relais d'Arpette	26/07/2027	62 available
 Relais d'Arpette	26/07/2028	Close
-Relais d'Arpette	26/08/2027	40 available
+Relais d'Arpette	26/08/2027	42 available
 Relais d'Arpette	26/08/2028	Close
 Relais d'Arpette	26/09/2027	162 available
 Relais d'Arpette	26/09/2028	Close
@@ -28929,7 +28889,6 @@ Rifugio Chapy Mont Blanc	21/10/2027	Close
 Rifugio Chapy Mont Blanc	21/10/2028	Close
 Rifugio Chapy Mont Blanc	21/11/2027	Close
 Rifugio Chapy Mont Blanc	21/11/2028	Close
-Rifugio Chapy Mont Blanc	21/12/2026	Close
 Rifugio Chapy Mont Blanc	21/12/2027	Close
 Rifugio Chapy Mont Blanc	22/01/2027	Close
 Rifugio Chapy Mont Blanc	22/01/2028	Close
@@ -29640,7 +29599,6 @@ Rifugio G. Bertone	21/10/2027	Close
 Rifugio G. Bertone	21/10/2028	Close
 Rifugio G. Bertone	21/11/2027	Close
 Rifugio G. Bertone	21/11/2028	Close
-Rifugio G. Bertone	21/12/2026	Close
 Rifugio G. Bertone	21/12/2027	Close
 Rifugio G. Bertone	22/01/2027	Close
 Rifugio G. Bertone	22/01/2028	Close
@@ -29654,7 +29612,7 @@ Rifugio G. Bertone	22/05/2027	Close
 Rifugio G. Bertone	22/05/2028	Close
 Rifugio G. Bertone	22/06/2027	Fully booked
 Rifugio G. Bertone	22/06/2028	Close
-Rifugio G. Bertone	22/07/2027	1 available
+Rifugio G. Bertone	22/07/2027	2 available
 Rifugio G. Bertone	22/07/2028	Close
 Rifugio G. Bertone	22/08/2027	Fully booked
 Rifugio G. Bertone	22/08/2028	Close
@@ -30351,7 +30309,6 @@ Rifugio Maison Vieille	21/10/2027	Fully booked
 Rifugio Maison Vieille	21/10/2028	Close
 Rifugio Maison Vieille	21/11/2027	Fully booked
 Rifugio Maison Vieille	21/11/2028	Close
-Rifugio Maison Vieille	21/12/2026	Fully booked
 Rifugio Maison Vieille	21/12/2027	Fully booked
 Rifugio Maison Vieille	22/01/2027	Fully booked
 Rifugio Maison Vieille	22/01/2028	Close
@@ -30534,7 +30491,7 @@ Rifugio Maison Vieille	29/06/2027	3 available
 Rifugio Maison Vieille	29/06/2028	Close
 Rifugio Maison Vieille	29/07/2027	1 available
 Rifugio Maison Vieille	29/07/2028	Close
-Rifugio Maison Vieille	29/08/2027	25 available
+Rifugio Maison Vieille	29/08/2027	23 available
 Rifugio Maison Vieille	29/08/2028	Close
 Rifugio Maison Vieille	29/09/2027	Fully booked
 Rifugio Maison Vieille	29/09/2028	Close
@@ -31039,7 +30996,6 @@ Rifugio Monte Bianco - Cai Uget	20/10/2027	Fully booked
 Rifugio Monte Bianco - Cai Uget	20/10/2028	Close
 Rifugio Monte Bianco - Cai Uget	20/11/2027	Close
 Rifugio Monte Bianco - Cai Uget	20/11/2028	Close
-Rifugio Monte Bianco - Cai Uget	20/12/2026	Fully booked
 Rifugio Monte Bianco - Cai Uget	20/12/2027	Close
 Rifugio Monte Bianco - Cai Uget	21/01/2027	Close
 Rifugio Monte Bianco - Cai Uget	21/01/2028	Close
