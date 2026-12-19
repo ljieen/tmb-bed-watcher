@@ -30316,7 +30316,7 @@ Rifugio Maison Vieille	20/04/2027	Fully booked
 Rifugio Maison Vieille	20/04/2028	Close
 Rifugio Maison Vieille	20/05/2027	Fully booked
 Rifugio Maison Vieille	20/05/2028	Close
-Rifugio Maison Vieille	20/06/2027	14 available
+Rifugio Maison Vieille	20/06/2027	12 available
 Rifugio Maison Vieille	20/06/2028	Close
 Rifugio Maison Vieille	20/07/2027	Fully booked
 Rifugio Maison Vieille	20/07/2028	Close
