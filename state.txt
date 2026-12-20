@@ -2305,7 +2305,7 @@ Auberge des Glaciers	08/07/2027	Fully booked
 Auberge des Glaciers	08/07/2028	Close
 Auberge des Glaciers	08/08/2027	1 available
 Auberge des Glaciers	08/08/2028	Close
-Auberge des Glaciers	08/09/2027	4 available
+Auberge des Glaciers	08/09/2027	3 available
 Auberge des Glaciers	08/09/2028	Close
 Auberge des Glaciers	08/10/2027	51 available
 Auberge des Glaciers	08/10/2028	Close
@@ -4898,7 +4898,7 @@ Auberge la Grande Ourse	28/05/2027	Fully booked
 Auberge la Grande Ourse	28/05/2028	Close
 Auberge la Grande Ourse	28/06/2027	Fully booked
 Auberge la Grande Ourse	28/06/2028	Close
-Auberge la Grande Ourse	28/07/2027	2 available
+Auberge la Grande Ourse	28/07/2027	Fully booked
 Auberge la Grande Ourse	28/07/2028	Close
 Auberge la Grande Ourse	28/08/2027	Fully booked
 Auberge la Grande Ourse	28/08/2028	Close
