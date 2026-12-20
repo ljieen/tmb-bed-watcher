@@ -2167,7 +2167,7 @@ Auberge des Glaciers	02/07/2027	1 available
 Auberge des Glaciers	02/07/2028	Close
 Auberge des Glaciers	02/08/2027	Fully booked
 Auberge des Glaciers	02/08/2028	Close
-Auberge des Glaciers	02/09/2027	10 available
+Auberge des Glaciers	02/09/2027	8 available
 Auberge des Glaciers	02/09/2028	Close
 Auberge des Glaciers	02/10/2027	51 available
 Auberge des Glaciers	02/10/2028	Close
@@ -2645,7 +2645,7 @@ Auberge des Glaciers	23/04/2027	Fully booked
 Auberge des Glaciers	23/04/2028	Close
 Auberge des Glaciers	23/05/2027	Fully booked
 Auberge des Glaciers	23/05/2028	Close
-Auberge des Glaciers	23/06/2027	11 available
+Auberge des Glaciers	23/06/2027	7 available
 Auberge des Glaciers	23/06/2028	Close
 Auberge des Glaciers	23/07/2027	22 available
 Auberge des Glaciers	23/07/2028	Close
@@ -17771,7 +17771,7 @@ Hôtel Funivia	01/07/2027	2 available
 Hôtel Funivia	01/07/2028	Close
 Hôtel Funivia	01/08/2027	Fully booked
 Hôtel Funivia	01/08/2028	Close
-Hôtel Funivia	01/09/2027	4 available
+Hôtel Funivia	01/09/2027	2 available
 Hôtel Funivia	01/09/2028	Close
 Hôtel Funivia	01/10/2027	Fully booked
 Hôtel Funivia	01/10/2028	Close
@@ -19645,7 +19645,7 @@ Hôtel du Col de la Forclaz	21/04/2027	Fully booked
 Hôtel du Col de la Forclaz	21/04/2028	Close
 Hôtel du Col de la Forclaz	21/05/2027	Fully booked
 Hôtel du Col de la Forclaz	21/05/2028	Close
-Hôtel du Col de la Forclaz	21/06/2027	11 available
+Hôtel du Col de la Forclaz	21/06/2027	9 available
 Hôtel du Col de la Forclaz	21/06/2028	Close
 Hôtel du Col de la Forclaz	21/07/2027	Fully booked
 Hôtel du Col de la Forclaz	21/07/2028	Close
@@ -22074,7 +22074,7 @@ Pension en Plein Air	03/07/2027	Fully booked
 Pension en Plein Air	03/07/2028	Close
 Pension en Plein Air	03/08/2027	6 available
 Pension en Plein Air	03/08/2028	Close
-Pension en Plein Air	03/09/2027	28 available
+Pension en Plein Air	03/09/2027	26 available
 Pension en Plein Air	03/09/2028	Close
 Pension en Plein Air	03/10/2027	Fully booked
 Pension en Plein Air	03/10/2028	Close
@@ -24809,7 +24809,7 @@ Refuge de Nant Borrant	29/06/2027	Fully booked
 Refuge de Nant Borrant	29/06/2028	Close
 Refuge de Nant Borrant	29/07/2027	Fully booked
 Refuge de Nant Borrant	29/07/2028	Close
-Refuge de Nant Borrant	29/08/2027	14 available
+Refuge de Nant Borrant	29/08/2027	12 available
 Refuge de Nant Borrant	29/08/2028	Close
 Refuge de Nant Borrant	29/09/2027	Fully booked
 Refuge de Nant Borrant	29/09/2028	Close
@@ -25472,7 +25472,7 @@ Refuge de la Balme	27/06/2027	Fully booked
 Refuge de la Balme	27/06/2028	Close
 Refuge de la Balme	27/07/2027	Fully booked
 Refuge de la Balme	27/07/2028	Close
-Refuge de la Balme	27/08/2027	25 available
+Refuge de la Balme	27/08/2027	26 available
 Refuge de la Balme	27/08/2028	Close
 Refuge de la Balme	27/09/2027	Fully booked
 Refuge de la Balme	27/09/2028	Close
