@@ -7125,7 +7125,7 @@ Chalet Alpin du Tour (FFCAM)	02/05/2027	20 available
 Chalet Alpin du Tour (FFCAM)	02/05/2028	Close
 Chalet Alpin du Tour (FFCAM)	02/06/2027	20 available
 Chalet Alpin du Tour (FFCAM)	02/06/2028	Close
-Chalet Alpin du Tour (FFCAM)	02/07/2027	14 available
+Chalet Alpin du Tour (FFCAM)	02/07/2027	12 available
 Chalet Alpin du Tour (FFCAM)	02/07/2028	Close
 Chalet Alpin du Tour (FFCAM)	02/08/2027	28 available
 Chalet Alpin du Tour (FFCAM)	02/08/2028	Close
@@ -9148,7 +9148,7 @@ Chalet Les Méandres (ex Tupilak)	28/06/2027	28 available
 Chalet Les Méandres (ex Tupilak)	28/06/2028	Close
 Chalet Les Méandres (ex Tupilak)	28/07/2027	35 available
 Chalet Les Méandres (ex Tupilak)	28/07/2028	Close
-Chalet Les Méandres (ex Tupilak)	28/08/2027	19 available
+Chalet Les Méandres (ex Tupilak)	28/08/2027	15 available
 Chalet Les Méandres (ex Tupilak)	28/08/2028	Close
 Chalet Les Méandres (ex Tupilak)	28/09/2027	40 available
 Chalet Les Méandres (ex Tupilak)	28/09/2028	Close
@@ -10607,7 +10607,7 @@ Gîte Alpage de La Peule	30/04/2027	Fully booked
 Gîte Alpage de La Peule	30/04/2028	Close
 Gîte Alpage de La Peule	30/05/2027	Fully booked
 Gîte Alpage de La Peule	30/05/2028	Close
-Gîte Alpage de La Peule	30/06/2027	3 available
+Gîte Alpage de La Peule	30/06/2027	1 available
 Gîte Alpage de La Peule	30/06/2028	Close
 Gîte Alpage de La Peule	30/07/2027	Fully booked
 Gîte Alpage de La Peule	30/07/2028	Close
@@ -11384,7 +11384,7 @@ Gîte Le Moulin	02/07/2027	Fully booked
 Gîte Le Moulin	02/07/2028	Close
 Gîte Le Moulin	02/08/2027	1 available
 Gîte Le Moulin	02/08/2028	Close
-Gîte Le Moulin	02/09/2027	4 available
+Gîte Le Moulin	02/09/2027	3 available
 Gîte Le Moulin	02/09/2028	Close
 Gîte Le Moulin	02/10/2027	Fully booked
 Gîte Le Moulin	02/10/2028	Close
@@ -11497,7 +11497,7 @@ Gîte Le Moulin	07/06/2027	26 available
 Gîte Le Moulin	07/06/2028	Close
 Gîte Le Moulin	07/07/2027	Fully booked
 Gîte Le Moulin	07/07/2028	Close
-Gîte Le Moulin	07/08/2027	2 available
+Gîte Le Moulin	07/08/2027	Fully booked
 Gîte Le Moulin	07/08/2028	Close
 Gîte Le Moulin	07/09/2027	5 available
 Gîte Le Moulin	07/09/2028	Close
@@ -11890,7 +11890,7 @@ Gîte Le Moulin	24/06/2027	Fully booked
 Gîte Le Moulin	24/06/2028	Close
 Gîte Le Moulin	24/07/2027	2 available
 Gîte Le Moulin	24/07/2028	Close
-Gîte Le Moulin	24/08/2027	2 available
+Gîte Le Moulin	24/08/2027	1 available
 Gîte Le Moulin	24/08/2028	Close
 Gîte Le Moulin	24/09/2027	28 available
 Gîte Le Moulin	24/09/2028	Close
@@ -15530,7 +15530,7 @@ Gîte le Pontet	28/05/2027	Fully booked
 Gîte le Pontet	28/05/2028	Close
 Gîte le Pontet	28/06/2027	Fully booked
 Gîte le Pontet	28/06/2028	Close
-Gîte le Pontet	28/07/2027	39 available
+Gîte le Pontet	28/07/2027	37 available
 Gîte le Pontet	28/07/2028	Close
 Gîte le Pontet	28/08/2027	34 available
 Gîte le Pontet	28/08/2028	Close
@@ -18064,7 +18064,7 @@ Hôtel Funivia	15/05/2027	Close
 Hôtel Funivia	15/05/2028	Close
 Hôtel Funivia	15/06/2027	12 available
 Hôtel Funivia	15/06/2028	Close
-Hôtel Funivia	15/07/2027	4 available
+Hôtel Funivia	15/07/2027	Fully booked
 Hôtel Funivia	15/07/2028	Close
 Hôtel Funivia	15/08/2027	Fully booked
 Hôtel Funivia	15/08/2028	Close
@@ -23736,7 +23736,7 @@ Refuge Les Ecuries de Charamillon	15/06/2027	31 available
 Refuge Les Ecuries de Charamillon	15/06/2028	Close
 Refuge Les Ecuries de Charamillon	15/07/2027	20 available
 Refuge Les Ecuries de Charamillon	15/07/2028	Close
-Refuge Les Ecuries de Charamillon	15/08/2027	35 available
+Refuge Les Ecuries de Charamillon	15/08/2027	32 available
 Refuge Les Ecuries de Charamillon	15/08/2028	Close
 Refuge Les Ecuries de Charamillon	15/09/2027	27 available
 Refuge Les Ecuries de Charamillon	15/09/2028	Close
@@ -24774,7 +24774,7 @@ Refuge de Nant Borrant	29/06/2027	Fully booked
 Refuge de Nant Borrant	29/06/2028	Close
 Refuge de Nant Borrant	29/07/2027	Fully booked
 Refuge de Nant Borrant	29/07/2028	Close
-Refuge de Nant Borrant	29/08/2027	12 available
+Refuge de Nant Borrant	29/08/2027	8 available
 Refuge de Nant Borrant	29/08/2028	Close
 Refuge de Nant Borrant	29/09/2027	Fully booked
 Refuge de Nant Borrant	29/09/2028	Close
@@ -24857,7 +24857,7 @@ Refuge de la Balme	02/06/2027	Close
 Refuge de la Balme	02/06/2028	Close
 Refuge de la Balme	02/07/2027	Fully booked
 Refuge de la Balme	02/07/2028	Close
-Refuge de la Balme	02/08/2027	1 available
+Refuge de la Balme	02/08/2027	Fully booked
 Refuge de la Balme	02/08/2028	Close
 Refuge de la Balme	02/09/2027	Fully booked
 Refuge de la Balme	02/09/2028	Close
@@ -26320,7 +26320,7 @@ Refuge des Prés	04/05/2027	Fully booked
 Refuge des Prés	04/05/2028	Close
 Refuge des Prés	04/06/2027	Fully booked
 Refuge des Prés	04/06/2028	Close
-Refuge des Prés	04/07/2027	2 available
+Refuge des Prés	04/07/2027	Fully booked
 Refuge des Prés	04/07/2028	Close
 Refuge des Prés	04/08/2027	Fully booked
 Refuge des Prés	04/08/2028	Close
@@ -28017,7 +28017,7 @@ Relais d'Arpette	16/06/2027	41 available
 Relais d'Arpette	16/06/2028	Close
 Relais d'Arpette	16/07/2027	49 available
 Relais d'Arpette	16/07/2028	Close
-Relais d'Arpette	16/08/2027	72 available
+Relais d'Arpette	16/08/2027	69 available
 Relais d'Arpette	16/08/2028	Close
 Relais d'Arpette	16/09/2027	86 available
 Relais d'Arpette	16/09/2028	Close
