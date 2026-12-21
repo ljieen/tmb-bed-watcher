@@ -10145,7 +10145,7 @@ Gîte Alpage de La Peule	10/05/2027	Fully booked
 Gîte Alpage de La Peule	10/05/2028	Close
 Gîte Alpage de La Peule	10/06/2027	42 available
 Gîte Alpage de La Peule	10/06/2028	Close
-Gîte Alpage de La Peule	10/07/2027	13 available
+Gîte Alpage de La Peule	10/07/2027	11 available
 Gîte Alpage de La Peule	10/07/2028	Close
 Gîte Alpage de La Peule	10/08/2027	25 available
 Gîte Alpage de La Peule	10/08/2028	Close
@@ -19321,7 +19321,7 @@ Hôtel du Col de la Forclaz	08/05/2027	Fully booked
 Hôtel du Col de la Forclaz	08/05/2028	Close
 Hôtel du Col de la Forclaz	08/06/2027	20 available
 Hôtel du Col de la Forclaz	08/06/2028	Close
-Hôtel du Col de la Forclaz	08/07/2027	2 available
+Hôtel du Col de la Forclaz	08/07/2027	Fully booked
 Hôtel du Col de la Forclaz	08/07/2028	Close
 Hôtel du Col de la Forclaz	08/08/2027	Fully booked
 Hôtel du Col de la Forclaz	08/08/2028	Close
@@ -22177,7 +22177,7 @@ Pension en Plein Air	09/05/2027	Fully booked
 Pension en Plein Air	09/05/2028	Close
 Pension en Plein Air	09/06/2027	64 available
 Pension en Plein Air	09/06/2028	Close
-Pension en Plein Air	09/07/2027	2 available
+Pension en Plein Air	09/07/2027	Fully booked
 Pension en Plein Air	09/07/2028	Close
 Pension en Plein Air	09/08/2027	Fully booked
 Pension en Plein Air	09/08/2028	Close
