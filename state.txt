@@ -12914,7 +12914,7 @@ Gîte Mermoud	07/05/2027	Fully booked
 Gîte Mermoud	07/05/2028	Close
 Gîte Mermoud	07/06/2027	Fully booked
 Gîte Mermoud	07/06/2028	Close
-Gîte Mermoud	07/07/2027	3 available
+Gîte Mermoud	07/07/2027	1 available
 Gîte Mermoud	07/07/2028	Close
 Gîte Mermoud	07/08/2027	7 available
 Gîte Mermoud	07/08/2028	Close
