@@ -9135,7 +9135,7 @@ Chalet Les Méandres (ex Tupilak)	28/06/2027	28 available
 Chalet Les Méandres (ex Tupilak)	28/06/2028	Close
 Chalet Les Méandres (ex Tupilak)	28/07/2027	35 available
 Chalet Les Méandres (ex Tupilak)	28/07/2028	Close
-Chalet Les Méandres (ex Tupilak)	28/08/2027	17 available
+Chalet Les Méandres (ex Tupilak)	28/08/2027	19 available
 Chalet Les Méandres (ex Tupilak)	28/08/2028	Close
 Chalet Les Méandres (ex Tupilak)	28/09/2027	40 available
 Chalet Les Méandres (ex Tupilak)	28/09/2028	Close
@@ -9158,7 +9158,7 @@ Chalet Les Méandres (ex Tupilak)	29/06/2027	28 available
 Chalet Les Méandres (ex Tupilak)	29/06/2028	Close
 Chalet Les Méandres (ex Tupilak)	29/07/2027	37 available
 Chalet Les Méandres (ex Tupilak)	29/07/2028	Close
-Chalet Les Méandres (ex Tupilak)	29/08/2027	39 available
+Chalet Les Méandres (ex Tupilak)	29/08/2027	38 available
 Chalet Les Méandres (ex Tupilak)	29/08/2028	Close
 Chalet Les Méandres (ex Tupilak)	29/09/2027	40 available
 Chalet Les Méandres (ex Tupilak)	29/09/2028	Close
@@ -9559,7 +9559,7 @@ Gite le Randonneur du Mont Blanc	16/04/2027	Fully booked
 Gite le Randonneur du Mont Blanc	16/04/2028	Close
 Gite le Randonneur du Mont Blanc	16/05/2027	Fully booked
 Gite le Randonneur du Mont Blanc	16/05/2028	Close
-Gite le Randonneur du Mont Blanc	16/06/2027	27 available
+Gite le Randonneur du Mont Blanc	16/06/2027	25 available
 Gite le Randonneur du Mont Blanc	16/06/2028	Close
 Gite le Randonneur du Mont Blanc	16/07/2027	27 available
 Gite le Randonneur du Mont Blanc	16/07/2028	Close
@@ -10131,7 +10131,7 @@ Gîte Alpage de La Peule	10/05/2027	Fully booked
 Gîte Alpage de La Peule	10/05/2028	Close
 Gîte Alpage de La Peule	10/06/2027	42 available
 Gîte Alpage de La Peule	10/06/2028	Close
-Gîte Alpage de La Peule	10/07/2027	9 available
+Gîte Alpage de La Peule	10/07/2027	11 available
 Gîte Alpage de La Peule	10/07/2028	Close
 Gîte Alpage de La Peule	10/08/2027	25 available
 Gîte Alpage de La Peule	10/08/2028	Close
@@ -10912,7 +10912,7 @@ Gîte La Léchère	13/07/2027	1 available
 Gîte La Léchère	13/07/2028	Close
 Gîte La Léchère	13/08/2027	12 available
 Gîte La Léchère	13/08/2028	Close
-Gîte La Léchère	13/09/2027	1 available
+Gîte La Léchère	13/09/2027	Fully booked
 Gîte La Léchère	13/09/2028	Close
 Gîte La Léchère	13/10/2027	Fully booked
 Gîte La Léchère	13/10/2028	Close
@@ -11992,7 +11992,7 @@ Gîte Le Moulin	29/06/2027	1 available
 Gîte Le Moulin	29/06/2028	Close
 Gîte Le Moulin	29/07/2027	3 available
 Gîte Le Moulin	29/07/2028	Close
-Gîte Le Moulin	29/08/2027	2 available
+Gîte Le Moulin	29/08/2027	4 available
 Gîte Le Moulin	29/08/2028	Close
 Gîte Le Moulin	29/09/2027	30 available
 Gîte Le Moulin	29/09/2028	Close
@@ -14883,7 +14883,7 @@ Gîte le Pontet	01/05/2027	Fully booked
 Gîte le Pontet	01/05/2028	Close
 Gîte le Pontet	01/06/2027	75 available
 Gîte le Pontet	01/06/2028	Close
-Gîte le Pontet	01/07/2027	2 available
+Gîte le Pontet	01/07/2027	Fully booked
 Gîte le Pontet	01/07/2028	Close
 Gîte le Pontet	01/08/2027	7 available
 Gîte le Pontet	01/08/2028	Close
