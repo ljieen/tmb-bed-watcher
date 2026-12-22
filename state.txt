@@ -637,7 +637,7 @@ Auberge Gîte Bon Abri	28/06/2027	3 available
 Auberge Gîte Bon Abri	28/06/2028	Close
 Auberge Gîte Bon Abri	28/07/2027	16 available
 Auberge Gîte Bon Abri	28/07/2028	Close
-Auberge Gîte Bon Abri	28/08/2027	38 available
+Auberge Gîte Bon Abri	28/08/2027	40 available
 Auberge Gîte Bon Abri	28/08/2028	Close
 Auberge Gîte Bon Abri	28/09/2027	Fully booked
 Auberge Gîte Bon Abri	28/09/2028	Close
@@ -2661,7 +2661,7 @@ Auberge des Glaciers	24/04/2027	Fully booked
 Auberge des Glaciers	24/04/2028	Close
 Auberge des Glaciers	24/05/2027	Fully booked
 Auberge des Glaciers	24/05/2028	Close
-Auberge des Glaciers	24/06/2027	7 available
+Auberge des Glaciers	24/06/2027	6 available
 Auberge des Glaciers	24/06/2028	Close
 Auberge des Glaciers	24/07/2027	2 available
 Auberge des Glaciers	24/07/2028	Close
@@ -10131,7 +10131,7 @@ Gîte Alpage de La Peule	10/05/2027	Fully booked
 Gîte Alpage de La Peule	10/05/2028	Close
 Gîte Alpage de La Peule	10/06/2027	42 available
 Gîte Alpage de La Peule	10/06/2028	Close
-Gîte Alpage de La Peule	10/07/2027	11 available
+Gîte Alpage de La Peule	10/07/2027	9 available
 Gîte Alpage de La Peule	10/07/2028	Close
 Gîte Alpage de La Peule	10/08/2027	25 available
 Gîte Alpage de La Peule	10/08/2028	Close
@@ -10156,7 +10156,7 @@ Gîte Alpage de La Peule	11/06/2027	46 available
 Gîte Alpage de La Peule	11/06/2028	Close
 Gîte Alpage de La Peule	11/07/2027	25 available
 Gîte Alpage de La Peule	11/07/2028	Close
-Gîte Alpage de La Peule	11/08/2027	10 available
+Gîte Alpage de La Peule	11/08/2027	8 available
 Gîte Alpage de La Peule	11/08/2028	Close
 Gîte Alpage de La Peule	11/09/2027	26 available
 Gîte Alpage de La Peule	11/09/2028	Close
@@ -11283,7 +11283,7 @@ Gîte La Léchère	29/06/2027	1 available
 Gîte La Léchère	29/06/2028	Close
 Gîte La Léchère	29/07/2027	10 available
 Gîte La Léchère	29/07/2028	Close
-Gîte La Léchère	29/08/2027	18 available
+Gîte La Léchère	29/08/2027	20 available
 Gîte La Léchère	29/08/2028	Close
 Gîte La Léchère	29/09/2027	Close
 Gîte La Léchère	29/09/2028	Close
@@ -22514,7 +22514,7 @@ Pension en Plein Air	25/04/2027	Fully booked
 Pension en Plein Air	25/04/2028	Close
 Pension en Plein Air	25/05/2027	Fully booked
 Pension en Plein Air	25/05/2028	Close
-Pension en Plein Air	25/06/2027	6 available
+Pension en Plein Air	25/06/2027	5 available
 Pension en Plein Air	25/06/2028	Close
 Pension en Plein Air	25/07/2027	15 available
 Pension en Plein Air	25/07/2028	Close
@@ -22538,7 +22538,7 @@ Pension en Plein Air	26/04/2027	Fully booked
 Pension en Plein Air	26/04/2028	Close
 Pension en Plein Air	26/05/2027	Fully booked
 Pension en Plein Air	26/05/2028	Close
-Pension en Plein Air	26/06/2027	41 available
+Pension en Plein Air	26/06/2027	40 available
 Pension en Plein Air	26/06/2028	Close
 Pension en Plein Air	26/07/2027	7 available
 Pension en Plein Air	26/07/2028	Close
@@ -29941,7 +29941,7 @@ Rifugio Maison Vieille	09/06/2027	34 available
 Rifugio Maison Vieille	09/06/2028	Close
 Rifugio Maison Vieille	09/07/2027	Fully booked
 Rifugio Maison Vieille	09/07/2028	Close
-Rifugio Maison Vieille	09/08/2027	4 available
+Rifugio Maison Vieille	09/08/2027	2 available
 Rifugio Maison Vieille	09/08/2028	Close
 Rifugio Maison Vieille	09/09/2027	11 available
 Rifugio Maison Vieille	09/09/2028	Close
