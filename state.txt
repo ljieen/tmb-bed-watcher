@@ -23982,7 +23982,7 @@ Refuge Les Ecuries de Charamillon	30/05/2027	Close
 Refuge Les Ecuries de Charamillon	30/05/2028	Close
 Refuge Les Ecuries de Charamillon	30/06/2027	31 available
 Refuge Les Ecuries de Charamillon	30/06/2028	Close
-Refuge Les Ecuries de Charamillon	30/07/2027	32 available
+Refuge Les Ecuries de Charamillon	30/07/2027	30 available
 Refuge Les Ecuries de Charamillon	30/07/2028	Close
 Refuge Les Ecuries de Charamillon	30/08/2027	29 available
 Refuge Les Ecuries de Charamillon	30/08/2028	Close
