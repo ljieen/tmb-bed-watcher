@@ -9896,7 +9896,7 @@ Gîte Alpage de La Peule	01/05/2027	Fully booked
 Gîte Alpage de La Peule	01/05/2028	Close
 Gîte Alpage de La Peule	01/06/2027	Fully booked
 Gîte Alpage de La Peule	01/06/2028	Close
-Gîte Alpage de La Peule	01/07/2027	16 available
+Gîte Alpage de La Peule	01/07/2027	18 available
 Gîte Alpage de La Peule	01/07/2028	Close
 Gîte Alpage de La Peule	01/08/2027	22 available
 Gîte Alpage de La Peule	01/08/2028	Close
@@ -12451,7 +12451,7 @@ Gîte Les Mélèzes	20/04/2027	Close
 Gîte Les Mélèzes	20/04/2028	Close
 Gîte Les Mélèzes	20/05/2027	Close
 Gîte Les Mélèzes	20/05/2028	Close
-Gîte Les Mélèzes	20/06/2027	1 available
+Gîte Les Mélèzes	20/06/2027	Fully booked
 Gîte Les Mélèzes	20/06/2028	Close
 Gîte Les Mélèzes	20/07/2027	Close
 Gîte Les Mélèzes	20/07/2028	Close
@@ -20132,7 +20132,7 @@ La Ferme à Piron	16/06/2027	2 available
 La Ferme à Piron	16/06/2028	Close
 La Ferme à Piron	16/07/2027	Fully booked
 La Ferme à Piron	16/07/2028	Close
-La Ferme à Piron	16/08/2027	2 available
+La Ferme à Piron	16/08/2027	Fully booked
 La Ferme à Piron	16/08/2028	Close
 La Ferme à Piron	16/09/2027	7 available
 La Ferme à Piron	16/09/2028	Close
@@ -23359,7 +23359,7 @@ Refuge Les Ecuries de Charamillon	03/05/2027	Close
 Refuge Les Ecuries de Charamillon	03/05/2028	Close
 Refuge Les Ecuries de Charamillon	03/06/2027	Fully booked
 Refuge Les Ecuries de Charamillon	03/06/2028	Close
-Refuge Les Ecuries de Charamillon	03/07/2027	14 available
+Refuge Les Ecuries de Charamillon	03/07/2027	16 available
 Refuge Les Ecuries de Charamillon	03/07/2028	Close
 Refuge Les Ecuries de Charamillon	03/08/2027	18 available
 Refuge Les Ecuries de Charamillon	03/08/2028	Close
@@ -27396,7 +27396,7 @@ Refuge du Fioux	25/04/2027	Close
 Refuge du Fioux	25/04/2028	Close
 Refuge du Fioux	25/05/2027	Close
 Refuge du Fioux	25/05/2028	Close
-Refuge du Fioux	25/06/2027	22 available
+Refuge du Fioux	25/06/2027	24 available
 Refuge du Fioux	25/06/2028	Close
 Refuge du Fioux	25/07/2027	5 available
 Refuge du Fioux	25/07/2028	Close
@@ -27576,7 +27576,7 @@ Relais d'Arpette	02/05/2027	Close
 Relais d'Arpette	02/05/2028	Close
 Relais d'Arpette	02/06/2027	162 available
 Relais d'Arpette	02/06/2028	Close
-Relais d'Arpette	02/07/2027	70 available
+Relais d'Arpette	02/07/2027	72 available
 Relais d'Arpette	02/07/2028	Close
 Relais d'Arpette	02/08/2027	44 available
 Relais d'Arpette	02/08/2028	Close
@@ -28925,7 +28925,7 @@ Rifugio Chapy Mont Blanc	30/04/2027	Close
 Rifugio Chapy Mont Blanc	30/04/2028	Close
 Rifugio Chapy Mont Blanc	30/05/2027	Close
 Rifugio Chapy Mont Blanc	30/05/2028	Close
-Rifugio Chapy Mont Blanc	30/06/2027	2 available
+Rifugio Chapy Mont Blanc	30/06/2027	4 available
 Rifugio Chapy Mont Blanc	30/06/2028	Close
 Rifugio Chapy Mont Blanc	30/07/2027	4 available
 Rifugio Chapy Mont Blanc	30/07/2028	Close
@@ -29694,7 +29694,7 @@ Rifugio Maison Vieille	02/05/2027	Fully booked
 Rifugio Maison Vieille	02/05/2028	Close
 Rifugio Maison Vieille	02/06/2027	Fully booked
 Rifugio Maison Vieille	02/06/2028	Close
-Rifugio Maison Vieille	02/07/2027	8 available
+Rifugio Maison Vieille	02/07/2027	5 available
 Rifugio Maison Vieille	02/07/2028	Close
 Rifugio Maison Vieille	02/08/2027	8 available
 Rifugio Maison Vieille	02/08/2028	Close
@@ -30292,7 +30292,7 @@ Rifugio Maison Vieille	28/04/2027	Fully booked
 Rifugio Maison Vieille	28/04/2028	Close
 Rifugio Maison Vieille	28/05/2027	Fully booked
 Rifugio Maison Vieille	28/05/2028	Close
-Rifugio Maison Vieille	28/06/2027	1 available
+Rifugio Maison Vieille	28/06/2027	3 available
 Rifugio Maison Vieille	28/06/2028	Close
 Rifugio Maison Vieille	28/07/2027	Fully booked
 Rifugio Maison Vieille	28/07/2028	Close
@@ -31022,7 +31022,7 @@ Rifugio Monte Bianco - Cai Uget	29/04/2027	Close
 Rifugio Monte Bianco - Cai Uget	29/04/2028	Close
 Rifugio Monte Bianco - Cai Uget	29/05/2027	39 available
 Rifugio Monte Bianco - Cai Uget	29/05/2028	Close
-Rifugio Monte Bianco - Cai Uget	29/06/2027	4 available
+Rifugio Monte Bianco - Cai Uget	29/06/2027	6 available
 Rifugio Monte Bianco - Cai Uget	29/06/2028	Close
 Rifugio Monte Bianco - Cai Uget	29/07/2027	14 available
 Rifugio Monte Bianco - Cai Uget	29/07/2028	Close
