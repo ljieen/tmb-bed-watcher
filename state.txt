@@ -2991,7 +2991,7 @@ Auberge du Truc	08/05/2027	Fully booked
 Auberge du Truc	08/05/2028	Close
 Auberge du Truc	08/06/2027	Close
 Auberge du Truc	08/06/2028	Close
-Auberge du Truc	08/07/2027	3 available
+Auberge du Truc	08/07/2027	5 available
 Auberge du Truc	08/07/2028	Close
 Auberge du Truc	08/08/2027	5 available
 Auberge du Truc	08/08/2028	Close
@@ -5245,7 +5245,7 @@ Auberge-Refuge de la Nova	14/05/2027	Fully booked
 Auberge-Refuge de la Nova	14/05/2028	Close
 Auberge-Refuge de la Nova	14/06/2027	Fully booked
 Auberge-Refuge de la Nova	14/06/2028	Close
-Auberge-Refuge de la Nova	14/07/2027	3 available
+Auberge-Refuge de la Nova	14/07/2027	Fully booked
 Auberge-Refuge de la Nova	14/07/2028	Close
 Auberge-Refuge de la Nova	14/08/2027	Fully booked
 Auberge-Refuge de la Nova	14/08/2028	Close
@@ -15463,7 +15463,7 @@ Gîte le Pontet	29/04/2027	Fully booked
 Gîte le Pontet	29/04/2028	Close
 Gîte le Pontet	29/05/2027	Fully booked
 Gîte le Pontet	29/05/2028	Close
-Gîte le Pontet	29/06/2027	4 available
+Gîte le Pontet	29/06/2027	2 available
 Gîte le Pontet	29/06/2028	Close
 Gîte le Pontet	29/07/2027	22 available
 Gîte le Pontet	29/07/2028	Close
@@ -17304,7 +17304,7 @@ Hôtel Edelweiss	17/05/2027	Close
 Hôtel Edelweiss	17/05/2028	Close
 Hôtel Edelweiss	17/06/2027	2 available
 Hôtel Edelweiss	17/06/2028	Close
-Hôtel Edelweiss	17/07/2027	8 available
+Hôtel Edelweiss	17/07/2027	7 available
 Hôtel Edelweiss	17/07/2028	Close
 Hôtel Edelweiss	17/08/2027	5 available
 Hôtel Edelweiss	17/08/2028	Close
@@ -20033,7 +20033,7 @@ La Ferme à Piron	13/05/2027	Close
 La Ferme à Piron	13/05/2028	Close
 La Ferme à Piron	13/06/2027	8 available
 La Ferme à Piron	13/06/2028	Close
-La Ferme à Piron	13/07/2027	1 available
+La Ferme à Piron	13/07/2027	Fully booked
 La Ferme à Piron	13/07/2028	Close
 La Ferme à Piron	13/08/2027	4 available
 La Ferme à Piron	13/08/2028	Close
@@ -26780,7 +26780,7 @@ Refuge des Prés	30/10/2027	10 available
 Refuge des Prés	30/10/2028	Close
 Refuge des Prés	30/11/2027	Close
 Refuge des Prés	30/11/2028	Close
-Refuge des Prés	30/12/2026	5 available
+Refuge des Prés	30/12/2026	3 available
 Refuge des Prés	30/12/2027	Close
 Refuge des Prés	31/01/2027	19 available
 Refuge des Prés	31/01/2028	Close
@@ -29951,7 +29951,7 @@ Rifugio Maison Vieille	15/05/2027	Fully booked
 Rifugio Maison Vieille	15/05/2028	Close
 Rifugio Maison Vieille	15/06/2027	19 available
 Rifugio Maison Vieille	15/06/2028	Close
-Rifugio Maison Vieille	15/07/2027	1 available
+Rifugio Maison Vieille	15/07/2027	Fully booked
 Rifugio Maison Vieille	15/07/2028	Close
 Rifugio Maison Vieille	15/08/2027	11 available
 Rifugio Maison Vieille	15/08/2028	Close
