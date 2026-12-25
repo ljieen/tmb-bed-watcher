@@ -3901,7 +3901,7 @@ Auberge la Boërne	17/04/2027	31 available
 Auberge la Boërne	17/04/2028	Close
 Auberge la Boërne	17/05/2027	31 available
 Auberge la Boërne	17/05/2028	Close
-Auberge la Boërne	17/06/2027	1 available
+Auberge la Boërne	17/06/2027	Fully booked
 Auberge la Boërne	17/06/2028	Close
 Auberge la Boërne	17/07/2027	Fully booked
 Auberge la Boërne	17/07/2028	Close
@@ -15465,7 +15465,7 @@ Gîte le Pontet	29/05/2027	Fully booked
 Gîte le Pontet	29/05/2028	Close
 Gîte le Pontet	29/06/2027	Fully booked
 Gîte le Pontet	29/06/2028	Close
-Gîte le Pontet	29/07/2027	24 available
+Gîte le Pontet	29/07/2027	22 available
 Gîte le Pontet	29/07/2028	Close
 Gîte le Pontet	29/08/2027	Fully booked
 Gîte le Pontet	29/08/2028	Close
