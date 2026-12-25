@@ -587,7 +587,7 @@ Auberge Gîte Bon Abri	26/06/2027	27 available
 Auberge Gîte Bon Abri	26/06/2028	Close
 Auberge Gîte Bon Abri	26/07/2027	5 available
 Auberge Gîte Bon Abri	26/07/2028	Close
-Auberge Gîte Bon Abri	26/08/2027	37 available
+Auberge Gîte Bon Abri	26/08/2027	36 available
 Auberge Gîte Bon Abri	26/08/2028	Close
 Auberge Gîte Bon Abri	26/09/2027	Fully booked
 Auberge Gîte Bon Abri	26/09/2028	Close
@@ -10436,7 +10436,7 @@ Gîte Alpage de La Peule	25/06/2027	38 available
 Gîte Alpage de La Peule	25/06/2028	Close
 Gîte Alpage de La Peule	25/07/2027	27 available
 Gîte Alpage de La Peule	25/07/2028	Close
-Gîte Alpage de La Peule	25/08/2027	10 available
+Gîte Alpage de La Peule	25/08/2027	9 available
 Gîte Alpage de La Peule	25/08/2028	Close
 Gîte Alpage de La Peule	25/09/2027	Fully booked
 Gîte Alpage de La Peule	25/09/2028	Close
@@ -23175,7 +23175,7 @@ Refuge Le Peuty	27/06/2027	Fully booked
 Refuge Le Peuty	27/06/2028	Close
 Refuge Le Peuty	27/07/2027	Fully booked
 Refuge Le Peuty	27/07/2028	Close
-Refuge Le Peuty	27/08/2027	5 available
+Refuge Le Peuty	27/08/2027	4 available
 Refuge Le Peuty	27/08/2028	Close
 Refuge Le Peuty	27/09/2027	23 available
 Refuge Le Peuty	27/09/2028	Close
@@ -29455,7 +29455,7 @@ Rifugio G. Bertone	24/06/2027	Fully booked
 Rifugio G. Bertone	24/06/2028	Close
 Rifugio G. Bertone	24/07/2027	Fully booked
 Rifugio G. Bertone	24/07/2028	Close
-Rifugio G. Bertone	24/08/2027	1 available
+Rifugio G. Bertone	24/08/2027	Fully booked
 Rifugio G. Bertone	24/08/2028	Close
 Rifugio G. Bertone	24/09/2027	Close
 Rifugio G. Bertone	24/09/2028	Close
