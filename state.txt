@@ -10641,7 +10641,7 @@ Gîte La Léchère	04/05/2027	Fully booked
 Gîte La Léchère	04/05/2028	Close
 Gîte La Léchère	04/06/2027	Close
 Gîte La Léchère	04/06/2028	Close
-Gîte La Léchère	04/07/2027	7 available
+Gîte La Léchère	04/07/2027	4 available
 Gîte La Léchère	04/07/2028	Close
 Gîte La Léchère	04/08/2027	2 available
 Gîte La Léchère	04/08/2028	Close
