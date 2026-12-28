@@ -8734,7 +8734,7 @@ Chalet Les Méandres (ex Tupilak)	14/05/2027	33 available
 Chalet Les Méandres (ex Tupilak)	14/05/2028	Close
 Chalet Les Méandres (ex Tupilak)	14/06/2027	28 available
 Chalet Les Méandres (ex Tupilak)	14/06/2028	Close
-Chalet Les Méandres (ex Tupilak)	14/07/2027	37 available
+Chalet Les Méandres (ex Tupilak)	14/07/2027	40 available
 Chalet Les Méandres (ex Tupilak)	14/07/2028	Close
 Chalet Les Méandres (ex Tupilak)	14/08/2027	38 available
 Chalet Les Méandres (ex Tupilak)	14/08/2028	Close
