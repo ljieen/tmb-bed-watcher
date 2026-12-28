@@ -13948,7 +13948,7 @@ Gîte Michel Fagot	27/04/2027	Fully booked
 Gîte Michel Fagot	27/04/2028	Close
 Gîte Michel Fagot	27/05/2027	Fully booked
 Gîte Michel Fagot	27/05/2028	Close
-Gîte Michel Fagot	27/06/2027	8 available
+Gîte Michel Fagot	27/06/2027	9 available
 Gîte Michel Fagot	27/06/2028	Close
 Gîte Michel Fagot	27/07/2027	11 available
 Gîte Michel Fagot	27/07/2028	Close
