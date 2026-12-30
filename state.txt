@@ -10297,7 +10297,7 @@ Gîte Alpage de La Peule	22/06/2027	9 available
 Gîte Alpage de La Peule	22/06/2028	Close
 Gîte Alpage de La Peule	22/07/2027	13 available
 Gîte Alpage de La Peule	22/07/2028	Close
-Gîte Alpage de La Peule	22/08/2027	11 available
+Gîte Alpage de La Peule	22/08/2027	10 available
 Gîte Alpage de La Peule	22/08/2028	Close
 Gîte Alpage de La Peule	22/09/2027	Fully booked
 Gîte Alpage de La Peule	22/09/2028	Close
@@ -13661,7 +13661,7 @@ Gîte Michel Fagot	16/06/2027	13 available
 Gîte Michel Fagot	16/06/2028	Close
 Gîte Michel Fagot	16/07/2027	22 available
 Gîte Michel Fagot	16/07/2028	Close
-Gîte Michel Fagot	16/08/2027	6 available
+Gîte Michel Fagot	16/08/2027	5 available
 Gîte Michel Fagot	16/08/2028	Close
 Gîte Michel Fagot	16/09/2027	21 available
 Gîte Michel Fagot	16/09/2028	Close
