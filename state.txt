@@ -30237,7 +30237,7 @@ Rifugio Monte Bianco - Cai Uget	08/05/2027	Close
 Rifugio Monte Bianco - Cai Uget	08/05/2028	Close
 Rifugio Monte Bianco - Cai Uget	08/06/2027	21 available
 Rifugio Monte Bianco - Cai Uget	08/06/2028	Close
-Rifugio Monte Bianco - Cai Uget	08/07/2027	10 available
+Rifugio Monte Bianco - Cai Uget	08/07/2027	11 available
 Rifugio Monte Bianco - Cai Uget	08/07/2028	Close
 Rifugio Monte Bianco - Cai Uget	08/08/2027	21 available
 Rifugio Monte Bianco - Cai Uget	08/08/2028	Close
