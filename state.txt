@@ -17967,7 +17967,7 @@ Hôtel Edelweiss	20/05/2027	Close
 Hôtel Edelweiss	20/05/2028	Close
 Hôtel Edelweiss	20/06/2027	17 available
 Hôtel Edelweiss	20/06/2028	Close
-Hôtel Edelweiss	20/07/2027	3 available
+Hôtel Edelweiss	20/07/2027	Fully booked
 Hôtel Edelweiss	20/07/2028	Close
 Hôtel Edelweiss	20/08/2027	8 available
 Hôtel Edelweiss	20/08/2028	Close
@@ -21863,7 +21863,7 @@ La Fouly Lodge	31/03/2027	Close
 La Fouly Lodge	31/03/2028	Close
 La Fouly Lodge	31/05/2027	Close
 La Fouly Lodge	31/05/2028	Close
-La Fouly Lodge	31/07/2027	8 available
+La Fouly Lodge	31/07/2027	6 available
 La Fouly Lodge	31/07/2028	Close
 La Fouly Lodge	31/08/2027	5 available
 La Fouly Lodge	31/08/2028	Close
@@ -29729,7 +29729,7 @@ Rifugio Chapy Mont Blanc	24/05/2027	Close
 Rifugio Chapy Mont Blanc	24/05/2028	Close
 Rifugio Chapy Mont Blanc	24/06/2027	17 available
 Rifugio Chapy Mont Blanc	24/06/2028	Close
-Rifugio Chapy Mont Blanc	24/07/2027	11 available
+Rifugio Chapy Mont Blanc	24/07/2027	9 available
 Rifugio Chapy Mont Blanc	24/07/2028	Close
 Rifugio Chapy Mont Blanc	24/08/2027	5 available
 Rifugio Chapy Mont Blanc	24/08/2028	Close
